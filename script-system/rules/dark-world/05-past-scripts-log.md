@@ -113,3 +113,9 @@ Only for The Dark World. Other channels never use these files.
 - **Scenarios / Analogies:** తెలియని భాషలో ఉత్తరం (Dictionary లేదు); తెలుగులో అని/ఆ/ఈ (Zipf's Law)
 - **Opinion Line:** నన్ను ఎక్కువగా ఆలోచింపజేసేది ఇదే...
 - **CTA + Comment Question:** recap "మొత్తానికి చూస్తే..."; చరిత్ర వదిలిన puzzles CTA + భాషా / Code ఆ / ఆటా?
+
+- **Topic:** Rogue Planets (ఒంటరి గ్రహాలు) — new 3 min long (2026-11-29, output/2026-11-29-rogue-planets/)
+- **Hook Type + Intro Closing:** e (స్కూల్ లో నేర్చుకున్న రూల్ పాటించని గ్రహాలు; closing: ...ఒంటరిగా ప్రయాణించే గ్రహాలు అనమాట.)
+- **Scenarios / Analogies:** తాడుకు కట్టిన రాయి (Gravity తాడు తెగడం); Hydrogen దుప్పటి; Gravity = భూతద్దం (Microlensing)
+- **Opinion Line:** ఇది చదివినప్పుడు నాకు అనిపించింది... (నక్షత్రం తోడు ఉన్న గ్రహాలే అదృష్టవంతులు)
+- **CTA + Comment Question:** recap "ఒక్క లైన్‌లో అంటే..."; విశ్వంలో దాగిన వింతలు CTA + Rogue Planet మన Solar System పక్కనుండి వెళితే?

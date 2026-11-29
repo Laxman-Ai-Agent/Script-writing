@@ -107,3 +107,9 @@ Only for The Dark World. Other channels never use these files.
 - **Opinion Line:** ఇక్కడ నాకు ఒక చిన్న సందేహం...
 - **CTA + Comment Question:** recap opener చూశారా...; topic-specific CTA + comment
 
+
+- **Topic:** Voynich Manuscript – ఇప్పటికీ అర్థంకాని పుస్తకం — new 3-4 min long (2026-11-29, output/2026-11-29-voynich-manuscript/)
+- **Hook Type + Intro Closing:** d (...ఒక్క వాక్యాన్ని కూడా ఇప్పటివరకు ఎవరూ కచ్చితంగా చదవలేకపోయారు.)
+- **Scenarios / Analogies:** తెలియని భాషలో ఉత్తరం (Dictionary లేదు); తెలుగులో అని/ఆ/ఈ (Zipf's Law)
+- **Opinion Line:** నన్ను ఎక్కువగా ఆలోచింపజేసేది ఇదే...
+- **CTA + Comment Question:** recap "మొత్తానికి చూస్తే..."; చరిత్ర వదిలిన puzzles CTA + భాషా / Code ఆ / ఆటా?

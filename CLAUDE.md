@@ -23,7 +23,7 @@ Research a topic in English -> write a natural Telugu narration script in the us
 | `script-system/library.py` | Builds sheet tab "Script-Library": one row per script folder of all channels with long/short/other versions/facts. Run after new scripts: `python -X utf8 script-system/library.py` |
 | `script-system/import_scripts.py` | Adds every script folder missing from a channel tab as new rows in that tab's format (older versions as "Topic (old mon dd, #NNN)", skipped by the template check). Dry run by default, `--write` to append. Epic-Mythology tab created by it |
 | `script-system/credentials/service-account.json` | Google service-account key (gitignored, never commit) |
-| `script-system/<channel>/scripts/NNN_mon_DD_<English_Title>/` | per-script outputs of THAT channel only (NNN = running number per channel, e.g. 042_dec_02_Stroke): facts.md, script.txt / short.txt. **One folder per topic**: a rewrite/fix of an existing topic overwrites that topic's folder (no old version kept, no second numbered folder). |
+| `script-system/<channel>/scripts/NNN_mon_DD_<English_Title>/` | per-script outputs of THAT channel only (NNN = the row's sheet Script ID number, S019 -> 019_dec_02_Stroke; folders without a sheet row (Dark World tools: Compare, Ideas_Json, Revise_Batch) come after the last ID): facts.md, script.txt / short.txt. **One folder per topic**: a rewrite/fix of an existing topic overwrites that topic's folder (no old version kept, no second numbered folder). |
 | `sample script/` | User's old sample scripts (Health-decode.txt removed). NOT analyzed, NOT used |
 
 ## Rules for future changes

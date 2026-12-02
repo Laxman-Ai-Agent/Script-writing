@@ -15,6 +15,8 @@ Usage:  python sheet.py <health|dark|zumba> <command> ...
   write <row> <short.txt>                 zumba: short, RUN=DONE
   write <row> <long.txt> <short.txt>      health: long + short, RUN=DONE
   texts                                   final text per row (user edit if present, else AI) as JSON
+  skeleton <row>                          token-saving view for the template check: target row in full, every other row
+                                          reduced to hook/intro, questions, authority line, ending (user edit wins)
   overlap <row>                           shared 4-word phrases with other rows
   check-result <row> <result.txt>         TEMPLATES CHECK=result, CHECK=DONE
   fix <row> <long|short> <fixed.txt> <result.txt>   CHECK=FIX only: fixed text -> *-UPDATED, result, CHECK=DONE
@@ -99,6 +101,14 @@ def overlap(target, others, n=4):
     return res
 
 
+def skel(text, head=4, tail=3):
+    """Only the lines the template check compares: opening, every question (bridges), authority line, ending."""
+    s = [x.strip() for x in re.split(r"(?<=[.!?…])\s+|\n+", text) if x.strip()]
+    keep = set(range(min(head, len(s)))) | set(range(max(len(s) - tail, 0), len(s)))
+    keep |= {i for i, x in enumerate(s) if x.endswith("?") or re.search(r"W-H-O|C-D-C|I-C-M-R|N-I-H", x)}
+    return [s[i] for i in sorted(keep)]
+
+
 def has_text(ch, r):
     t = final_text(ch, r)
     return bool(t["long"] or t["short"])
@@ -120,6 +130,8 @@ def selftest():
     a = {"id": "S1", "long": "ఈ వీడియోలో మనం అసలు సైన్స్ తెలుసుకుందాం ok", "short": ""}
     b = {"id": "S2", "long": "మరి ఈ వీడియోలో మనం అసలు సైన్స్ తెలుసుకుందాం", "short": ""}
     assert "ఈ వీడియోలో మనం అసలు" in overlap(a, [b])["S2"]
+    sk = skel(" ".join(f"వాక్యం{i} ఇది." for i in range(20)) + " మరి ఎందుకు? అంతే.", head=2, tail=1)
+    assert len(sk) == 4 and sk[-1] == "అంతే." and "మరి ఎందుకు?" in sk, sk
     print("selftest ok")
 
 
@@ -155,6 +167,18 @@ def main(a):
         me = next(r for r in all_r if r["row"] == row)
         others = [{"id": r["A"], **final_text(ch, r)} for r in all_r if r["row"] != row and has_text(ch, r)]
         return print(json.dumps(overlap({"id": me["A"], **final_text(ch, me)}, others), ensure_ascii=False, indent=1))
+    if cmd == "skeleton":
+        row = int(a[2])
+        out = []
+        for r in rows(ch):
+            if not has_text(ch, r):
+                continue
+            t = final_text(ch, r)
+            full = r["row"] == row
+            out.append({"row": r["row"], "id": r["A"], "topic": r["B"], "full_text": full,
+                        "long": t["long"] if full else skel(t["long"]),
+                        "short": t["short"] if full else skel(t["short"], 1, 2)})
+        return print(json.dumps(out, ensure_ascii=False, indent=1))
     if cmd == "check-result":
         row = int(a[2])
         return put(ch, row, {c["result"]: Path(a[3]).read_text(encoding="utf-8").strip(), c["check"]: "DONE"})

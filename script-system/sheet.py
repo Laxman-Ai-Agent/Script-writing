@@ -180,6 +180,7 @@ def main(a):
         for r in rs:
             rep = r[c["result"]].startswith("REPEATED")
             e = {"row": r["row"], "id": r["A"], "topic": r["B"], "extra": r["C"],
+                 "result": r[c["result"]],  # current TEMPLATES CHECK text: what a FIX / re-check must address
                  "run": r[c["run"]] == "START", "check": r[c["check"]] == "START",
                  "fix": r[c["check"]] == "FIX" or (fix_all and rep and r[c["check"]] != "RUNNING"),
                  "trigger": r[c["check"]] == "FIX ALL"}  # trigger rows that are not REPEATED: just set CHECK=DONE

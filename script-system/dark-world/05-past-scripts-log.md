@@ -43,7 +43,7 @@ Only for The Dark World. Other channels never use these files.
 
 - **Topic:** Voynich Manuscript — S15, long rewrite
 - **Hook Type + Intro Closing:** e (intro closing: see script.txt)
-- **Scenarios / Analogies:** see scripts/047_nov_22_Voynich_Manuscript/script.txt
+- **Scenarios / Analogies:** see scripts/061_nov_29_Voynich_Manuscript/script.txt
 - **Opinion Line:** నిజాయితీగా చెప్పాలంటే...
 - **CTA + Comment Question:** recap opener అసలు లెక్క ఇదే...; topic-specific CTA + comment
 

@@ -40,12 +40,32 @@ Only for Zumba Fitness. Other channels never use these files.
 
 ---
 
-## MODULE 5: 7-దశల ఫిట్‌నెస్ సైన్స్ స్క్రిప్ట్ ఫ్లో & RETENTION RULES
+## MODULE 5: TOPIC-DRIVEN SCRIPT FLOW & RETENTION RULES
 
-మెయిన్ స్క్రిప్ట్ మధ్యలో ఎలాంటి హెడ్డింగ్స్ లేకుండా, సరిగ్గా ఈ 7 దశల క్రమంలో ప్రవహించాలి (**గమనిక — Zero Verbatim Template Rule:** కింద డబుల్ కోట్స్‌లో ఇచ్చిన వాక్యాలు కేవలం భావం కోసం ఉదాహరణలు మాత్రమే. ఏ వీడియోలోనూ వాటిని అక్షరం మార్చకుండా కాపీ-పేస్ట్ చేయకూడదు — ప్రతి వీడియో టాపిక్‌కు తగ్గట్టు కొత్త పదాలతో సహజంగా మార్చి రాయాలి):
+**ముఖ్య నియమం (2026-12-02): Topic నే writing style ని నిర్ణయిస్తుంది — topic ని ముందే ఉన్న template లోకి బలవంతంగా పెట్టకూడదు.** ప్రతి script ఆ topic కోసమే కొత్తగా రాసినట్టు ఉండాలి: topic పరిచయం, మొదటి వాక్యం, సమాచారం చెప్పే తీరు, mechanism వివరణ, ఒక point నుండి మరో point కి కనెక్షన్, ముగింపు — అన్నీ topic ని బట్టి మారాలి. పదాలకు synonyms మార్చడం variety కాదు. Natural explanation కావాలి, కృత్రిమ excitement / suspense కాదు.
 
-1. **దశ 1 — Direct Physical Hook & Fresh Topic Reveal:**
-   - Workout లో వ్యూయర్‌కు అనుభవం ఉన్న ఒక ఫీలింగ్ (ఉదా: ఒళ్ళంతా చెమటలు, ఆయాసం, గుండె దడ, తర్వాతి రోజు కండరాల నొప్పి, workout తర్వాత హాయిగా అనిపించడం) పై నేరుగా ఒక ఆసక్తికరమైన ప్రశ్న లేదా శాస్త్రీయ నిజంతో మొదలుపెట్టాలి.
+**5.0 Topic Understanding (రాసే ముందు):** (1) Topic అసలు ఏంటి? (2) Audience కి తెలియాల్సిన అతి ముఖ్యమైన విషయం ఏంటి? (3) దీనికి కారణం ఏంటి? (4) Body / కండరాల లోపల ఏం జరుగుతుంది? (5) ఈ topic ఎందుకు ఆసక్తికరం / ముఖ్యం? (6) చివరికి viewer కి ఏం అర్థం కావాలి? — ఈ జవాబుల నుండే opening, flow ఎంచుకోవాలి.
+
+**5.0a Opening Approaches (ఉదాహరణలు మాత్రమే, fixed templates కాదు):** ప్రతి video ని ప్రశ్న, షాక్ నిజం, లేదా డ్రామా వాక్యంతో automatic గా మొదలుపెట్టకూడదు. Topic కి సరిపోయేది ఎంచుకోవాలి; 05 log లోని తాజా scripts లో వాడిన approach వరుసగా రిపీట్ కాకూడదు:
+- **Direct explanation:** *"Workout తర్వాత కూడా కొంతసేపు Body ఎక్కువ Oxygen వాడుతూనే ఉంటుంది. దీన్నే EPOC అంటారు."*
+- **Everyday situation:** *"Zumba పాట మొదలైన రెండు నిమిషాలకే ఊపిరి వేగం పెరుగుతుంది, ఒంట్లో వేడి మొదలవుతుంది."*
+- **Misconception:** *"ఎక్కువసేపు నడిస్తేనే ఎక్కువ Calories ఖర్చవుతాయని అనుకోవడం సరైంది కాదు. వేగం, తీవ్రతను బట్టి అది మారుతుంది."*
+- **Scientific fact:** *"మన Heart రోజంతా ఆగకుండా Blood ని పంప్ చేస్తుంది. ప్రతి కొట్టుకోవడం వెనుక కండరాలు ముడుచుకుని, మళ్ళీ వెడల్పు అవుతాయి."*
+- **Consequence:** *"Body లో నీళ్ళు బాగా తగ్గితే Blood ప్రవాహం నుండి ఒంటి వేడి కంట్రోల్ వరకు చాలా పనులపై ప్రభావం పడుతుంది."*
+- **Process already happening:** *"Heart నుండి బయలుదేరిన Blood, Body అంతా తిరిగి మళ్ళీ Heart కే వస్తుంది. ఇది ఆగకుండా జరుగుతూనే ఉంటుంది."*
+- **Specific observation:** *"రాత్రంతా నిద్రపోయినా, ఉదయం లేవగానే కొంతమందికి ఇంకా అలసటగానే ఉంటుంది."*
+- **Cause / Comparison / Contrast** కూడా topic కి సరిపోతే వాడొచ్చు.
+- ఒకే topic ని చాలా రకాలుగా మొదలుపెట్టొచ్చు (ఉదా: Migraine → direct explanation / కళ్ళ ముందు కనిపించే మార్పు / Brain mechanism / రోజువారీ అనుభవం). పై ఉదాహరణలను copy చేయకూడదు — variation అర్థం చేసుకుని కొత్త opening రాయాలి.
+- ❌ *"X ఎలా వస్తుందో మీకు తెలుసా? అసలు దీని వెనుక ఏం జరుగుతుందో తెలుసుకుందాం."* ✅ మొదటి వాక్యం నుండే అసలు సమాచారం.
+
+**5.0b Explanation Flow:** ప్రతి script ని Definition → Cause → Symptoms → Mechanism → Result → Conclusion ఒక్క క్రమంలోనే రాయకూడదు. Topic ని బట్టి ఎంచుకోవాలి (optional, ఇంకా కొత్తవి కూడా తయారు చేయొచ్చు): Observation → Reason → Internal mechanism → Result · Definition → ఎలా develop అవుతుంది → లోపల మార్పు → Effects · Everyday situation → Science → ముఖ్యమైన detail → Conclusion · Misconception → అసలు నిజం → Evidence → Explanation · Process → తర్వాత ఏం జరుగుతుంది → ఎందుకు → Final outcome · Problem → Internal mechanism → ఊహించని consequence → Explanation · Comparison → Difference → కారణం · Event → Step-by-step mechanism → దాని ప్రాముఖ్యత. వరుస scripts లో ఒకే flow రిపీట్ కాకూడదు.
+
+**కింది 7 దశలు = cover చేయాల్సిన content checklist, fixed క్రమం కాదు.** Topic కి సంబంధించిన దశలే, 5.0b లో ఎంచుకున్న క్రమంలో రాయాలి. మారనివి: Authority Line మొదటి పేరాలో / దగ్గర, దశ 7 (ending + CTA) ఎప్పుడూ చివరే. మధ్యలో headings ఉండకూడదు. (**Zero Verbatim Template Rule:** కింద డబుల్ కోట్స్‌లో ఇచ్చిన వాక్యాలు కేవలం భావం కోసం ఉదాహరణలు మాత్రమే — copy-paste చేయకూడదు.)
+
+5.0, 5.0a, 5.0b Shorts కి కూడా వర్తిస్తాయి (04 లోని length, ending నియమాలు మారవు).
+
+1. **దశ 1 — Opening & Fresh Topic Reveal:**
+   - 5.0a లో topic కి సరిపోయే approach తో మొదలుపెట్టాలి. Workout లో అనుభవం ఉన్న ఫీలింగ్ (చెమటలు, ఆయాసం, గుండె దడ, తర్వాతి రోజు కండరాల నొప్పి) నుండి మొదలుపెట్టడం ఒక option మాత్రమే.
    - **Intro Closing Variety Rule:** మొదటి పేరా చివర్లో ప్రతిసారీ *"ఈ వీడియోలో... తెలుసుకుందాం"* అనే ఒకే వాక్యం రిపీట్ కాకుండా, ప్రతి వీడియోకు కొత్తగా, సహజంగా టాపిక్‌లోకి అడుగుపెట్టాలి.
 
 2. **దశ 2 — Definition & Science Authority Line:**
@@ -70,5 +90,5 @@ Only for Zumba Fitness. Other channels never use these files.
    - **Ending Rule:** 2 వాక్యాల్లో సైన్స్ సారాంశం + డాక్టర్ / trainer సంప్రదింపు సూచన, ఆ తర్వాత Module 6 Closing CTA (Follow + Comment) మాత్రమే. Subscribe / Bell icon / mid-video CTA వద్దు.
 
 ### 5.1 Retention & Visual-Anchor Rules (ఆడియో & వీడియో సింక్ కోసం)
-- **60-Second Open-Loop Bridge:** ప్రతి 60 నుండి 90 సెకన్లకు ఒక దశ నుండి తర్వాతి దశకు వెళ్లే ముందు ఆసక్తిని నిలబెట్టే ఒక చిన్న ప్రశ్న లేదా ట్రాన్సిషన్ (*"మరి దీనికి మన Body ఎలా స్పందిస్తుంది?"*) పెట్టాలి.
+- **60-Second Open-Loop Bridge:** ప్రతి 60 నుండి 90 సెకన్లకు ఒక దశ నుండి తర్వాతి దశకు వెళ్లే ముందు ఆసక్తిని నిలబెట్టే ఒక చిన్న ప్రశ్న లేదా ట్రాన్సిషన్ (*"మరి దీనికి మన Body ఎలా స్పందిస్తుంది?"*) పెట్టాలి. ప్రతిసారీ ప్రశ్న కాదు — ఎక్కువసార్లు సమాచారంతోనే సహజంగా కలిపే వాక్యం; కృత్రిమ suspense వద్దు.
 - **Visual-Anchor Narration:** కణాల మార్పులను వివరించేటప్పుడు వాటి రంగు, ఆకారం, కదలికను (ఉదా: *సాగుతున్న రబ్బరు దారాలు*, *కరిగిపోతున్న పసుపు కొవ్వు బిందువులు*, *వేగంగా తిరుగుతున్న చిన్న energy coins*) స్పష్టంగా వర్ణిస్తే, ఆడియో నుండి వీడియో విజువల్స్ చాలా కచ్చితంగా జనరేట్ అవుతాయి.

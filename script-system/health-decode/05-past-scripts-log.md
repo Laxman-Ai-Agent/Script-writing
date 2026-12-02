@@ -3,14 +3,14 @@ Only for Health Decode. Zumba Fitness and The Dark World never use these files.
 
 ## MODULE 9: రోలింగ్ మెమరీ & యాంటీ-రిపిటీషన్ ఇంజిన్ (`PAST_SCRIPTS_LOG`)
 
-- **Originality (2026-11-28):** ప్రతి video ముందు దాని copy లా topic, పదాలు మాత్రమే మార్చినట్టు ఉండకూడదు. ప్రతి script కి ఆ topic కే చెందిన వివరణ, సరిపోయే ఉదాహరణలు / పోలికలు, నిజమైన సమాచార విలువ, ఆ topic కి సహజంగా సరిపోయే నిర్మాణం ఉండాలి (channel 03 flow దశల లోపలే వివరణ లోతు, క్రమం topic ని బట్టి మారాలి). ఒకే intro, ఒకే transitions, ఒకే explanation pattern, ఊహించగలిగే ముగింపు వద్దు. Technical terms, సాధారణ తెలుగు పదాలు రిపీట్ అవడం సమస్య కాదు — వాటికి అసహజమైన synonyms వద్దు.
+- **Originality (2026-11-28):** ప్రతి video ముందు దాని copy లా topic, పదాలు మాత్రమే మార్చినట్టు ఉండకూడదు. ప్రతి script కి ఆ topic కే చెందిన వివరణ, సరిపోయే ఉదాహరణలు / పోలికలు, నిజమైన సమాచార విలువ, ఆ topic కి సహజంగా సరిపోయే నిర్మాణం ఉండాలి (03 Module 5 Topic-Driven Flow: opening approach, explanation క్రమం topic ని బట్టి). ఒకే intro, ఒకే transitions, ఒకే explanation pattern, ఊహించగలిగే ముగింపు వద్దు. Technical terms, సాధారణ తెలుగు పదాలు రిపీట్ అవడం సమస్య కాదు — వాటికి అసహజమైన synonyms వద్దు.
 
 - **YouTube Repetitious Content రక్షణ నియమం:**
   - కొత్త స్క్రిప్ట్ రాసే ముందు కింద ఉన్న `PAST_SCRIPTS_LOG` లోని **తాజా 15 వీడియోల (Latest 15 entries)** వివరాలను తప్పనిసరిగా చెక్ చేయాలి (పాతవి 15 దాటితే టోకెన్స్ సేవ్ అవ్వడానికి పాత ఎంట్రీలను ఆర్కైవ్ చేసి ఇక్కడ తాజా 15 మాత్రమే ఉంచాలి).
-  - గత వీడియోలలో వాడిన **ఓపెనింగ్ హుక్ శైలి (Hook Style)**, **ఇంట్రో ముగింపు వాక్యం (Intro Closing Line)**, **రోజువారీ పోలికలు (Everyday Analogies)**, **Authority Lines**, మరియు **End CTAs** కొత్త స్క్రిప్ట్‌లో ఒకే టెంప్లేట్‌లా రిపీట్ కాకుండా 100% కొత్తగా, సహజంగా రాయాలి.
+  - గత వీడియోలలో వాడిన **Opening approach + Explanation flow (03 §5.0a/5.0b)**, **ఓపెనింగ్ హుక్ శైలి (Hook Style)**, **ఇంట్రో ముగింపు వాక్యం (Intro Closing Line)**, **రోజువారీ పోలికలు (Everyday Analogies)**, **Authority Lines**, మరియు **End CTAs** కొత్త స్క్రిప్ట్‌లో ఒకే టెంప్లేట్‌లా రిపీట్ కాకుండా 100% కొత్తగా, సహజంగా రాయాలి.
 - **Auto-Generated Script Log (ప్రతి స్క్రిప్ట్ చివర్లో తప్పనిసరిగా ఇవ్వాలి, కింద PAST_SCRIPTS_LOG లో ఆటోమేటిక్‌గా సేవ్ చేయాలి):**
   - **Topic:** [టాపిక్ పేరు]
-  - **Hook Style Used:** [వాడిన ఓపెనింగ్ హుక్ రకం + Intro Closing Line]
+  - **Hook Style Used:** [Opening approach (5.0a) + Explanation flow (5.0b) + Intro Closing Line]
   - **Analogies Used:** [ఈ స్క్రిప్ట్‌లో వాడిన రోజువారీ పోలికలు]
   - **Key Cellular Chain:** [క్లుప్తంగా కణాల స్థాయి ప్రక్రియ]
 
@@ -74,7 +74,7 @@ Only for Health Decode. Zumba Fitness and The Dark World never use these files.
 - **Key Cellular Chain:** Prodrome (Hypothalamus, Brainstem) -> Cortex Neurons lose charge, Potassium leaks -> spreading wave (Aura, visual cortex) -> Trigeminal nerve endings on meninges -> C-G-R-P -> vessel widening + inflammation -> pulse felt as throbbing -> Thalamus sensitization (light, sound, Allodynia) + vomiting centre -> Postdrome
 
 - **Topic:** Brain Tumor (మెదడు గడ్డ) — S014, long + short
-- **Hook Style Used:** Space-limit fact (Body లో వాపుకి చోటు ఉంటుంది, Brain కి పుర్రె గోడ); Intro Closing: "గడ్డ ఎంత పెద్దది కాదు... ఎక్కడ పెరుగుతోంది అనేదే అసలు ప్రశ్న"; Authority: "N-I-H National Cancer Institute సమాచారమే ఈ వివరణకు పునాది... అడుగు అడుగుగా వెళ్దాం"; Recap: "అంటే కథ రెండు ముక్కల్లో ఉంది..."; CTA: తల లోపలి Cells కథల కోసం subscribe; Comment: నొప్పిని మనకు తెలియజేసేది ఏ భాగం?; Short: ఉదయం తలనొప్పి ఎందుకు? (పుర్రె = ఎముక డబ్బా); ending = full video on channel + Follow + Comment
+- **Hook Style Used:** Space-limit fact (Body లో వాపుకి చోటు ఉంటుంది, Brain కి పుర్రె గోడ); Intro Closing: "గడ్డ ఎంత పెద్దది కాదు... ఎక్కడ పెరుగుతోంది అనేదే అసలు ప్రశ్న"; Authority: "N-I-H National Cancer Institute సమాచారమే ఈ వివరణకు పునాది" (roadmap line removed); Recap: "అంటే కథ రెండు ముక్కల్లో ఉంది..."; CTA: తల లోపలి Cells కథల కోసం subscribe; Comment: నొప్పిని మనకు తెలియజేసేది ఏ భాగం?; Short: ఉదయం తలనొప్పి ఎందుకు? (పుర్రె = ఎముక డబ్బా); ending = full video on channel + Follow + Comment
 - **Analogies Used:** Brain ఆఫీసులో Support staff (Glial cells), గోడ లోపల పైపు లీక్ అయి గోడ తడవడం (edema), గట్టి ఎముక డబ్బా (short)
 - **Key Cellular Chain:** DNA changes in Glial / meningeal cells (or Metastatic spread) -> stop signal fails, nonstop divide -> V-E-G-F new leaky Blood vessels -> Blood Brain Barrier loose -> edema -> closed skull Pressure -> meninges stretch headache (morning: lying + Carbon dioxide), vomiting centre, optic nerve blur; location: Fits, one-side weakness, speech, behaviour
 

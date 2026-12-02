@@ -55,7 +55,8 @@ Only for The Dark World. Other channels never use these files.
 - English పదం + తెలుగు ప్రత్యయం మధ్య **ఒక space** తప్పనిసరి (ZWNJ కూడా వద్దు): ❌ `steelతో`, `phone‌కి` → ✅ `Steel తో`, `Phone కి`.
 
 
-### 1.8 3-Step Storytelling Flow (ప్రతి concept ఇలా కట్టాలి)
+### 1.8 3-Step Storytelling Flow (ఒక option మాత్రమే — 2026-12-02)
+- ప్రతి concept ని ఈ 3 వాక్యాల frame లోనే కట్టకూడదు; topic కి సరిపోయినప్పుడు మాత్రమే (03 Module 5 Topic-Driven Flow).
 - పోలిక (Simile) కష్టమైన concept కి మాత్రమే — సులువుగా అర్థమయ్యే దానికి పోలిక బలవంతంగా పెట్టకూడదు (2026-11-28).
 - **వాక్యం 1 — Context + Everyday Simile:** Tech / AI / Space concept ని రోజువారీ పోలికతో పరిచయం చేయాలి (ఉదా: AI Model = సూపర్ ఫాస్ట్ మెదడు, Server = పెద్ద library, GPU = factory కి కరెంట్).
 - **వాక్యం 2 — Action / Breakthrough:** ఆ technology అసలు ఏం చేస్తుందో సింపుల్ active క్రియలతో చెప్పాలి.
@@ -85,6 +86,7 @@ Only for The Dark World. Other channels never use these files.
   - ✅ *"TV వెనుక ఉండే LED లు Screen కి వెలుగును అందిస్తాయి. ఆ వెలుగును అదుపు చేస్తూ మనకు కనిపించే బొమ్మను LCD Panel తయారుచేస్తుంది."*
   - ✅ *"ఎండ Solar Panel మీద పడినప్పుడు, అందులోని Solar Cells కరెంట్ తయారు చేయడం మొదలుపెడతాయి."*
 - **గమనించాల్సిన expressions:** `దీని వల్ల` (బదులు `ఫలితంగా`, `అందుకే`, లేదా సూటిగా చెప్పడం), `దాంతో` (బదులు `అప్పుడు`, `దీని ఫలితంగా`, లేదా వాక్యం మార్చడం), `అయితే ఇక్కడ`, `దీన్నే అంటారు` (Term-Introduction Rule లోని variations). సహజంగా సరిపోతేనే మార్చాలి — యాంత్రికంగా word-for-word మార్పు వద్దు.
+- **Sentence Formation Variety (2026-12-02):** ఒకే వాక్య నిర్మాణం వరుసగా రాకూడదు — ❌ `ఇలా జరుగుతుంది.` → `దీని వల్ల ఇలా జరుగుతుంది.` → `అందుకే ఇలా జరుగుతుంది.` → `ఇదే కారణం.` → `ఇదే ప్రక్రియ.` అసలు సమాచారాన్ని బట్టి చెప్పే తీరు మారాలి (ఉదా: *"ఈ మార్పు నెమ్మదిగా మొదలవుతుంది."*, *"దీని ప్రభావం పక్కనే ఉన్న భాగాలపై కూడా పడుతుంది."*, *"అయితే ఈ మార్పు అన్ని చోట్లా ఒకేలా ఉండదు."*, *"ఈ రెండు ప్రక్రియల మధ్య ఒక ముఖ్యమైన తేడా ఉంది."*). ఈ ఉదాహరణలను rotate చేయడం కాదు — సమాచారమే వాక్యాన్ని నిర్ణయించాలి.
 - Generic AI-style phrases (`ఇప్పుడు తెలుసుకుందాం`, `మరో ఆసక్తికరమైన విషయం` లాంటివి) automatic transitions గా వాడకూడదు; పూర్తి list, limit: `06-banned-words.md` Part A1 (Limited Frames).
 
 ## MODULE 2: LEGACY SAMPLE FILTER (sample నుండి వదిలేయాల్సినవి)

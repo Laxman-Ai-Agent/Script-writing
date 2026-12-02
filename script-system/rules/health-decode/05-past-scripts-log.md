@@ -18,26 +18,6 @@ Only for Health Decode. Zumba Fitness and The Dark World never use these files.
 
 ## PAST_SCRIPTS_LOG (ప్రతి వీడియో తర్వాత కింద 4-లైన్ల లాగ్ జత చేయండి — Max 15 Latest Entries)
 
-- **Topic:** Malaria (మలేరియా)
-- **Hook Style Used:** Sudden physical cycle sensation (వణికించే చలి -> జ్వరం -> చెమటల చక్రం); Intro Closing: "ఈ వీడియోలో... తెలుసుకుందాం"
-- **Analogies Used:** తాళం-తాళంచెవి, సరుకు నిండిన గోడౌన్, వంటగది చెత్త డబ్బా, గాలి ఎక్కువైన బుడగ, ఊరంతా మోగే అలారం సైరన్, ఇరుకైన పైపులో చెత్త, Thermostat
-- **Key Cellular Chain:** Anopheles mosquito saliva Sporozoites -> Liver cells multiplication into Merozoites -> Red Blood Cells invasion & bursting -> Hemozoin & Cytokines release -> Brain Hypothalamus temperature set point rise
-
-- **Topic:** Acidity (అసిడిటీ) — sheet old S001, one-minute test version
-- **Hook Style Used:** Physical sensation (ఛాతీ మంట + పుల్లటి నీళ్లు) + "ఎలా చేరుతుంది?" ప్రశ్న; Intro Closing: లేదు (నేరుగా X అంటే Y)
-- **Analogies Used:** నాన్‌స్టిక్ పెనం పూత, ఒకవైపు మాత్రమే తిరిగే gate, ఆగకుండా doorbell నొక్కడం
-- **Key Cellular Chain:** Parietal cells Proton pumps -> Acid -> Mucus layer Stomach ని కాపాడుతుంది -> Muscle ring వదులు -> Acid Food pipe లోకి -> cells దెబ్బతినడం -> Pain-sensitive nerves -> Brain -> ఛాతీ మంట
-
-- **Topic:** Diabetes (షుగర్) — S001, long rewrite
-- **Hook Style Used:** Everyday process question (అన్నం Glucose గా మారి రక్తంలోనే ఎందుకు మిగిలిపోతుంది?); Intro Closing: "సమాధానం మన Pancreas దగ్గర మొదలవుతుంది"; Recap opener: సూటిగా చెప్పాలంటే; CTA: కణాల కథలు నచ్చితే subscribe; Comment: Brain Glucose వాటా అంచనా
-- **Analogies Used:** బస్ స్టాప్ బస్ డోర్లు (GLUT Four), తుప్పు పట్టిన తాళం, చక్కెర పాకం గిన్నెకి అంటుకోవడం
-- **Key Cellular Chain:** Food -> Glucose -> Beta cells Insulin -> Insulin receptors -> GLUT Four -> (Type One: Immune దాడి Beta cells / Type Two: Insulin resistance) -> Glycation -> Kidney, Retina, Nerves -> దాహం, మూత్రం, అలసట
-
-- **Topic:** Diarrhea (విరేచనాలు) — S002, long rewrite
-- **Hook Style Used:** Same-day change scene (ఉదయం బాగానే, సాయంత్రానికి పదేపదే బాత్రూమ్); Intro Closing: "కణాల్లోనే ఈ రహస్యం దాగి ఉంది"; Recap: సింపుల్‌గా చెప్పాలంటే; CTA: ప్రేగుల సైన్స్ కోసం subscribe; Comment: Villi ముందే తెలుసా?
-- **Analogies Used:** తివాచీ పోగులు (Villi), పంపు, కుళాయి తిప్పినట్టు, పోగులు రాలిన పాత తివాచీ
-- **Key Cellular Chain:** Contaminated water -> Cholera Toxin / Rotavirus -> Enterocytes -> C-A-M-P -> C-F-T-R Chloride gates -> water out / Villi damage -> Cytokines -> Muscles fast -> loose stool, cramps, dehydration
-
 - **Topic:** Thyroid (థైరాయిడ్) — S003, long rewrite
 - **Hook Style Used:** Contrast of two opposite patients, one gland; Intro Closing: "రెండు వ్యతిరేక లక్షణాల వెనుక సైన్స్ అర్థమవుతుంది"; Recap: అంటే మొత్తం కథ ఇదే; CTA: hormone సైన్స్ కోసం subscribe; Comment: Iodine ఏ ఆహారం నుండి?
 - **Analogies Used:** బండి Accelerator (T-Three), స్విచ్ ఆన్‌లో ఇరుక్కుపోయిన మోటార్ (Graves)
@@ -82,3 +62,43 @@ Only for Health Decode. Zumba Fitness and The Dark World never use these files.
 - **Hook Style Used:** Mistaken-for-ageing scene (మెట్ల మధ్యలో ఆగడం + ఉదయం కఫం దగ్గు, వయసు గుర్తుగా వదిలేయడం); Intro Closing: "మొదలయ్యేది సన్నని గొట్టాల్లో... ముగిసేది గాలి సంచుల గోడల దగ్గర"; Authority: "N-I-H మరియు I-C-M-R data లో ఉన్న సైన్స్ ఆధారంగా... ఒక్కో Cell దగ్గర నుండి చూద్దాం"; Recap: opener లేకుండా సూటి వాక్యం ("చిన్న వాపే..."); CTA: ఊపిరి వెనుక Cell స్థాయి సైన్స్ కోసం subscribe; Comment: గాలి సంచులు పరిస్తే గది అంతనా, ఆట స్థలం అంతనా?; Short: "సొంత Cells నే Lungs గోడల్ని కోసేస్తాయి" paradox fact; ending = full video on channel + Follow + Comment
 - **Analogies Used:** చీపురు (Cilia), chemical కత్తెర (Elastase), కత్తెరకు మూత (Alpha One Antitrypsin), గోడలు కూలి ఒకే హాల్ (Emphysema), సాగిపోయిన rubber band (elastic recoil), పీపా (barrel chest)
 - **Key Cellular Chain:** Tobacco / biomass smoke / dust -> Cilia slow + Goblet cells Mucus -> Macrophages signals -> Neutrophils Elastase -> Oxidants weaken Alpha One Antitrypsin -> Elastin loss -> Emphysema (less surface, capillary loss) + recoil loss + small airway collapse / fibrosis -> air trapping -> Heart కుడి భాగం ఒత్తిడి -> ఆయాసం, ఉదయం దగ్గు, ఈల, పీపా ఛాతీ, నీరసం, కాళ్ల వాపు, Infection flare
+
+- **Topic:** Bronchitis (బ్రాంకైటిస్) — S012, long + short
+- **Hook Style Used:** Lingering-symptom fact (జలుబు వారంలో పోతుంది, దగ్గు మూడు వారాలు + రంగు కఫం); Intro Closing: "అసలు కారణం Virus కాదు... మిగిలిపోయే గాయం"; Authority: "N-I-H వైద్య సమాచారంలో ఉన్న ఆధారాలతోనే... దశలవారీగా అర్థం చేసుకుందాం"; Recap: "ఈ మొత్తం ప్రయాణాన్ని ఒక్కసారి వెనక్కి చూస్తే..."; CTA: గాలి గొట్టాల్లో Cells యుద్ధం కథల కోసం subscribe; Comment: ఆగని దగ్గుకి అసలు కారణం ఏంటని ఇప్పటివరకు అనుకున్నారు?; Short: ఆకుపచ్చ కఫం myth-flip fact (రంగు = సొంత Cells); ending = full video on channel + Follow + Comment
+- **Analogies Used:** Virus factory, రాలిపోయే పాత పెయింట్ పెచ్చులు (shed lining), మోకాలి గాయం మీద కొత్త చర్మం (weeks-long repair)
+- **Key Cellular Chain:** Virus (>90%) / smoke -> Bronchi lining Cells -> replication, Cells shed + Cilia slow -> Cytokines -> Neutrophils + leaky Blood vessels -> wall swelling + Goblet cells extra Mucus -> green Enzyme colours sputum -> exposed cough Nerve endings -> cough, ఈల, జ్వరం; repair takes weeks -> three-week cough; Alveoli untouched (vs Pneumonia)
+
+- **Topic:** Migraine (పార్శ్వపు తలనొప్పి) — S013, long + short
+- **Hook Style Used:** Sequence fact (నొప్పికి గంటలు/రోజుల ముందే Brain మార్పులు -> మెరుపులు -> ఒక వైపు నొప్పి); Intro Closing: "ఆ క్రమంలోనే Migraine అసలు సైన్స్ దాగి ఉంది"; Authority: "ఈ వీడియోలో చెప్పే ప్రతి మార్పూ W-H-O, N-I-H వైద్య సమాచారం నుండి తీసుకున్నదే"; Recap: "ఈ నాలుగు దశలను కలిపి చూస్తే..."; CTA: Brain Electrical తుఫానుల కథల కోసం subscribe; Comment: మీకు ముందుగా కనిపించే మార్పు ఏది?; Short: "మెరుపులు కళ్ళలో కాదు Brain లో పుడతాయి" fact; ending = full video on channel + Follow + Comment
+- **Analogies Used:** చెరువులో రాయి వేసిన అల (Cortical Spreading Depression), Volume knob తిప్పేసిన Speaker (sensitization)
+- **Key Cellular Chain:** Prodrome (Hypothalamus, Brainstem) -> Cortex Neurons lose charge, Potassium leaks -> spreading wave (Aura, visual cortex) -> Trigeminal nerve endings on meninges -> C-G-R-P -> vessel widening + inflammation -> pulse felt as throbbing -> Thalamus sensitization (light, sound, Allodynia) + vomiting centre -> Postdrome
+
+- **Topic:** Brain Tumor (మెదడు గడ్డ) — S014, long + short
+- **Hook Style Used:** Space-limit fact (Body లో వాపుకి చోటు ఉంటుంది, Brain కి పుర్రె గోడ); Intro Closing: "గడ్డ ఎంత పెద్దది కాదు... ఎక్కడ పెరుగుతోంది అనేదే అసలు ప్రశ్న"; Authority: "N-I-H National Cancer Institute సమాచారమే ఈ వివరణకు పునాది... అడుగు అడుగుగా వెళ్దాం"; Recap: "అంటే కథ రెండు ముక్కల్లో ఉంది..."; CTA: తల లోపలి Cells కథల కోసం subscribe; Comment: నొప్పిని మనకు తెలియజేసేది ఏ భాగం?; Short: ఉదయం తలనొప్పి ఎందుకు? (పుర్రె = ఎముక డబ్బా); ending = full video on channel + Follow + Comment
+- **Analogies Used:** Brain ఆఫీసులో Support staff (Glial cells), గోడ లోపల పైపు లీక్ అయి గోడ తడవడం (edema), గట్టి ఎముక డబ్బా (short)
+- **Key Cellular Chain:** DNA changes in Glial / meningeal cells (or Metastatic spread) -> stop signal fails, nonstop divide -> V-E-G-F new leaky Blood vessels -> Blood Brain Barrier loose -> edema -> closed skull Pressure -> meninges stretch headache (morning: lying + Carbon dioxide), vomiting centre, optic nerve blur; location: Fits, one-side weakness, speech, behaviour
+
+- **Topic:** Meningitis (మెదడు పొరల వాపు) — S015, long + short
+- **Hook Style Used:** Clinical-clue trio (జ్వరం + తలనొప్పి + మెడ బిగువు ఒకేసారి -> వైద్యులు పొరల గురించే ఆలోచిస్తారు); Intro Closing: "ఈ మూడూ ఒకే కవర్ నుండి ఎలా పుడతాయో... ఆ పొరల లోపలికి వెళ్ళాలి"; Authority: "W-H-O, C-D-C ఇచ్చిన వైద్య వివరాల ప్రకారం... ఒక్కో పొరా దాటుతూ చూద్దాం"; Recap: "ముక్కులో నిశ్శబ్దంగా మొదలైన ప్రయాణం..."; CTA: Body లోపలి సైన్స్ కోసం subscribe; Comment: నీటి Cushion మీద తేలే Brain కి Infection సోకితే ఏమవుతుంది?; Short: మెడ కర్రలా బిగుసుకోవడం పెద్ద సంకేతం (statement hook, రక్షణ ప్రయత్నం); ending = full video on channel + Follow + Comment
+- **Analogies Used:** సాలెగూడు (Arachnoid), నీటి Cushion (CSF), కాపలా లేని ఇంట్లో దొంగలు (CSF no immune cells)
+- **Key Cellular Chain:** Nose/throat carriage -> droplets -> mucosa -> Blood (slippery capsule) -> Choroid plexus crosses Blood Brain Barrier -> CSF few WBC/Antibodies -> fast multiply -> wall pieces -> Cytokines -> Neutrophils -> pus, cloudy CSF -> leaky barrier, Brain swelling, Pressure, less flow -> stiff neck (stretch + reflex muscle guard), fever, light pain, vomiting, confusion, Meningococcal purple rash
+
+- **Topic:** Heart Attack — S016, long + short
+- **Hook Style Used:** Observation-flip (నొప్పి మొదలైన క్షణంలోనూ Heart ఆగదు, కొట్టుకుంటూనే ఉంటుంది; Cardiac Arrest తేడా); Intro Closing: "Heart తన సొంత Muscles కి Blood ఎలా అందించుకుంటుందో ముందు చూడాలి"; Authority: "N-I-H, C-D-C వైద్య సమాచారాన్ని ఆధారంగా తీసుకుని... మొదటి అడుగు నుండి పట్టుకుందాం"; Recap: "కొవ్వు... పగిలే మూత... కట్టే గడ్డ. ఈ మూడింటి కలయిక"; CTA: గుండె వెనుక సైన్స్ కోసం subscribe; Comment: Heart Attack, Cardiac Arrest ఒకటే అనుకున్నారా?; Short: నొప్పి ఎడమ చెయ్యి/దవడకి ఎందుకు (Referred pain, Spinal cord అదే అంతస్తు); ending = full video on channel + Follow + Comment
+- **Analogies Used:** కిరీటం (Coronary Arteries), పెచ్చు కట్టిన పుండు (Plaque), గుంత పూడ్చడానికి వచ్చి రోడ్డు మూసిన లారీ (clot), Spinal cord అంతస్తు (referred pain)
+- **Key Cellular Chain:** L-D-L into artery wall -> oxidized -> Macrophages -> Foam cells -> Plaque + fibrous cap -> Inflammation thins cap -> rupture -> Platelets + Fibrin clot -> Cardiomyocytes anaerobic, Lactic acid -> contraction stops, swelling -> twenty-forty min irreversible, inner to outer layer -> Troponin -> scar -> pump weaker; pain, Adrenaline sweat, Lungs backup breathlessness, women atypical
+
+- **Topic:** High Blood Pressure (హై బీపీ) — S017, long + short
+- **Hook Style Used:** Number-decode (నూట ఇరవై మీద ఎనభై: పై/కింది number అర్థం); Intro Closing: "ఆ మార్పుకి నొప్పి ఉండదు... అదే దాని అసలు సమస్య"; Authority: W-H-O నూట ఇరవై ఎనిమిది కోట్లు, సగం మందికి తెలియదు + I-C-M-R ప్రతి ముగ్గురిలో ఒకరు; "...Health Decode లో అక్కడి నుండే మొదలుపెడదాం"; Recap: opener లేకుండా సూటి వాక్యం ("ఒక రోజు వచ్చే నొప్పి కాదు... భారం"); CTA: పైపుల లెక్కల సైన్స్ కోసం subscribe; Comment: Blood పైపులన్నీ పేర్చితే ఎన్ని కిలోమీటర్లు?; Short: నొప్పి ఎందుకు ఉండదు (Baroreceptors reset); ending = full video on channel + Follow + Comment
+- **Analogies Used:** తోట Pipe కి బొటనవేలు (narrowing), కొత్త Rubber pipe vs ఎండిన పాత Pipe (stiffness), బరువులు ఎత్తే చేతి Muscles (heart wall thickening)
+- **Key Cellular Chain:** Output x narrowness -> Kidneys Renin -> Angiotensin Two narrows + Aldosterone salt/water -> Endothelium Nitric Oxide drops -> wall Muscle cells grow, stiff -> cycle -> Heart left wall thick, stiff, weaker pump; Nephrons, Retina, Brain Stroke, faster plaque; no pain nerves + Baroreceptors adapt -> silent
+
+- **Topic:** Low Blood Pressure (లో బీపీ) — S018, long + short
+- **Hook Style Used:** Stand-up scene (కూర్చుని లేస్తే కళ్ల ముందు చీకటి, రెండు సెకన్ల పరుగు పందెం); Intro Closing: "ఆ పరుగు ఆలస్యమైనప్పుడే Low BP సమస్య మొదలవుతుంది"; Authority: "N-I-H సమాచారాన్ని బట్టి... ఒక్కో క్షణం చూద్దాం"; Recap: "అసలు ప్రశ్న number ఎంత అని కాదు... Brain కి Blood చేరుతోందా"; CTA: నిలబడిన ప్రతిసారీ Body సర్దుబాట్ల కోసం subscribe; Comment: ఈ Sensors BP కాపాడుతున్నాయని ఇప్పుడు అర్థమైందా?; Short: స్పృహ తప్పడం = Blood తిరిగి తెచ్చే దారి (Syncope); ending = full video on channel + Follow + Comment
+- **Analogies Used:** బిల్డింగ్ పై అంతస్తుకి నీళ్ళు ఎక్కించే Motor (Brain top floor), పరుగు పందెం (reflex race)
+- **Key Cellular Chain:** Standing -> Gravity pools half to one litre in legs/belly -> less return, less output -> Baroreceptors (neck, aortic arch) less stretch -> Brainstem -> Sympathetic: heart rate up + Noradrenaline vessel tightening; failures: Dehydration, blood loss, age-stiff sensors, nerve disease, Adrenal, sepsis widening, after meals -> Retina greys first, dizziness, Adrenaline sweat, fainting -> lying flat restores Brain flow
+
+- **Topic:** Stroke — S019, long + short
+- **Hook Style Used:** Question + ఎందుకంటే (ఎడమ Brain దెబ్బ -> కుడి Body ఎందుకు? నరాల దారులు Brainstem దగ్గర దాటుతాయి); Intro Closing: "ఏ ప్రాంతానికి Blood ఆగిందనే ఒక్క ప్రశ్నే ఉంటుంది"; Authority: C-D-C వందలో ఎనభై ఏడు + "W-H-O మరియు N-I-H సమాచారం ఆధారంగా... నిమిషాల లెక్కన చూడబోతున్నాం"; Recap: "పైపు దగ్గర మొదలైన ఒక్క అడ్డంకి... వేల Brain Cells దాకా"; CTA: Brain లో ప్రతి నిమిషం జరిగే నష్టం కోసం subscribe; Comment: Brain దారులు దాటి వెళ్తాయని విన్నారా?; Short: ఆ కొద్ది నిమిషాల్లోనే Brain లో నష్టం మొదలవుతుంది (statement hook) (పంతొమ్మిది లక్షల Neurons + Penumbra); ending = full video on channel + Follow + Comment
+- **Analogies Used:** కాలువ ఆగిన పొలం, గట్టు దగ్గర మొక్కలు (Penumbra), Glutamate వరద
+- **Key Cellular Chain:** Ischemic (clot local / Atrial Fibrillation / Carotid plaque) vs Hemorrhagic (BP-weakened artery bursts) -> Brain two percent weight, twenty percent Oxygen -> energy out in minutes -> Sodium pumps fail, swelling -> Glutamate flood -> Calcium entry -> Enzymes, Excitotoxicity -> Core vs Penumbra -> Microglia, Inflammation, swelling -> side-crossed weakness, face droop, left speech centres, vision, Cerebellum balance, bleed headache

@@ -19,7 +19,9 @@ Usage:  python sheet.py <health|dark|zumba> <command> ...
                                           reduced to hook/intro, questions, authority line, ending (user edit wins)
   overlap <row>                           shared 4-word phrases with other rows
   check-result <row> <result.txt>         TEMPLATES CHECK=result, CHECK=DONE
-  fix <row> <long|short> <fixed.txt> <result.txt>   CHECK=FIX only: fixed text -> *-UPDATED, result, CHECK=DONE
+  fix <row> <long|short> <fixed.txt> <result.txt>   CHECK=FIX / FIX ALL: fixed text -> *-UPDATED, result, CHECK=DONE
+  dropdown                                add "FIX ALL" to the CHECK dropdown (run once per channel)
+  (CHECK=FIX ALL in any row: pending lists every row whose TEMPLATES CHECK starts with REPEATED as fix=true)
 python sheet.py selftest
 """
 import json, re, sys
@@ -35,7 +37,7 @@ CHANNELS = {
     "zumba": {"tab": "Zumba-Fitness", "last": "H", "long": None, "short": "D", "run": "E",
               "long_user": None, "short_user": "F", "result": "G", "check": "H"},
 }
-STATES = {"START", "RUNNING", "DONE", "ERROR", "FIX"}
+STATES = {"START", "RUNNING", "DONE", "ERROR", "FIX", "FIX ALL"}
 
 
 def writable(ch):
@@ -114,6 +116,21 @@ def has_text(ch, r):
     return bool(t["long"] or t["short"])
 
 
+def add_fix_all(ch):
+    c = CHANNELS[ch]
+    col = ord(c["check"]) - ord("A")
+    g = api().get(spreadsheetId=SID, ranges=[f"{c['tab']}!{c['check']}2"],
+                  fields="sheets(properties(sheetId),data(rowData(values(dataValidation))))").execute()["sheets"][0]
+    dv = g["data"][0]["rowData"][0]["values"][0]["dataValidation"]
+    vals = [v["userEnteredValue"] for v in dv["condition"]["values"]]
+    if "FIX ALL" not in vals:
+        vals.insert(vals.index("FIX") + 1 if "FIX" in vals else len(vals), "FIX ALL")
+    rule = {**dv, "condition": {"type": "ONE_OF_LIST", "values": [{"userEnteredValue": v} for v in vals]}}
+    rng = {"sheetId": g["properties"]["sheetId"], "startRowIndex": 1, "startColumnIndex": col, "endColumnIndex": col + 1}
+    api().batchUpdate(spreadsheetId=SID, body={"requests": [{"setDataValidation": {"range": rng, "rule": rule}}]}).execute()
+    print(ch, vals)
+
+
 def selftest():
     assert updates("health", 5, {"D": "x", "F": "DONE"})[0]["range"] == "Health-Decode!D5"
     assert updates("zumba", 5, {"D": "x", "E": "DONE"})[1]["range"] == "Zumba-Fitness!E5"
@@ -141,10 +158,20 @@ def main(a):
     if len(a) < 2 or a[0] not in CHANNELS:
         return print(__doc__)
     ch, cmd, c = a[0], a[1], CHANNELS[a[0]]
+    if cmd == "dropdown":  # adds "FIX ALL" to the CHECK column dropdown (keeps the other options)
+        return add_fix_all(ch)
     if cmd == "pending":
-        p = [{"row": r["row"], "id": r["A"], "topic": r["B"], "extra": r["C"],
-              "run": r[c["run"]] == "START", "check": r[c["check"]] == "START", "fix": r[c["check"]] == "FIX"}
-             for r in rows(ch) if r[c["run"]] == "START" or r[c["check"]] in ("START", "FIX")]
+        rs = rows(ch)
+        fix_all = any(r[c["check"]] == "FIX ALL" for r in rs)  # FIX ALL in ANY row = fix every REPEATED row of the tab
+        p = []
+        for r in rs:
+            rep = r[c["result"]].startswith("REPEATED")
+            e = {"row": r["row"], "id": r["A"], "topic": r["B"], "extra": r["C"],
+                 "run": r[c["run"]] == "START", "check": r[c["check"]] == "START",
+                 "fix": r[c["check"]] == "FIX" or (fix_all and rep and r[c["check"]] != "RUNNING"),
+                 "trigger": r[c["check"]] == "FIX ALL"}  # trigger rows that are not REPEATED: just set CHECK=DONE
+            if e["run"] or e["check"] or e["fix"] or e["trigger"]:
+                p.append(e)
         return print(json.dumps(p, ensure_ascii=False, indent=1))
     if cmd == "status":
         row, kind, state = int(a[2]), a[3], a[4]

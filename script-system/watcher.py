@@ -24,6 +24,7 @@ ROOT = HERE.parent
 LOG = HERE / "watcher.log"
 LOCK = HERE / "watcher.lock"
 POLL_SECONDS = 60
+LIMIT_WAIT = 20 * 60  # after a usage-limit stop, wait before trying again
 RUN_TIMEOUT_MIN = 90
 CHANNELS = ("health", "zumba", "dark")
 ALLOWED = ["Read", "Glob", "Grep", "WebSearch", "WebFetch", "Skill", "Agent",
@@ -70,6 +71,7 @@ def run_claude():
             log(f"claude exit {r.returncode}, ${d.get('total_cost_usd', 0):.2f}: {(d.get('result') or '').strip()[-300:]}")
             for x in d.get("permission_denials") or []:  # what the run wanted but was not allowed
                 log(f"DENIED {x.get('tool_name')}: {json.dumps(x.get('tool_input'), ensure_ascii=False)[:300]}")
+            return r.returncode and "hit your" in (d.get("result") or "")  # usage limit: rows stay as they are
         except ValueError:
             log(f"claude exit {r.returncode}: {(r.stdout or r.stderr).strip()[-300:]}")
     except subprocess.TimeoutExpired:
@@ -80,7 +82,9 @@ def once():
     rows = pending()
     if rows:
         log(f"START found {rows} -> running claude")
-        run_claude()
+        if run_claude():  # usage limit hit: do NOT mark ERROR, loop() waits and retries later
+            log("usage limit -> rows kept, retry later")
+            return "LIMIT"
         stuck = set(rows) & set(pending() or [])  # run ended but row still START: mark ERROR, else it re-runs every minute
         for ch, row, col in stuck:
             sheet(ch, "status", row, col, "ERROR")
@@ -100,8 +104,7 @@ def loop():
     log("watcher started")
     try:
         while True:
-            once()
-            time.sleep(POLL_SECONDS)
+            time.sleep(LIMIT_WAIT if once() == "LIMIT" else POLL_SECONDS)
     finally:
         LOCK.unlink(missing_ok=True)
 

@@ -30,6 +30,7 @@ Calm-tone rule (Module 2 / Module 3) still wins over any replacement here.
   - `మార్గదర్శకాల ప్రకారం` → `W-H-O reports ప్రకారం`, `A-C-S-M research ప్రకారం`
   - `ప్రమాద ఘంటికలు` → `శరీరం ఇచ్చే సంకేతాలు`, `మార్పులు`
 
+- **Medical doubts CTA (NEVER USE — host educator, doctor కాదు; user 2026-12-02):** `డౌట్`, `సందేహా`, `మీ ప్రశ్నలు`, `ఆరోగ్య ప్రశ్న`.
 - **Old CTA lines (NEVER USE):** `Related Video`, `Subscribe`, `subscribe చేసుకోండి`, `Bell icon`, `DM`.
 - **Problem-to-solution transition templates (NEVER USE):** `పని మొదలవుతుంది`, `అసలు మ్యాజిక్`, `అసలు magic`, `ఇక్కడే అసలు మార్పు మొదలవుతుంది` (01 §1.9 లోని 4 angles వాడాలి).
 - **Studies/reports-say verbs (NEVER USE — translated sound):** `చెబుతున్నాయి`, `చెప్తున్నాయి`, `అంటున్నాయి`, `సూచిస్తున్నాయి`, `చూపిస్తున్నాయి`, `వెల్లడిస్తున్నాయి`, `తెలుపుతున్నాయి`, `హెచ్చరిస్తున్నాయి` (బదులు: source పేరు + ప్రకారం, లేదా ...లో తేలింది).

@@ -46,16 +46,18 @@ Only for Zumba Fitness. Other channels never use these files.
 
 **5.0 Topic Understanding (రాసే ముందు):** (1) Topic అసలు ఏంటి? (2) Audience కి తెలియాల్సిన అతి ముఖ్యమైన విషయం ఏంటి? (3) దీనికి కారణం ఏంటి? (4) Body / కండరాల లోపల ఏం జరుగుతుంది? (5) ఈ topic ఎందుకు ఆసక్తికరం / ముఖ్యం? (6) చివరికి viewer కి ఏం అర్థం కావాలి? — ఈ జవాబుల నుండే opening, flow ఎంచుకోవాలి.
 
-**5.0a Opening Approaches (ఉదాహరణలు మాత్రమే, fixed templates కాదు):** ప్రతి video ని ప్రశ్న, షాక్ నిజం, లేదా డ్రామా వాక్యంతో automatic గా మొదలుపెట్టకూడదు. Topic కి సరిపోయేది ఎంచుకోవాలి; 05 log లోని తాజా scripts లో వాడిన approach వరుసగా రిపీట్ కాకూడదు:
-- **Direct explanation:** *"Workout తర్వాత కూడా కొంతసేపు Body ఎక్కువ Oxygen వాడుతూనే ఉంటుంది. దీన్నే EPOC అంటారు."*
-- **Everyday situation:** *"Zumba పాట మొదలైన రెండు నిమిషాలకే ఊపిరి వేగం పెరుగుతుంది, ఒంట్లో వేడి మొదలవుతుంది."*
-- **Misconception:** *"ఎక్కువసేపు నడిస్తేనే ఎక్కువ Calories ఖర్చవుతాయని అనుకోవడం సరైంది కాదు. వేగం, తీవ్రతను బట్టి అది మారుతుంది."*
-- **Scientific fact:** *"మన Heart రోజంతా ఆగకుండా Blood ని పంప్ చేస్తుంది. ప్రతి కొట్టుకోవడం వెనుక కండరాలు ముడుచుకుని, మళ్ళీ వెడల్పు అవుతాయి."*
-- **Consequence:** *"Body లో నీళ్ళు బాగా తగ్గితే Blood ప్రవాహం నుండి ఒంటి వేడి కంట్రోల్ వరకు చాలా పనులపై ప్రభావం పడుతుంది."*
-- **Process already happening:** *"Heart నుండి బయలుదేరిన Blood, Body అంతా తిరిగి మళ్ళీ Heart కే వస్తుంది. ఇది ఆగకుండా జరుగుతూనే ఉంటుంది."*
-- **Specific observation:** *"రాత్రంతా నిద్రపోయినా, ఉదయం లేవగానే కొంతమందికి ఇంకా అలసటగానే ఉంటుంది."*
-- **Cause / Comparison / Contrast** కూడా topic కి సరిపోతే వాడొచ్చు.
-- ఒకే topic ని చాలా రకాలుగా మొదలుపెట్టొచ్చు (ఉదా: Migraine → direct explanation / కళ్ళ ముందు కనిపించే మార్పు / Brain mechanism / రోజువారీ అనుభవం). పై ఉదాహరణలను copy చేయకూడదు — variation అర్థం చేసుకుని కొత్త opening రాయాలి.
+**5.0a Topic-First Opening (user, 2026-12-02 — ప్రతి script, long + short; delayed hooks వద్దు):**
+- **వాక్యం 1 లోనే** అసలు topic పేరు (workout / body response / core topic) + దాని ముఖ్యమైన కనిపించే లక్షణం / ప్రభావం ఉండాలి. Viewer కి మొదటి 3 సెకన్లలోనే topic తెలియాలి. Frame: *"[Topic పేరు] అనే [category] వల్ల [ప్రభావం 1], [ప్రభావం 2] కనిపిస్తాయి."*
+- ❌ Mystery buildup, delayed reveal, topic పేరు లేకుండా లక్షణాలు మాత్రమే: `ఈ మూడు లక్షణాలు కనిపిస్తే...`, `మనం ఇప్పుడు తెలుసుకోబోయే...`.
+- **వాక్యం 2 నుండే** నేరుగా anatomy / కణాల mechanism లోకి — సహజమైన వాడుక Telugu-English లో. `X మన లోపల ఎలా పనిచేస్తుందో చూద్దాం` లాంటి filler / documentary మాటలు వద్దు.
+- Topic పేరు వాక్యం 1 లో ఉంచుతూ, వాక్యం 1 wording ప్రతి script కి మారాలి; 05 log లోని తాజా scripts లో వాడిన approach వరుసగా రిపీట్ కాకూడదు. కింది approaches ఉదాహరణలు మాత్రమే, fixed templates కాదు:
+- **Category frame:** *"DOMS అనే కండరాల నొప్పి వస్తే, కొత్తగా Zumba చేసిన తర్వాతి రోజు కాళ్ళు బిగుసుకుని మెట్లు దిగడం కష్టమవుతుంది."*
+- **Direct explanation:** *"EPOC వల్ల Zumba ఆపిన తర్వాత కూడా కొంతసేపు ఊపిరి వేగంగా, ఒళ్ళు వేడిగానే ఉంటాయి."*
+- **Misconception:** *"Calorie burn నడిచిన సమయం మీద కాదు, కదలికల వేగం, తీవ్రత మీద ఎక్కువగా ఆధారపడుతుంది."*
+- **Consequence:** *"Dehydration వస్తే Workout మధ్యలోనే తల తిరగడం, త్వరగా అలసిపోవడం మొదలవుతాయి."*
+- **Specific observation:** *"Runner's High వల్ల Zumba అయిపోయాక ఒళ్ళు అలసినా మనసు తేలికగా అనిపిస్తుంది."*
+- **Cause / Comparison / Contrast** కూడా topic కి సరిపోతే వాడొచ్చు — topic పేరు వాక్యం 1 లోనే.
+- ఒకే topic ని చాలా రకాలుగా మొదలుపెట్టొచ్చు (ఉదా: Migraine → topic పేరుతోనే direct explanation / కళ్ళ ముందు కనిపించే మార్పు / Brain mechanism / రోజువారీ అనుభవం). పై ఉదాహరణలను copy చేయకూడదు — variation అర్థం చేసుకుని కొత్త opening రాయాలి.
 - ❌ *"X ఎలా వస్తుందో మీకు తెలుసా? అసలు దీని వెనుక ఏం జరుగుతుందో తెలుసుకుందాం."* ✅ మొదటి వాక్యం నుండే అసలు సమాచారం.
 
 **5.0b Explanation Flow:** ప్రతి script ని Definition → Cause → Symptoms → Mechanism → Result → Conclusion ఒక్క క్రమంలోనే రాయకూడదు. Topic ని బట్టి ఎంచుకోవాలి (optional, ఇంకా కొత్తవి కూడా తయారు చేయొచ్చు): Observation → Reason → Internal mechanism → Result · Definition → ఎలా develop అవుతుంది → లోపల మార్పు → Effects · Everyday situation → Science → ముఖ్యమైన detail → Conclusion · Misconception → అసలు నిజం → Evidence → Explanation · Process → తర్వాత ఏం జరుగుతుంది → ఎందుకు → Final outcome · Problem → Internal mechanism → ఊహించని consequence → Explanation · Comparison → Difference → కారణం · Event → Step-by-step mechanism → దాని ప్రాముఖ్యత. వరుస scripts లో ఒకే flow రిపీట్ కాకూడదు.
@@ -65,7 +67,7 @@ Only for Zumba Fitness. Other channels never use these files.
 5.0, 5.0a, 5.0b Shorts కి కూడా వర్తిస్తాయి (04 లోని length, ending నియమాలు మారవు).
 
 1. **దశ 1 — Opening & Fresh Topic Reveal:**
-   - 5.0a లో topic కి సరిపోయే approach తో మొదలుపెట్టాలి. Workout లో అనుభవం ఉన్న ఫీలింగ్ (చెమటలు, ఆయాసం, గుండె దడ, తర్వాతి రోజు కండరాల నొప్పి) నుండి మొదలుపెట్టడం ఒక option మాత్రమే.
+   - 5.0a లో topic కి సరిపోయే approach తో మొదలుపెట్టాలి. Workout లో అనుభవం ఉన్న ఫీలింగ్ (చెమటలు, ఆయాసం, గుండె దడ, తర్వాతి రోజు కండరాల నొప్పి) నుండి మొదలుపెట్టడం ఒక option మాత్రమే. ఏ approach అయినా వాక్యం 1 లో topic పేరు తప్పనిసరి.
    - **Intro Closing Variety Rule:** మొదటి పేరా చివర్లో ప్రతిసారీ *"ఈ వీడియోలో... తెలుసుకుందాం"* అనే ఒకే వాక్యం రిపీట్ కాకుండా, ప్రతి వీడియోకు కొత్తగా, సహజంగా టాపిక్‌లోకి అడుగుపెట్టాలి.
 
 2. **దశ 2 — Definition & Science Authority Line:**

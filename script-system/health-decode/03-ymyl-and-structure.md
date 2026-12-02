@@ -45,18 +45,21 @@ Only for Health Decode. Zumba Fitness and The Dark World never use these files.
 
 **5.0 Topic Understanding (రాసే ముందు):** (1) Topic అసలు ఏంటి? (2) Audience కి తెలియాల్సిన అతి ముఖ్యమైన విషయం ఏంటి? (3) దీనికి కారణం ఏంటి? (4) శరీరం లోపల ఏం జరుగుతుంది? (5) ఈ topic ఎందుకు ఆసక్తికరం / ముఖ్యం? (6) చివరికి viewer కి ఏం అర్థం కావాలి? — ఈ జవాబుల నుండే opening, flow ఎంచుకోవాలి.
 
-**5.0a Opening Approaches (ఉదాహరణలు మాత్రమే, fixed templates కాదు):** ప్రతి video ని ప్రశ్న, షాక్ నిజం, లేదా డ్రామా వాక్యంతో automatic గా మొదలుపెట్టకూడదు. Topic కి సరిపోయేది ఎంచుకోవాలి; 05 log లోని తాజా scripts లో వాడిన approach వరుసగా రిపీట్ కాకూడదు:
-- **Direct explanation:** *"శరీరంలో Insulin ఉన్నా, కొన్నిసార్లు కణాలు దానికి సరిగ్గా స్పందించవు. ఈ స్థితినే Insulin Resistance అంటారు."*
-- **Everyday situation:** *"భోజనం తర్వాత కొంతమందికి గుండె భాగంలో మంట మొదలవుతుంది. పడుకున్నప్పుడు ఇది ఇంకా ఎక్కువగా అనిపిస్తుంది."*
-- **Cause:** *"Lungs లోకి గాలి వెళ్లే దారుల్లో వాపు వచ్చి అవి ఇరుకుగా మారినప్పుడు ఊపిరి తీసుకోవడం కష్టమవుతుంది."*
-- **Misconception:** *"పొట్ట బయట కనిపించే కొవ్వు ఒక్కటే కాదు. పొట్ట లోపల అవయవాల చుట్టూ కూడా కొవ్వు పేరుకుపోవచ్చు."*
-- **Scientific fact:** *"మన Brain గట్టి పుర్రె లోపల ఉంటుంది. అందుకే అక్కడ వాపు వస్తే, పెరగడానికి స్థలం ఉండదు."*
-- **Comparison:** *"Arteries, Veins రెండూ Blood ని తీసుకెళ్తాయి. కానీ అవి తీసుకెళ్లే దిశ, వాటి గోడలు వేరు."*
-- **Consequence:** *"Vitamin B12 బాగా తగ్గితే కొత్త Red Blood Cells తయారీతో పాటు నరాల పని కూడా దెబ్బతినొచ్చు."*
-- **Process already happening:** *"మనం మింగిన ముద్ద వెంటనే కడుపులోకి చేరదు. ముందు అన్నవాహిక ద్వారా కిందకు ప్రయాణిస్తుంది."*
-- **Specific observation:** *"కొంతమందికి తలనొప్పి మొదలయ్యే ముందు, కళ్ళ ముందు మెరిసే గీతలు నెమ్మదిగా పెద్దవవుతాయి."*
-- **Contrast:** *"మామూలు కణాలు ఒక పద్ధతి ప్రకారం పెరుగుతాయి. కానీ Cancer లో కొన్ని కణాలు ఆ కంట్రోల్ కోల్పోతాయి."*
-- ఒకే topic ని చాలా రకాలుగా మొదలుపెట్టొచ్చు (ఉదా: Migraine → direct explanation / కళ్ళ ముందు కనిపించే మార్పు / Brain mechanism / రోజువారీ అనుభవం). పై ఉదాహరణలను copy చేయకూడదు — variation అర్థం చేసుకుని కొత్త opening రాయాలి.
+**5.0a Topic-First Opening (user, 2026-12-02 — ప్రతి script, long + short; delayed hooks వద్దు):**
+- **వాక్యం 1 లోనే** అసలు topic పేరు (disease / organ issue / core topic) + దాని ముఖ్యమైన కనిపించే లక్షణం / ప్రభావం ఉండాలి. Viewer కి మొదటి 3 సెకన్లలోనే topic తెలియాలి. Frame: *"[Disease పేరు] అనే [category] వస్తే [లక్షణం 1], [లక్షణం 2] కనిపిస్తాయి."*
+- ❌ Mystery buildup, delayed reveal, topic పేరు లేకుండా లక్షణాలు మాత్రమే: `ఈ మూడు లక్షణాలు కనిపిస్తే...`, `మనం ఇప్పుడు తెలుసుకోబోయే...`.
+- **వాక్యం 2 నుండే** నేరుగా anatomy / కణాల mechanism లోకి — సహజమైన వాడుక Telugu-English లో. `X మన లోపల ఎలా పనిచేస్తుందో చూద్దాం` లాంటి filler / documentary మాటలు వద్దు.
+- Topic పేరు వాక్యం 1 లో ఉంచుతూ, వాక్యం 1 wording ప్రతి script కి మారాలి; 05 log లోని తాజా scripts లో వాడిన approach వరుసగా రిపీట్ కాకూడదు. కింది approaches ఉదాహరణలు మాత్రమే, fixed templates కాదు:
+- **Category frame:** *"Meningitis అనే Brain పొరల ఇన్ఫెక్షన్ వస్తే జ్వరం, తలనొప్పితో పాటు మెడ కర్రలా బిగుసుకుపోతుంది."*
+- **Everyday situation:** *"Acidity ఉన్నవారికి భోజనం తర్వాత గుండె భాగంలో మంట మొదలవుతుంది, పడుకుంటే అది ఇంకా పెరుగుతుంది."*
+- **Cause:** *"Asthma లో Lungs లోకి గాలి వెళ్లే దారులు వాచి ఇరుకుగా మారడంతో ఊపిరి తీసుకోవడం కష్టమవుతుంది."*
+- **Misconception:** *"Visceral Fat పొట్ట బయట కనిపించదు, పొట్ట లోపల Liver, పేగుల చుట్టూ పేరుకుపోతుంది."*
+- **Scientific fact:** *"Brain Swelling వచ్చినప్పుడు గట్టి పుర్రె లోపల పెరగడానికి స్థలం లేక తలలో ఒత్తిడి పెరుగుతుంది."*
+- **Comparison:** *"Arteries, Veins రెండూ Blood ని తీసుకెళ్తాయి, కానీ అవి తీసుకెళ్లే దిశ, వాటి గోడలు వేరు."*
+- **Consequence:** *"Vitamin B12 Deficiency వస్తే అలసటతో పాటు కాళ్ళు, చేతుల్లో తిమ్మిర్లు మొదలవుతాయి."*
+- **Specific observation:** *"Migraine ఉన్న కొంతమందికి తలనొప్పి రాకముందే కళ్ళ ముందు మెరిసే గీతలు కనిపిస్తాయి."*
+- **Contrast:** *"Cancer లో కొన్ని కణాలు మామూలు కణాల్లా పద్ధతిగా పెరగకుండా, కంట్రోల్ కోల్పోయి పెరుగుతూనే ఉంటాయి."*
+- ఒకే topic ని చాలా రకాలుగా మొదలుపెట్టొచ్చు (ఉదా: Migraine → topic పేరుతోనే direct explanation / కళ్ళ ముందు కనిపించే మార్పు / Brain mechanism / రోజువారీ అనుభవం). పై ఉదాహరణలను copy చేయకూడదు — variation అర్థం చేసుకుని కొత్త opening రాయాలి.
 - ❌ *"X ఎలా వస్తుందో మీకు తెలుసా? అసలు దీని వెనుక ఏం జరుగుతుందో తెలుసుకుందాం."* ✅ మొదటి వాక్యం నుండే అసలు సమాచారం.
 
 **5.0b Explanation Flow:** ప్రతి script ని Definition → Cause → Symptoms → Mechanism → Result → Conclusion ఒక్క క్రమంలోనే రాయకూడదు. Topic ని బట్టి ఎంచుకోవాలి (optional, ఇంకా కొత్తవి కూడా తయారు చేయొచ్చు): Observation → Reason → Internal mechanism → Result · Definition → ఎలా develop అవుతుంది → లోపల మార్పు → Effects · Everyday situation → Science → ముఖ్యమైన detail → Conclusion · Misconception → అసలు నిజం → Evidence → Explanation · Process → తర్వాత ఏం జరుగుతుంది → ఎందుకు → Final outcome · Problem → Internal mechanism → ఊహించని consequence → Explanation · Comparison → Difference → కారణం · Event → Step-by-step mechanism → దాని ప్రాముఖ్యత. వరుస scripts లో ఒకే flow రిపీట్ కాకూడదు.
@@ -66,7 +69,7 @@ Only for Health Decode. Zumba Fitness and The Dark World never use these files.
 5.0, 5.0a, 5.0b Shorts కి కూడా వర్తిస్తాయి (04 లోని length, ending నియమాలు మారవు).
 
 1. **దశ 1 — Opening & Fresh Topic Reveal:**
-   - 5.0a లో topic కి సరిపోయే approach తో మొదలుపెట్టాలి. వ్యూయర్‌కు అనుభవం ఉన్న శారీరక స్థితి (చలి జ్వరం, కడుపులో మంట, ఆయాసం) నుండి మొదలుపెట్టడం ఒక option మాత్రమే.
+   - 5.0a లో topic కి సరిపోయే approach తో మొదలుపెట్టాలి. వ్యూయర్‌కు అనుభవం ఉన్న శారీరక స్థితి (చలి జ్వరం, కడుపులో మంట, ఆయాసం) నుండి మొదలుపెట్టడం ఒక option మాత్రమే. ఏ approach అయినా వాక్యం 1 లో topic పేరు తప్పనిసరి.
    - **Intro Closing Variety Rule:** మొదటి పేరా చివర్లో ప్రతిసారీ *"ఈ వీడియోలో... తెలుసుకుందాం"* అనే ఒకే వాక్యం రిపీట్ కాకుండా, ప్రతి వీడియోకు కొత్తగా, సహజంగా టాపిక్‌లోకి అడుగుపెట్టాలి.
 
 2. **దశ 2 — Cellular Definition & Science Authority Line:**
@@ -89,17 +92,16 @@ Only for Health Decode. Zumba Fitness and The Dark World never use these files.
    - లోపల జరిగే ఈ కణాల పోరాటం, chemicals బయటకు రావడం వల్ల జ్వరం, చలి, నొప్పి, అలసట, లేదా ఆయాసం లాంటి లక్షణాలు అసలు ఎందుకు పుడతాయో పూర్తి బయోలాజికల్ చైన్ వివరించాలి.
 
 7. **దశ 7 — Direct Science Recap, Mid-Video Rule & Single End CTA:**
-   - **Mid-Video Subscribe Rule:** స్క్రిప్ట్ 2 నుండి 5 నిమిషాల లోపు ఉంటే మధ్యలో Subscribe అడగకూడదు. ఒకవేళ టాపిక్ పెద్దదై స్క్రిప్ట్ **6 నుండి 7 నిమిషాలు** వస్తే మాత్రమే, దశ 5 తర్వాత కేవలం 3 సెకన్ల లైన్ (ఉదాహరణ భావం: *"ఇలాంటి cellular science మీకు నచ్చితే subscribe చేసుకోండి... మరి బయటకు ఈ లక్షణాలు అసలు ఎందుకు పుడతాయి?"*) పెట్టాలి.
+   - **Mid-Video Follow Rule:** స్క్రిప్ట్ 2 నుండి 5 నిమిషాల లోపు ఉంటే మధ్యలో Follow అడగకూడదు. ఒకవేళ టాపిక్ పెద్దదై స్క్రిప్ట్ **6 నుండి 7 నిమిషాలు** వస్తే మాత్రమే, దశ 5 తర్వాత కేవలం 3 సెకన్ల లైన్ (ఉదాహరణ భావం: *"ఇలాంటి cellular science మీకు నచ్చితే Follow అవ్వండి... మరి బయటకు ఈ లక్షణాలు అసలు ఎందుకు పుడతాయి?"*) పెట్టాలి.
    - **Ending Rule:** చివర్లో 2 వాక్యాల్లో సైన్స్ సారాంశం + డాక్టర్ సంప్రదింపు సూచన (సహజంగా మారుస్తూ), ఆ తర్వాత కింది **Closing CTA** మాత్రమే.
-   - **Closing CTA (Topic Question + Comment + Subscribe) — సరిగ్గా 2 వాక్యాలు, రోజువారీ వాడుక తెలుగులో:**
-     - **వాక్యం 1 — Topic-Specific Curiosity Question:** ఆ video లోని అవయవం / బయోలాజికల్ ప్రక్రియకే కనెక్ట్ అయ్యే ఒక కొత్త, ఆలోచింపజేసే ప్రశ్న. ఒకే ప్రశ్న రెండు videos లో రాకూడదు (05 log చెక్ చేయాలి).
-     - **వాక్యం 2 — Comment + Subscribe CTA:** సమాధానం Comment లో చెప్పమని, ఇలాంటి science-backed body insights కోసం Health Decode ని Subscribe చేయమని సహజంగా అడగాలి.
-     - Tone: ఆసక్తికరమైన మాటలు ముగిస్తున్న ఫ్రెండ్ లాగా warm, curious. ప్రతి video కి ఒకే మూస వాక్యం, "కుటుంబంలో చేరండి", "Bell icon నొక్కండి" వద్దు.
-     - **Reference styles (ప్రతిసారీ style మార్చాలి, వాక్యాలు copy చేయకూడదు):**
-       - Lungs: *"మామూలు జలుబుకి, Pneumonia కి తేడా ఏ దగ్గర మొదలవుతుందని మీరు అనుకుంటున్నారు? మీ ఆలోచన Comment లో రాయండి, మన ఒంటి లోపలి ఇలాంటి నిజాల కోసం Health Decode ని Subscribe చేసుకోండి!"*
-       - Gut: *"మన కడుపులోని పేగుల్లో రెండో Brain ఉందని వినగానే మీకు ఏమనిపించింది? కింద Comment లో చెప్పండి, ఇలాంటి మరిన్ని హెల్త్ సైన్స్ వీడియోల కోసం Health Decode కి Subscribe అవ్వండి!"*
-       - Sleep / Brain: *"రాత్రి నిద్రలో మన Brain తనను తాను శుభ్రం చేసుకుంటుందనే విషయం మీకు ముందే తెలుసా? Comment లో పంచుకోండి, రోజూ మన శరీరం గురించి కొత్త విషయాలు తెలుసుకోవడానికి Health Decode ని Subscribe చేసుకోండి!"*
-       - Sugar: *"మన Brain ఒక్కటే రోజూ ఒంట్లోని Glucose లో ఎంత భాగం వాడుకుంటుందో మీ అంచనా ఏంటి? మీ గెస్ Comment లో రాయండి, ఇలాంటి కణాల కథల కోసం Health Decode కి Subscribe అవ్వండి!"*
+   - **Closing CTA (Next Topic + Comment + Follow — user, 2026-12-02) — సరిగ్గా 2 వాక్యాలు, రోజువారీ వాడుక తెలుగులో:**
+     - Host ఒక educator, doctor కాదు — viewers ని medical doubts, సొంత ఆరోగ్య ప్రశ్నలు, లక్షణాల గురించి అడగమని ఎప్పుడూ చెప్పకూడదు (`మీ డౌట్స్ Comment లో అడగండి` ❌).
+     - **వాక్యం 1 — Next Topic Request:** తర్వాత ఏ health / science topic వివరించాలో Comment లో చెప్పమని అడగాలి. ప్రతి video కి wording మారాలి, ఈ video topic కి సహజంగా కలపొచ్చు (05 log చెక్ చేయాలి).
+     - **వాక్యం 2 — Follow CTA:** ఇలాంటి science వివరణల కోసం Health Decode ని Follow అవ్వమని సహజంగా అడగాలి.
+     - Tone: warm, curious ఫ్రెండ్ లాగా. ఒకే మూస వాక్యం, "కుటుంబంలో చేరండి", "Bell icon నొక్కండి" వద్దు.
+     - **Reference styles (ప్రతిసారీ మార్చాలి, copy చేయకూడదు):**
+       - *"మన శరీరంలో ఇంకా ఏ భాగం ఎలా పనిచేస్తుందో తెలుసుకోవాలనుకుంటున్నారు? ఆ topic Comment లో రాయండి. ఇలాంటి వివరణల కోసం Health Decode ని Follow అవ్వండి!"*
+       - *"Brain తర్వాత ఏ అవయవం గురించి వీడియో చేయాలో కింద Comment లో చెప్పండి. Body లోపలి science కోసం Health Decode ని Follow అవ్వండి!"*
 
 ### 5.1 Retention & Visual-Anchor Rules (ఆడియో & వీడియో సింక్ కోసం)
 - **60-Second Open-Loop Bridge:** ప్రతి 60 నుండి 90 సెకన్లకు ఒక దశ నుండి తర్వాతి దశకు వెళ్లే ముందు ఆసక్తిని నిలబెట్టే ఒక చిన్న ప్రశ్న లేదా ట్రాన్సిషన్ (*"మరి దీనికి మన Body ఎలా స్పందిస్తుంది?"*) పెట్టాలి. ప్రతిసారీ ప్రశ్న కాదు — ఎక్కువసార్లు సమాచారంతోనే సహజంగా కలిపే వాక్యం; కృత్రిమ suspense వద్దు.

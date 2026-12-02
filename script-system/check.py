@@ -7,7 +7,7 @@ Usage:  python script-system/check.py <health|zumba|dark> <script.txt> [...]   e
 import re, sys
 from pathlib import Path
 
-RULES = Path(__file__).parent / "rules"
+RULES = Path(__file__).parent  # each channel folder sits next to this file
 FOLDER = {"health": "health-decode", "zumba": "zumba-fitness", "dark": "dark-world"}
 CITE = {"health": r"W-H-O|I-C-M-R|C-D-C|N-I-H", "zumba": r"W-H-O|I-C-M-R|C-D-C|N-I-H|A-C-S-M"}
 RAW_ACRONYMS = r"\b(WHO|ICMR|CDC|NIH|ACSM|NASA|ISRO|ESA|CERN|NOAA|IMD)\b"

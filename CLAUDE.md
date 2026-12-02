@@ -14,18 +14,19 @@ Research a topic in English -> write a natural Telugu narration script in the us
 | Path | What it is |
 |---|---|
 | `.claude/skills/script/SKILL.md` | Status (no rules) + research mechanics |
-| `script-system/rules/health-decode/` | ALL Health Decode rules, nothing else: 01-style-dna (Directive, Module 1.1-1.6, 2), 02-style-examples (1.7 training pack), 03-ymyl-and-structure (3-5), 04-shorts-tts (6-7), 05-past-scripts-log (9 + log), 06-banned-words (8 + 10: every banned word of the channel, by section) |
-| `script-system/rules/zumba-fitness/` | ALL Zumba Fitness rules: same 6-file layout, adapted to fitness science (independent copy made 2026-11-22; never sync with health-decode/) |
-| `script-system/rules/dark-world/` | ALL Dark World rules: 01-style-dna (voice; narrator opinion in LONG videos only), 02-style-examples, 03-monetization-and-structure (3-5), 04-shorts-tts (6-7), 05-past-scripts-log (9), 06-banned-words (8 + 10: word bans, gossip, limited frames, monetization words); `sample_content.txt` = style reference only (2026-11-22) |
+| `script-system/health-decode/` | ALL Health Decode rules, nothing else: writingdna (Directive, Module 1.1-1.6, 2), 02-style-examples (1.7 training pack), 03-ymyl-and-structure (3-5), 04-shorts-tts (6-7), 05-past-scripts-log (9 + log), 06-banned-words (8 + 10: every banned word of the channel, by section) |
+| `script-system/zumba-fitness/` | ALL Zumba Fitness rules: same 6-file layout, adapted to fitness science (independent copy made 2026-11-22; never sync with health-decode/) |
+| `script-system/dark-world/` | ALL Dark World rules: writingdna (voice; narrator opinion in LONG videos only), 02-style-examples, 03-monetization-and-structure (3-5), 04-shorts-tts (6-7), 05-past-scripts-log (9), 06-banned-words (8 + 10: word bans, gossip, limited frames, monetization words); `sample_content.txt` = style reference only (2026-11-22) |
+| `script-system/epic-mythology/` | Ramayana + Mahabharata channel. writingdna.md is EMPTY: no rules yet, do not write scripts until the user gives them |
 | `script-system/check.py` | Script checker per channel; reads 06-banned-words.md live. `selftest` command |
 | `script-system/sheet.py` | Google Sheet connector, tabs "Health-Decode" + "Dark-World" (long+short, A-J) and "Zumba-Fitness" (short only, A-H). Never writes *-UPDATED user columns. `selftest` command |
 | `script-system/credentials/service-account.json` | Google service-account key (gitignored, never commit) |
-| `output/YYYY-MM-DD-<slug>/` | per-script outputs: facts.md, script.txt / short.txt (old.txt = imported old version) |
+| `script-system/<channel>/scripts/YYYY-MM-DD-<slug>/` | per-script outputs of THAT channel only: facts.md, script.txt / short.txt (old.txt = imported old version). |
 | `sample script/` | User's old sample scripts (Health-decode.txt removed). NOT analyzed, NOT used |
 
 ## Rules for future changes
 - **No file over 450 lines**: split code into modules.
-- **Three rule categories that never mix:** each has its own folder in `script-system/rules/` (`health-decode/`, `zumba-fitness/`, `dark-world/`) with its own Writing DNA. A script for one channel reads only that folder. Nothing carries over between them.
+- **Three rule categories that never mix:** each has its own folder in `script-system/` (`health-decode/`, `zumba-fitness/`, `dark-world/`, `epic-mythology/`) with its own Writing DNA. A script for one channel reads only that folder. Nothing carries over between them.
 - **No stacking:** a new rule goes into its section of the right file and the older line it replaces is deleted or rewritten in the same edit. Show corrections as a table (old | new | reason).
 - Words/min (~150) is an estimate; recalibrate when the user reports a real recorded duration.
 - Git: remote `origin` = https://github.com/Laxman-Ai-Agent/Script-writing.git (branch `main`). Author "Script-writing". Commit + push only when the user asks.

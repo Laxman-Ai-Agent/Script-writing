@@ -1,6 +1,6 @@
 ---
 name: script
-description: Telugu narration script writer for Health Decode, Zumba Fitness and The Dark World. Each channel has its own independent rules folder in script-system/rules/ (6 files each). Use when the user gives a topic or new writing rules.
+description: Telugu narration script writer for Health Decode, Zumba Fitness and The Dark World. Each channel has its own independent rules folder script-system/<channel>/ (writingdna.md + 5 files each). Use when the user gives a topic or new writing rules.
 ---
 
 # Telugu Narration Script Writer
@@ -8,10 +8,11 @@ description: Telugu narration script writer for Health Decode, Zumba Fitness and
 ## Status
 | Category | Rules folder (read ONLY this folder for that channel) |
 |---|---|
-| Health Decode | `script-system/rules/health-decode/` (6 files: 01-style-dna, 02-style-examples, 03-ymyl-and-structure, 04-shorts-tts-blacklist, 05-past-scripts-log, 06-banned-words) |
-| Zumba Fitness | `script-system/rules/zumba-fitness/` (same 6 files, fitness version; run steps below with this folder) |
-| The Dark World | `script-system/rules/dark-world/` (6 files: 01-style-dna, 02-style-examples, 03-monetization-and-structure, 04-shorts-tts-blacklist, 05-past-scripts-log, 06-banned-words; style reference `sample_content.txt` - style only, never copy) |
-- A channel whose folder has no rules: do NOT write scripts for it; ask the user for rules. Never reuse any old rule, old script style, `sample script/`, earlier `output/` scripts or anything from git history.
+| Health Decode | `script-system/health-decode/` (6 files: writingdna, 02-style-examples, 03-ymyl-and-structure, 04-shorts-tts-blacklist, 05-past-scripts-log, 06-banned-words) |
+| Zumba Fitness | `script-system/zumba-fitness/` (same 6 files, fitness version; run steps below with this folder) |
+| The Dark World | `script-system/dark-world/` (6 files: writingdna, 02-style-examples, 03-monetization-and-structure, 04-shorts-tts-blacklist, 05-past-scripts-log, 06-banned-words; style reference `sample_content.txt` - style only, never copy) |
+| Epic Mythology | `script-system/epic-mythology/` (writingdna.md EMPTY: no rules yet, ask the user; not wired into check.py/sheet.py yet) |
+- A channel whose folder has no rules: do NOT write scripts for it; ask the user for rules. Never reuse any old rule, old script style, `sample script/`, earlier scripts or anything from git history.
 - New rules go into that channel's folder only (channels never mix). A later rule replaces the line it contradicts in the same edit (no stacking, no duplicates).
 
 ## Channel run - Health Decode / Zumba Fitness / The Dark World (use only that channel's folder)
@@ -28,7 +29,7 @@ description: Telugu narration script writer for Health Decode, Zumba Fitness and
 | Dark-World (`dark`) | D long, E short | F | G, H | I | J |
 | Zumba-Fitness (`zumba`) | D short only (NO long video) | E | F | G | H |
 1. `python -X utf8 script-system/sheet.py <ch> pending` -> rows with RUN=START (generate) or CHECK=START (check). Do all three tabs as three separate plain calls (no loop, echo, cd or && chain: the watcher's unattended run denies those).
-2. Generate (RUN=START): `<ch> status <row> run RUNNING` -> run that channel's rules for topic B (+ extra C) -> save to `output/YYYY-MM-DD-<slug>/` -> health: `<ch> write <row> script.txt short.txt`; zumba: write ONLY a Short (Module 6; ends with the Follow + Comment closing only (no question), no Reels extra line) -> `zumba write <row> short.txt`. Sets RUN=DONE. On failure: `<ch> status <row> run ERROR`.
+2. Generate (RUN=START): `<ch> status <row> run RUNNING` -> run that channel's rules for topic B (+ extra C) -> save to `script-system/<channel-folder>/scripts/YYYY-MM-DD-<slug>/` -> health: `<ch> write <row> script.txt short.txt`; zumba: write ONLY a Short (Module 6; ends with the Follow + Comment closing only (no question), no Reels extra line) -> `zumba write <row> short.txt`. Sets RUN=DONE. On failure: `<ch> status <row> run ERROR`.
 3. Template check (CHECK=START): `<ch> status <row> check RUNNING` -> `<ch> skeleton <row>` (target row in full, other rows reduced to opening / questions / authority line / ending: saves tokens; user edit wins over AI text) + `<ch> overlap <row>` (run it for free, local) + that channel's `05-past-scripts-log.md`. Judge STRUCTURE, not just words, against every other row of the same tab and the log:
    - hook type/shape, intro closing line, authority line wording, transition/bridge lines, analogies, end CTA + comment question, Short ending, paragraph order, repeated sentence openings or frames (e.g. "X అంటే...", "మరి ... ఎందుకు?") used the same way.
    - Write `I` in Telugu, short: `NO REPEAT ✅` + one line why, OR `REPEATED ⚠️` + bullets (what repeats, which row ID, suggested fix). Save to a temp file -> `<ch> check-result <row> <file>` (sets TEMPLATES CHECK, CHECK=DONE). On failure: `<ch> status <row> check ERROR`.

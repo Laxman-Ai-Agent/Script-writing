@@ -7,7 +7,7 @@ When one is found it starts one unattended `claude -p "/script run"`, then goes 
   python  script-system/watcher.py remove-startup
 
 Safety: --permission-mode dontAsk (anything not allow-listed is denied, never prompted). Writes only under
-output/ and the channels' 05-past-scripts-log.md; Bash only for sheet.py / check.py.
+each channel folder scripts/ and its 05-past-scripts-log.md; Bash only for sheet.py / check.py.
 ponytail: one run at a time (lock file), no retry of a failed row (sheet shows ERROR, set START again).
 """
 import datetime
@@ -28,7 +28,7 @@ LIMIT_WAIT = 20 * 60  # after a usage-limit stop, wait before trying again
 RUN_TIMEOUT_MIN = 90
 CHANNELS = ("health", "zumba", "dark")
 ALLOWED = ["Read", "Glob", "Grep", "WebSearch", "WebFetch", "Skill", "Agent",
-           "Edit(output/**)", "Edit(**/05-past-scripts-log.md)",  # Edit rules also cover the Write tool
+           "Edit(script-system/*/scripts/**)", "Edit(**/05-past-scripts-log.md)",  # Edit rules also cover the Write tool
            "PowerShell(*script-system/sheet.py*)", "PowerShell(*script-system/check.py*)",
            # wildcards: the run may write the command with cd, an absolute path or quotes (exact prefix got denied)
            "Bash(*script-system/sheet.py*)", "Bash(*script-system/check.py*)", "Bash(cd *)"]

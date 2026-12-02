@@ -1,4 +1,4 @@
-# Pending log entries for script-system/rules/dark-world/05-past-scripts-log.md
+# Pending log entries for script-system/dark-world/05-past-scripts-log.md
 Unattended run could not edit the rules folder (permission denied). Append these 4 entries at the end of PAST_SCRIPTS_LOG and delete the 4 oldest (S11 Voyager, S12 LED TV, S13 Perseverance, S14 Chernobyl) to keep 15.
 
 - **Topic:** భూమి లోపల అసలు ఏముంది? — new long, sheet row 27 (2026-11-29, output/2026-11-29-earth-interior/)

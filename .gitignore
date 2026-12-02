@@ -4,6 +4,6 @@ __pycache__/
 script-system/watcher.log
 script-system/watcher.lock
 script-system/run-costs.csv
-output/_compare-*/
-output/_revise/
-output/_ideas/
+script-system/dark-world/scripts/_compare-*/
+script-system/dark-world/scripts/_revise/
+script-system/dark-world/scripts/_ideas/

@@ -36,6 +36,8 @@ CHANNELS = {
              "long_user": "G", "short_user": "H", "result": "I", "check": "J"},
     "zumba": {"tab": "Zumba-Fitness", "last": "H", "long": None, "short": "D", "run": "E",
               "long_user": None, "short_user": "F", "result": "G", "check": "H"},
+    "epic": {"tab": "Epic-Mythology", "last": "J", "long": "D", "short": "E", "run": "F",
+             "long_user": "G", "short_user": "H", "result": "I", "check": "J"},
 }
 STATES = {"START", "RUNNING", "DONE", "ERROR", "FIX", "FIX ALL"}
 
@@ -112,8 +114,9 @@ def skel(text, head=4, tail=3):
 
 
 def has_text(ch, r):
+    """Rows with text take part in overlap/skeleton/texts; imported old versions "(old ...)" in B do not."""
     t = final_text(ch, r)
-    return bool(t["long"] or t["short"])
+    return bool(t["long"] or t["short"]) and "(old " not in r.get("B", "")
 
 
 def add_fix_all(ch):

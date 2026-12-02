@@ -22,7 +22,7 @@ Research a topic in English -> write a natural Telugu narration script in the us
 | `script-system/sheet.py` | Google Sheet connector, tabs "Health-Decode" + "Dark-World" (long+short, A-J) and "Zumba-Fitness" (short only, A-H). Never writes *-UPDATED user columns. `selftest` command |
 | `script-system/library.py` | Builds sheet tab "Script-Library": one row per script folder of all channels with long/short/other versions/facts. Run after new scripts: `python -X utf8 script-system/library.py` |
 | `script-system/credentials/service-account.json` | Google service-account key (gitignored, never commit) |
-| `script-system/<channel>/scripts/<Title>/` | per-script outputs of THAT channel only (folder = topic Title, older versions `--old-<date>`): facts.md, script.txt / short.txt (old.txt = imported old version). |
+| `script-system/<channel>/scripts/NNN_mon_DD_<English_Title>/` | per-script outputs of THAT channel only (NNN = running number per channel, e.g. 042_dec_02_Stroke): facts.md, script.txt / short.txt (old.txt = imported old version). |
 | `sample script/` | User's old sample scripts (Health-decode.txt removed). NOT analyzed, NOT used |
 
 ## Rules for future changes

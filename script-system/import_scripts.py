@@ -2,6 +2,9 @@
 
   python -X utf8 script-system/import_scripts.py            dry run: shows what would be added per tab
   python -X utf8 script-system/import_scripts.py --write    appends the rows (new rows only, existing rows untouched)
+  python -X utf8 script-system/import_scripts.py --prune    deletes the imported "(old ...)" rows (a newer version exists)
+                                                            and renumbers the remaining imported IDs
+  --with-old                                                also import the old versions (default: only topics the tab lacks)
 
 A folder counts as "already in the tab" when its text starts like a text in D/E/G/H of any row (so re-running adds
 nothing twice). Per topic: if the tab already has a version, the other versions are added as "Topic (old mon dd, #NNN)"
@@ -50,7 +53,7 @@ def texts(ch, d):
     return long_, short
 
 
-def plan(ch):
+def plan(ch, with_old=False):
     c = sheet.CHANNELS[ch]
     try:
         existing = sheet.rows(ch)
@@ -88,7 +91,8 @@ def plan(ch):
         for i, x in enumerate(todo):
             plain = not main and i == len(todo) - 1 and not x["force_old"]
             x["title"] = x["topic"] if plain else f"{x['topic']} (old {x['mon']} {x['day']}, #{x['n']})"
-            add.append(x)
+            if plain or with_old:
+                add.append(x)
     add.sort(key=lambda x: x["n"])
     nums = [int(m[1]) for r in existing if (m := re.match(r"S(\d+)$", r.get("A", "")))]
     width = max((len(r.get("A", "")) - 1 for r in existing if re.match(r"S\d+$", r.get("A", ""))), default=3)
@@ -117,9 +121,34 @@ def ensure_epic_tab():
     api.batchUpdate(spreadsheetId=sheet.SID, body={"requests": reqs}).execute()
 
 
-def main(write):
+ORIG = {"health": 19, "dark": 21, "zumba": 21, "epic": 0}  # IDs that existed before the import (never renumbered)
+
+
+def prune():
+    api = sheet.api()
+    meta = api.get(spreadsheetId=sheet.SID, fields="sheets(properties(sheetId,title))").execute()["sheets"]
+    sid = {m["properties"]["title"]: m["properties"]["sheetId"] for m in meta}
     for ch in DIR:
-        add, start = plan(ch)
+        c = sheet.CHANNELS[ch]
+        rs = sheet.rows(ch)
+        guard = [c[k] for k in ("long_user", "short_user", "result", "check") if c[k]]
+        gone = [r for r in rs if "(old " in r.get("B", "") and not any(r.get(g, "").strip() for g in guard)]
+        if gone:
+            reqs = [{"deleteDimension": {"range": {"sheetId": sid[c["tab"]], "dimension": "ROWS",
+                     "startIndex": r["row"] - 1, "endIndex": r["row"]}}} for r in sorted(gone, key=lambda r: -r["row"])]
+            api.batchUpdate(spreadsheetId=sheet.SID, body={"requests": reqs}).execute()
+        mine = [r for r in sheet.rows(ch) if (m := re.match(r"S(\d+)$", r.get("A", ""))) and int(m[1]) > ORIG[ch]]
+        width = max((len(r["A"]) - 1 for r in mine), default=3)
+        for i, r in enumerate(mine, ORIG[ch] + 1):
+            if r["A"] != f"S{i:0{width}d}":
+                sheet.api().values().update(spreadsheetId=sheet.SID, range=f"{c['tab']}!A{r['row']}", valueInputOption="RAW",
+                                            body={"values": [[f"S{i:0{width}d}"]]}).execute()
+        print(f"{ch}: removed {len(gone)} old rows, {len(mine)} imported rows kept")
+
+
+def main(write, with_old=False):
+    for ch in DIR:
+        add, start = plan(ch, with_old)
         print(f"{ch}: {len(add)} new rows from row {start}")
         for x in add[:200]:
             print("   ", x["id"], x["title"][:70], f"long={len(x['long'].split())}w short={len(x['short'].split())}w")
@@ -136,4 +165,4 @@ def main(write):
 
 
 if __name__ == "__main__":
-    main("--write" in sys.argv)
+    prune() if "--prune" in sys.argv else main("--write" in sys.argv, "--with-old" in sys.argv)

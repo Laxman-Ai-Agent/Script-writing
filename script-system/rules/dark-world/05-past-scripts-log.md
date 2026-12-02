@@ -17,30 +17,6 @@ Only for The Dark World. Other channels never use these files.
 ---
 
 ## PAST_SCRIPTS_LOG (Max 15 Latest Entries)
-- **Topic:** Anthropic launches IPO roadshow: 825 million shares at $70-$ — S07, long rewrite
-- **Hook Type + Intro Closing:** b (intro closing: see script.txt)
-- **Scenarios / Analogies:** see output/2026-11-22-dw-s016/script.txt
-- **Opinion Line:** వ్యక్తిగతంగా నాకు...
-- **CTA + Comment Question:** recap opener మొత్తానికి...; topic-specific CTA + comment
-
-- **Topic:** అక్వాన్ తుఫాన్ — S08, long rewrite
-- **Hook Type + Intro Closing:** c (intro closing: see script.txt)
-- **Scenarios / Analogies:** see output/2026-11-22-dw-s025/script.txt
-- **Opinion Line:** నేను మెచ్చుకునేది...
-- **CTA + Comment Question:** recap opener అంటే చివరికి తేలింది ఇదే...; topic-specific CTA + comment
-
-- **Topic:** GTA 6 game — S09, long rewrite
-- **Hook Type + Intro Closing:** a (intro closing: see script.txt)
-- **Scenarios / Analogies:** see output/2026-11-22-dw-s031/script.txt
-- **Opinion Line:** నాకు బాగా నచ్చే భాగం...
-- **CTA + Comment Question:** recap opener చిన్నగా సర్దితే...; topic-specific CTA + comment
-
-- **Topic:** GTA 6 game CONCEFT — S10, long rewrite
-- **Hook Type + Intro Closing:** e (intro closing: see script.txt)
-- **Scenarios / Analogies:** see output/2026-11-22-dw-s032/script.txt
-- **Opinion Line:** నా ఆలోచన ప్రకారం...
-- **CTA + Comment Question:** recap opener ఇంత దూరం వచ్చాక అర్థమయ్యేది...; topic-specific CTA + comment
-
 - **Topic:** Voyager 1 & Voyager 2: NASA ఎప్పుడు ప్రయోగించింది? వాటి అసలు — S11, long rewrite
 - **Hook Type + Intro Closing:** d (intro closing: see script.txt)
 - **Scenarios / Analogies:** see output/2026-11-22-dw-s033/script.txt
@@ -107,7 +83,6 @@ Only for The Dark World. Other channels never use these files.
 - **Opinion Line:** ఇక్కడ నాకు ఒక చిన్న సందేహం...
 - **CTA + Comment Question:** recap opener చూశారా...; topic-specific CTA + comment
 
-
 - **Topic:** Voynich Manuscript – ఇప్పటికీ అర్థంకాని పుస్తకం — new 3-4 min long (2026-11-29, output/2026-11-29-voynich-manuscript/)
 - **Hook Type + Intro Closing:** d (...ఒక్క వాక్యాన్ని కూడా ఇప్పటివరకు ఎవరూ కచ్చితంగా చదవలేకపోయారు.)
 - **Scenarios / Analogies:** తెలియని భాషలో ఉత్తరం (Dictionary లేదు); తెలుగులో అని/ఆ/ఈ (Zipf's Law)
@@ -119,3 +94,15 @@ Only for The Dark World. Other channels never use these files.
 - **Scenarios / Analogies:** తాడుకు కట్టిన రాయి (Gravity తాడు తెగడం); Hydrogen దుప్పటి; Gravity = భూతద్దం (Microlensing)
 - **Opinion Line:** ఇది చదివినప్పుడు నాకు అనిపించింది... (నక్షత్రం తోడు ఉన్న గ్రహాలే అదృష్టవంతులు)
 - **CTA + Comment Question:** recap "ఒక్క లైన్‌లో అంటే..."; విశ్వంలో దాగిన వింతలు CTA + Rogue Planet మన Solar System పక్కనుండి వెళితే?
+
+- **Topic:** Time Travel శాస్త్రీయంగా సాధ్యమేనా? — new ~5 min long, sheet row 25 (2026-11-29, output/2026-11-29-time-travel/)
+- **Hook Type + Intro Closing:** a (ప్రశ్న + సగం అవును, సగం కాదు + ఎందుకంటే...; closing: ...ఒక్క ఆధారం కూడా దొరకలేదు.)
+- **Scenarios / Analogies:** Nanosecond = సెకను వంద కోట్ల ముక్కలు; మోకాలి ఎత్తు (N-I-S-T); కవల సోదరులు Rocket; కాగితం మడిచి Pencil తో గుచ్చడం (Wormhole); Short: GPS గడియారాలు
+- **Opinion Line:** నాకు ఇందులో ఆశ్చర్యం అనిపించేది ఇదే... / నా దృష్టిలో Science లో ఇంత సరదా ప్రయోగం చాలా అరుదు...
+- **CTA + Comment Question:** recap "మొత్తం విషయం రెండు ముక్కల్లో చెప్పాలంటే..."; కాలం, Space వెనుక Physics CTA + Time Machine వస్తే Past కా Future కా?
+
+- **Topic:** Wow! Signal ఇప్పటికీ ఎందుకు Mystery గా ఉంది? — new long, sheet row 26 (2026-11-29, output/2026-11-29-wow-signal/)
+- **Hook Type + Intro Closing:** d (1977 August 15 రాత్రి Big Ear, ఎర్ర పెన్నుతో Wow!; closing: ...ఇప్పటికీ ఎవరూ కచ్చితంగా చెప్పలేకపోయారు.)
+- **Scenarios / Analogies:** మూడు Football మైదానాల లోహపు నేల; Big Ear కి రెండు చెవులు (Feed Horns); ఫోన్ లేని స్నేహితులు Clock Tower దగ్గర కలవడం (Hydrogen Line); చీకటి గదిలో అద్దం మీద టార్చ్ (Magnetar + Hydrogen మేఘం); Short: మూడు నిమిషాల్లో మాయమైన Signal
+- **Opinion Line:** నా ఉద్దేశంలో ఈ Signal మనకు ఇచ్చిన అసలు బహుమతి సమాధానం కాదు...
+- **CTA + Comment Question:** recap "ఈ డెబ్బై రెండు సెకన్ల కథ నుండి మనకు మిగిలింది రెండే విషయాలు..."; ఆకాశం నుండి వింత Signals Science CTA + Hydrogen మేఘం మెరుపా, ఎవరో పంపిన పిలుపా?

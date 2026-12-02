@@ -1,0 +1,128 @@
+"""Auto-run: every POLL_SECONDS checks all three sheet tabs for RUN=START / CHECK=START (no tokens while idle).
+When one is found it starts one unattended `claude -p "/script run"`, then goes back to polling.
+
+  pythonw script-system/watcher.py                  # loop, hidden (log: script-system/watcher.log)
+  python  script-system/watcher.py --once           # check once, run if something is pending
+  python  script-system/watcher.py install-startup  # auto-start at Windows logon (Startup-folder .vbs)
+  python  script-system/watcher.py remove-startup
+
+Safety: --permission-mode dontAsk (anything not allow-listed is denied, never prompted). Writes only under
+output/ and the channels' 05-past-scripts-log.md; Bash only for sheet.py / check.py.
+ponytail: one run at a time (lock file), no retry of a failed row (sheet shows ERROR, set START again).
+"""
+import datetime
+import json
+import os
+import shutil
+import subprocess
+import sys
+import time
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parent
+LOG = HERE / "watcher.log"
+LOCK = HERE / "watcher.lock"
+POLL_SECONDS = 60
+RUN_TIMEOUT_MIN = 90
+CHANNELS = ("health", "zumba", "dark")
+ALLOWED = ["Read", "Glob", "Grep", "WebSearch", "WebFetch", "Skill", "Agent",
+           "Edit(output/**)", "Edit(**/05-past-scripts-log.md)",  # Edit rules also cover the Write tool
+           "PowerShell(*script-system/sheet.py*)", "PowerShell(*script-system/check.py*)",
+           # wildcards: the run may write the command with cd, an absolute path or quotes (exact prefix got denied)
+           "Bash(*script-system/sheet.py*)", "Bash(*script-system/check.py*)", "Bash(cd *)"]
+PROMPT = ("/script run  (unattended run from watcher.py: do every pending row of all three tabs, then stop. "
+          "Every shell call = ONE plain sheet.py or check.py command: no loops, echo, cd or && chains, "
+          "those are denied here)")
+NOWIN = getattr(subprocess, "CREATE_NO_WINDOW", 0)
+
+
+def log(msg):
+    with open(LOG, "a", encoding="utf-8") as f:
+        f.write(f"{datetime.datetime.now():%Y-%m-%d %H:%M:%S} {msg}\n")
+
+
+def pending():
+    """-> list of 'ch:row' with START, or None if the sheet could not be read (network blip: try next minute)."""
+    found = []
+    for ch in CHANNELS:
+        r = subprocess.run([sys.executable, "-X", "utf8", str(HERE / "sheet.py"), ch, "pending"], cwd=ROOT,
+                           capture_output=True, text=True, encoding="utf-8", creationflags=NOWIN)
+        if r.returncode:
+            return None
+        found += [(ch, x["row"], "run" if x["run"] else "check") for x in json.loads(r.stdout or "[]")]
+    return found
+
+
+def sheet(*args):
+    subprocess.run([sys.executable, "-X", "utf8", str(HERE / "sheet.py"), *map(str, args)], cwd=ROOT,
+                   capture_output=True, creationflags=NOWIN)
+
+
+def run_claude():
+    exe = shutil.which("claude") or str(Path.home() / ".local/bin/claude.exe")
+    cmd = [exe, "-p", PROMPT, "--output-format", "json", "--permission-mode", "dontAsk", "--allowedTools", *ALLOWED]
+    try:
+        r = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True, encoding="utf-8",
+                           timeout=RUN_TIMEOUT_MIN * 60, creationflags=NOWIN)
+        try:
+            d = json.loads(r.stdout)
+            log(f"claude exit {r.returncode}, ${d.get('total_cost_usd', 0):.2f}: {(d.get('result') or '').strip()[-300:]}")
+            for x in d.get("permission_denials") or []:  # what the run wanted but was not allowed
+                log(f"DENIED {x.get('tool_name')}: {json.dumps(x.get('tool_input'), ensure_ascii=False)[:300]}")
+        except ValueError:
+            log(f"claude exit {r.returncode}: {(r.stdout or r.stderr).strip()[-300:]}")
+    except subprocess.TimeoutExpired:
+        log(f"claude timed out after {RUN_TIMEOUT_MIN} min")
+
+
+def once():
+    rows = pending()
+    if rows:
+        log(f"START found {rows} -> running claude")
+        run_claude()
+        stuck = set(rows) & set(pending() or [])  # run ended but row still START: mark ERROR, else it re-runs every minute
+        for ch, row, col in stuck:
+            sheet(ch, "status", row, col, "ERROR")
+        if stuck:
+            log(f"still START after run -> set ERROR {sorted(stuck)}")
+    return rows
+
+
+def loop():
+    if LOCK.exists():
+        pid = LOCK.read_text().strip()  # another watcher alive? (stale lock after reboot/crash is ignored)
+        alive = subprocess.run(["tasklist", "/FI", f"PID eq {pid}", "/NH"], capture_output=True, text=True,
+                               creationflags=NOWIN).stdout
+        if pid.isdigit() and "python" in alive.lower():
+            return
+    LOCK.write_text(str(os.getpid()))
+    log("watcher started")
+    try:
+        while True:
+            once()
+            time.sleep(POLL_SECONDS)
+    finally:
+        LOCK.unlink(missing_ok=True)
+
+
+def startup_file():
+    return Path(os.environ["APPDATA"]) / "Microsoft/Windows/Start Menu/Programs/Startup/script-watcher.vbs"
+
+
+def main(args):
+    if args[:1] == ["--once"]:
+        print(once())
+    elif args[:1] == ["install-startup"]:
+        pyw = Path(sys.executable).with_name("pythonw.exe")
+        startup_file().write_text(f'CreateObject("WScript.Shell").Run """{pyw}"" ""{HERE / "watcher.py"}""", 0\n')
+        print("installed:", startup_file())
+    elif args[:1] == ["remove-startup"]:
+        startup_file().unlink(missing_ok=True)
+        print("removed")
+    else:
+        loop()
+
+
+if __name__ == "__main__":
+    main(sys.argv[1:])

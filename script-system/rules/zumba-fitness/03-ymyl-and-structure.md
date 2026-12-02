@@ -67,7 +67,7 @@ Only for Zumba Fitness. Other channels never use these files.
    - లోపల జరిగే ఈ మార్పుల వల్ల చెమట, ఆయాసం, కండరాల నొప్పి, అలసట, లేదా workout తర్వాత హాయిగా అనిపించడం లాంటివి అసలు ఎందుకు తెలుస్తాయో పూర్తి బయోలాజికల్ చైన్ వివరించాలి.
 
 7. **దశ 7 — Direct Science Recap, Mid-Video Rule & Single End CTA:**
-   - **Ending Rule:** 2 వాక్యాల్లో సైన్స్ సారాంశం + డాక్టర్ / trainer సంప్రదింపు సూచన, ఆ తర్వాత Module 6 Closing CTA (Question + Follow + Comment) మాత్రమే. Subscribe / Bell icon / mid-video CTA వద్దు.
+   - **Ending Rule:** 2 వాక్యాల్లో సైన్స్ సారాంశం + డాక్టర్ / trainer సంప్రదింపు సూచన, ఆ తర్వాత Module 6 Closing CTA (Follow + Comment) మాత్రమే. Subscribe / Bell icon / mid-video CTA వద్దు.
 
 ### 5.1 Retention & Visual-Anchor Rules (ఆడియో & వీడియో సింక్ కోసం)
 - **60-Second Open-Loop Bridge:** ప్రతి 60 నుండి 90 సెకన్లకు ఒక దశ నుండి తర్వాతి దశకు వెళ్లే ముందు ఆసక్తిని నిలబెట్టే ఒక చిన్న ప్రశ్న లేదా ట్రాన్సిషన్ (*"మరి దీనికి మన Body ఎలా స్పందిస్తుంది?"*) పెట్టాలి.

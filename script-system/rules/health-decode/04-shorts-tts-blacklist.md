@@ -10,12 +10,7 @@ Only for Health Decode. Zumba Fitness and The Dark World never use these files.
   - కీలక మెడికల్ పదం వచ్చిన వెంటనే Module 1.2 Term-Introduction Rule ప్రకారం చిన్నగా అర్థం చెప్పాలి.
   - ఎలాంటి కథలు, మందులు, లేదా చికిత్స సలహాలు ఉండకూడదు.
   - వాయిస్‌లోనే **W-H-O** లేదా **I-C-M-R** రిఫరెన్స్ ఒక చిన్న పదంలో ప్రస్తావించాలి.
-- **Platform-Safe Dynamic Endings (Zero Verbatim Copy-Paste — చివర్లో "ధన్యవాదాలు" లేదా "Thank you" రాయకూడదు):**
-  - **YouTube Shorts Ending (Zero Keyword Comment Spam & Dynamic Variety):**
-    - YouTube Shorts లో కామెంట్ కీవర్డ్ స్పామ్ ఫిల్టర్ రిస్క్ ఉంటుంది కాబట్టి, అక్కడ కీవర్డ్ కామెంట్ అస్సలు అడగకూడదు.
-    - అలాగే ప్రతి షార్ట్ చివర్లో ఒకే ఫిక్స్‌డ్ వాక్యం కాపీ-పేస్ట్ చేయకుండా, **ఆ వీడియో టాపిక్‌కు కనెక్ట్ చేస్తూ సహజంగా Related Video క్లిక్ చేయమని చెప్పే కొత్త వాక్యం** రాయాలి (ఉదాహరణ భావం: *"ఈ కణాల మార్పు తర్వాత అవయవాలపై ఎలాంటి ప్రభావం పడుతుందో పూర్తి వీడియోలో చూడండి — కింద Related Video క్లిక్ చేయండి!"*).
-  - **Instagram / Facebook Reels Ending (Safe Neutral Keyword CTA — Dynamic Wording):**
-    - Meta ప్లాట్‌ఫారమ్‌ల కోసం న్యూట్రల్ బయోలాజికల్ కీవర్డ్ (`LIVER`, `MALARIA`, `CELLS`, `KIDNEY` లాంటివి మాత్రమే — `CURE` లేదా `MEDICINE` పదాలు నిషేధం) తో, ప్రతి వీడియోకు పదాలను కొంచెం మారుస్తూ DM CTA రాయాలి (ఉదాహరణ భావం: *"దీని పూర్తి వీడియో లింక్ కోసం కింద '[NEUTRAL_TOPIC_KEYWORD]' అని Comment చేయండి, నేరుగా మీ DM లో పంపిస్తాను!"*).
+- **Short Ending (YouTube Shorts + Reels, ఒకే నియమం):** చివర్లో సింపుల్ CTA మాత్రమే: Follow చేయండి / Comment చేయండి / పూర్తి వీడియో మా channel లో ఉంది కాబట్టి channel ని Follow అవ్వండి. "Related Video క్లిక్ చేయండి", కీవర్డ్ Comment (`LUNGS` లాంటివి), "DM కి లింక్" అస్సలు రాయకూడదు. వాక్యం ప్రతి షార్ట్‌కి టాపిక్‌కు కనెక్ట్ చేస్తూ కొంచెం మార్చాలి (ఒకే వాక్యం కాపీ-పేస్ట్ వద్దు). చివర్లో "ధన్యవాదాలు" / "Thank you" రాయకూడదు.
 
 ---
 

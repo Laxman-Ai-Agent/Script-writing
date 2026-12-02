@@ -72,3 +72,8 @@ Only for Health Decode. Zumba Fitness and The Dark World never use these files.
 - **Hook Style Used:** Number fact (నలభై కోట్ల గాలి సంచులు ద్రవంతో నిండితే?); Intro Closing: "ఈ కణాల ప్రయాణంలో తెలుస్తుంది"; Recap: చిన్నగా చెప్పాలంటే; CTA: Health Decode కుటుంబంలో చేరండి; Comment: జలుబు vs Pneumonia తేడా ఎక్కడ?
 - **Analogies Used:** ద్రాక్ష గుత్తులు (Alveoli), నీటిలో ముంచి పిండని స్పాంజ్
 - **Key Cellular Chain:** Droplets -> Cilia బలహీనం -> Streptococcus / Viruses -> Alveoli -> Toxins -> Macrophages Cytokines -> leaky Blood vessels -> Neutrophils + Plasma -> pus, Consolidation -> low Oxygen, fever, cough, Pleura pain
+
+- **Topic:** Tuberculosis (T-B) — S010, long + short
+- **Hook Style Used:** Hidden-carrier paradox fact (ప్రతి నలుగురిలో ఒకరిలో Bacteria, కానీ దగ్గు రాదు) + "ఎందుకు మేలుకుంటుంది?"; Intro Closing: "జవాబు Lungs లోపల జరిగే ఒక చిన్న యుద్ధంలో ఉంది"; Authority: "W-H-O, C-D-C రిపోర్టుల్లో ఉన్న సైన్స్ ఆధారంగానే... చూస్తున్నాం"; Recap: "T-B ఒక్క రోజులో వచ్చే జబ్బు కాదు..."; CTA: Cells పోరాటాల కోసం subscribe; Comment: Body Bacteria ని జైలులో పెడుతుందని ఊహించారా?; Short: ప్రశ్న + ఎందుకంటే; ending = Follow channel + Comment
+- **Analogies Used:** రెయిన్‌కోట్ (Mycolic acid పొర), జైలు గోడ (Granuloma), జున్ను లాంటి ముద్ద (Caseous centre)
+- **Key Cellular Chain:** Droplet nuclei -> Alveoli -> Macrophages మింగడం -> Phagosome-Lysosome కలవకుండా అడ్డుకోవడం -> slow divide -> T-cells Interferon Gamma -> Granuloma -> Latent -> immunity drop -> centre liquefies -> Cavity, Oxygen -> spread by cough -> T-N-F Alpha -> fever, night sweats, weight loss, blood in sputum

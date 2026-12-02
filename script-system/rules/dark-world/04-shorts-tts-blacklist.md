@@ -6,8 +6,7 @@ Only for The Dark World. Other channels never use these files.
 - **Content Focus:** Main script లోని అత్యంత ఆశ్చర్యపరిచే ఒకే ఒక twist లేదా logic.
 - **Flow:** మొదటి 3 సెకన్లలో షాక్ నిజం / ప్రశ్న → key term పరిచయం (Module 1.3) → logic → ending.
 - వాయిస్‌లో ఒక source పేరు (ఉదా: `N-A-S-A`, `I-S-R-O`, అధికారిక report) ఒక చిన్న పదంలో.
-- **YouTube Shorts Ending:** keyword comment అడగకూడదు. Topic కి కనెక్ట్ చేస్తూ Related Video క్లిక్ చేయమని ప్రతిసారీ కొత్త వాక్యం.
-- **Instagram / Facebook Reels Ending:** న్యూట్రల్ keyword (`DARK`, `SCIENCE`, topic పదం) తో DM CTA, ప్రతిసారీ పదాలు మారుస్తూ. చివర్లో "ధన్యవాదాలు" / "Thank you" వద్దు.
+- **Ending (Shorts + Reels ఒక్కటే):** చివర్లో సింపుల్ CTA మాత్రమే: Follow చేయండి / Comment చేయండి / పూర్తి వీడియో మా channel లో ఉంది కాబట్టి channel ని Follow అవ్వండి. "Related Video క్లిక్ చేయండి", కీవర్డ్ Comment, "DM కి లింక్" వద్దు. వాక్యం ప్రతి షార్ట్‌కి topic కి కనెక్ట్ చేస్తూ కొత్త పదాలతో రాయాలి. చివర్లో "ధన్యవాదాలు" / "Thank you" వద్దు.
 
 ---
 

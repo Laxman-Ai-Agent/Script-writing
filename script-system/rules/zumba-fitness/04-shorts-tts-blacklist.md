@@ -10,15 +10,8 @@ Only for Zumba Fitness. Other channels never use these files.
   - కీలక మెడికల్ పదం వచ్చిన వెంటనే Module 1.2 Term-Introduction Rule ప్రకారం చిన్నగా అర్థం చెప్పాలి.
   - ఎలాంటి కథలు, మందులు, లేదా చికిత్స సలహాలు ఉండకూడదు.
   - వాయిస్‌లోనే **W-H-O** లేదా **A-C-S-M** రిఫరెన్స్ ఒక చిన్న పదంలో ప్రస్తావించాలి.
-- **Closing CTA (Question + Follow + Comment) — ప్రతి one-minute script చివర సరిగ్గా 2 వాక్యాలు, రోజువారీ వాడుక తెలుగులో:**
-  - **వాక్యం 1 — Relatable Question:** ఆ video topic కే కనెక్ట్ అయ్యే ఒక random, సరదా లేదా ఆలోచింపజేసే ప్రశ్న. ఒకే ప్రశ్న రెండుసార్లు ఎప్పుడూ వాడకూడదు (05 log చెక్ చేయాలి).
-  - **వాక్యం 2 — Comment + Follow CTA:** సమాధానం Comment లో చెప్పమని, daily fitness tips కోసం పేజీని Follow అవ్వమని సహజంగా అడగాలి.
-  - Tone: Zumba coach ఫ్రెండ్‌తో మాట్లాడినట్టు friendly, energetic. Related Video, keyword-comment / DM CTA, Subscribe, Bell icon, "ధన్యవాదాలు" / "Thank you" వద్దు (Reels / Shorts కోసం).
-  - **Reference styles (ప్రతిసారీ style మార్చాలి, వాక్యాలు copy చేయకూడదు):**
-    - Belly Fat: *"మీ పొట్ట చుట్టూ ఉన్న కొవ్వు మెత్తగా ఉందా, లేక లోపల గట్టిగా అనిపిస్తోందా? కింద Comment లో చెప్పండి, ఇలాంటి మరిన్ని ఫిట్‌నెస్ టిప్స్ కోసం మన పేజీని Follow అవ్వండి!"*
-    - Daily Movement: *"మీరు రోజుకు కనీసం అరగంటైనా ఒంటికి చెమట పట్టేలా కదులుతున్నారా? నిజాయితీగా Comment చేయండి, రోజూ హెల్త్ అప్‌డేట్స్ కోసం Follow చేయడం మర్చిపోకండి!"*
-    - Sugar / Diet: *"మీరు రోజుకు ఎన్ని కప్పుల టీ లేదా కాఫీ తాగుతారో కింద Comment లో చెప్పండి! బరువు తగ్గే సింపుల్ చిట్కాల కోసం ఇప్పుడే Follow అవ్వండి."*
-    - Energy / Stamina: *"మెట్లు ఎక్కగానే మీకు కూడా ఆయాసం వస్తోందా? మీ అనుభవాన్ని Comment లో పంచుకోండి, ఫిట్‌గా ఉండటానికి మన పేజీని Follow చేయండి!"*
+- **Closing CTA (Follow + Comment మాత్రమే) — ప్రతి Short చివర 1 వాక్యం, రోజువారీ వాడుక తెలుగులో:** "Comment చేయండి, Follow అవ్వండి" అని సహజంగా చెప్పాలి (ఉదా: *"మీ అభిప్రాయం కింద Comment చేయండి, ఇలాంటి ఫిట్‌నెస్ టిప్స్ కోసం మన పేజీని Follow అవ్వండి!"*). ప్రశ్న వద్దు. ప్రతి Short కి పదాలు మార్చాలి, వాక్యం copy చేయకూడదు.
+  - Tone: Zumba coach ఫ్రెండ్‌తో మాట్లాడినట్టు friendly, energetic. Related Video, keyword-comment / DM CTA, Subscribe, Bell icon, "ధన్యవాదాలు" / "Thank you" వద్దు.
 
 ---
 

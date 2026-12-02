@@ -159,6 +159,7 @@ def main(write, with_old=False):
             vals = [[x["id"], x["title"], "", x["short"], "DONE"] if ch == "zumba"
                     else [x["id"], x["title"], "", x["long"], x["short"], "DONE"] for x in add]
             last = "E" if ch == "zumba" else "F"
+            sheet.grow(c["tab"], start + len(add) + 30)
             sheet.api().values().update(spreadsheetId=sheet.SID, range=f"{c['tab']}!A{start}:{last}{start + len(add) - 1}",
                                         valueInputOption="RAW", body={"values": vals}).execute()
             print(f"   written to {c['tab']}")

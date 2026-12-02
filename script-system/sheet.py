@@ -134,6 +134,16 @@ def add_fix_all(ch):
     print(ch, vals)
 
 
+def grow(tab, rows):
+    """Make sure tab has at least `rows` rows (the grid is trimmed to the data, so appends must grow it first)."""
+    a = api()
+    for s in a.get(spreadsheetId=SID, fields="sheets(properties(sheetId,title,gridProperties))").execute()["sheets"]:
+        pr = s["properties"]
+        if pr["title"] == tab and pr["gridProperties"]["rowCount"] < rows:
+            a.batchUpdate(spreadsheetId=SID, body={"requests": [{"appendDimension": {
+                "sheetId": pr["sheetId"], "dimension": "ROWS", "length": rows - pr["gridProperties"]["rowCount"]}}]}).execute()
+
+
 def selftest():
     assert updates("health", 5, {"D": "x", "F": "DONE"})[0]["range"] == "Health-Decode!D5"
     assert updates("zumba", 5, {"D": "x", "E": "DONE"})[1]["range"] == "Zumba-Fitness!E5"

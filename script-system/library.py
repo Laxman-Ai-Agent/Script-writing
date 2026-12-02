@@ -73,6 +73,7 @@ def push(rows):
         r = api.batchUpdate(spreadsheetId=sheet.SID, body={"requests": [{"addSheet": {"properties": {
             "title": TAB, "gridProperties": {"frozenRowCount": 1, "rowCount": len(rows) + 50, "columnCount": 12}}}}]}).execute()
         sid = r["replies"][0]["addSheet"]["properties"]["sheetId"]
+    sheet.grow(TAB, len(rows) + 21)
     api.values().clear(spreadsheetId=sheet.SID, range=TAB).execute()
     api.values().update(spreadsheetId=sheet.SID, range=f"{TAB}!A1", valueInputOption="RAW",
                         body={"values": [HEAD] + rows}).execute()

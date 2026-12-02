@@ -1,0 +1,10 @@
+P1 (Opening): Removed banned cliché "తెలుసుకోబోతున్నాం" and "direct గా", hit the viewer directly with the core hook in sentence 1, and converted `4` to `four`.
+P2 (Line 1): Removed the banned cliché phrase "ఒక్కసారి ఊహించుకోండి" for a cleaner, natural transition.
+P2 (Vocabulary): Replaced heavy/dramatic Telugu phrases with crisp, everyday spoken Tanglish words for smooth TTS delivery.
+P3 (Vocabulary): Swapped formal Telugu words with natural spoken English terms used by Telugu tech audiences.
+P4 (Numbers & CTA): Converted all digits/decimals into English words for glitch-free ElevenLabs pronunciation and naturally wove in the channel engagement CTA.
+P5 (Numbers & Words): Converted all percentages and version numbers to English words; upgraded heavy Telugu phrases to punchy Tanglish.
+P6 (Numbers & Words): Converted all numbers/multipliers/percentages to English words and replaced bookish verbs with spoken English equivalents.
+P7 (Numbers & Words): Replaced Telugu ordinal/formal words and percentage digits with English words for consistent TTS flow.
+P8 (Vocabulary): Replaced formal Telugu words with natural everyday Tanglish expressions.
+P9 (Ending CTA): Converted bookish metaphors into punchy English terms and strengthened the closing audience question with both comment and like prompts.

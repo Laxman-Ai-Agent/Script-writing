@@ -19,31 +19,31 @@ Only for The Dark World. Other channels never use these files.
 ## PAST_SCRIPTS_LOG (Max 15 Latest Entries)
 - **Topic:** Voyager 1 & Voyager 2: NASA ఎప్పుడు ప్రయోగించింది? వాటి అసలు — S11, long rewrite
 - **Hook Type + Intro Closing:** d (intro closing: see script.txt)
-- **Scenarios / Analogies:** see scripts/2026-11-22-dw-s033/script.txt
+- **Scenarios / Analogies:** see scripts/Voyager-1-and-2/script.txt
 - **Opinion Line:** నేను మొదటిసారి తెలుసుకున్నప్పుడు...
 - **CTA + Comment Question:** recap opener క్లుప్తంగా అంటే...; topic-specific CTA + comment
 
 - **Topic:** LED TV ఎలా పనిచేస్తుంది? మనం Remote నొక్కినప్పుడు TV లోపల ఏం — S12, long rewrite
 - **Hook Type + Intro Closing:** a (intro closing: see script.txt)
-- **Scenarios / Analogies:** see scripts/2026-11-22-dw-s034/script.txt
+- **Scenarios / Analogies:** see scripts/LED-TV-How-It-Works/script.txt
 - **Opinion Line:** నేను గమనించిన విషయం...
 - **CTA + Comment Question:** recap opener కథ మొత్తం ఒక్క చోట పెడితే...; topic-specific CTA + comment
 
 - **Topic:** NASA యొక్క Perseverance Rover 2020లో ఎప్పుడు ప్రయోగించారు, 2 — S13, long rewrite
 - **Hook Type + Intro Closing:** b (intro closing: see script.txt)
-- **Scenarios / Analogies:** see scripts/2026-11-22-dw-s035/script.txt
+- **Scenarios / Analogies:** see scripts/Perseverance-Rover/script.txt
 - **Opinion Line:** నాకు ఇది ఒక పాఠం లా అనిపిస్తుంది...
 - **CTA + Comment Question:** recap opener అంటే ఈ logic మొత్తం...; topic-specific CTA + comment
 
 - **Topic:** Chernobyl — S14, long rewrite
 - **Hook Type + Intro Closing:** d (intro closing: see script.txt)
-- **Scenarios / Analogies:** see scripts/2026-11-22-dw-s036/script.txt
+- **Scenarios / Analogies:** see scripts/Chernobyl-Disaster/script.txt
 - **Opinion Line:** నా మనసులో మిగిలిపోయిన ప్రశ్న...
 - **CTA + Comment Question:** recap opener ఇదంతా కలిపి చూస్తే...; topic-specific CTA + comment
 
 - **Topic:** Voynich Manuscript — S15, long rewrite
 - **Hook Type + Intro Closing:** e (intro closing: see script.txt)
-- **Scenarios / Analogies:** see scripts/2026-11-22-dw-s037/script.txt
+- **Scenarios / Analogies:** see scripts/Voynich-Manuscript--old-2026-11-22-s037/script.txt
 - **Opinion Line:** నిజాయితీగా చెప్పాలంటే...
 - **CTA + Comment Question:** recap opener అసలు లెక్క ఇదే...; topic-specific CTA + comment
 
@@ -55,53 +55,53 @@ Only for The Dark World. Other channels never use these files.
 
 - **Topic:** Antikythera Mechanism — S17, long rewrite
 - **Hook Type + Intro Closing:** f (intro closing: see script.txt)
-- **Scenarios / Analogies:** see scripts/2026-11-22-dw-s039/script.txt
+- **Scenarios / Analogies:** see scripts/Antikythera-Mechanism/script.txt
 - **Opinion Line:** నా వరకు అయితే...
 - **CTA + Comment Question:** recap opener మొత్తం puzzle ని కలిపితే...; topic-specific CTA + comment
 
 - **Topic:** Deepest Ocean — S18, long rewrite
 - **Hook Type + Intro Closing:** b (intro closing: see script.txt)
-- **Scenarios / Analogies:** see scripts/2026-11-22-dw-s040/script.txt
+- **Scenarios / Analogies:** see scripts/Deepest-Ocean/script.txt
 - **Opinion Line:** నాకు అనిపించేది ఏంటంటే...
 - **CTA + Comment Question:** recap opener అంటే తేలిన నిజం ఇదే...; topic-specific CTA + comment
 
 - **Topic:** Human Brain — S19, long rewrite
 - **Hook Type + Intro Closing:** e (intro closing: see script.txt)
-- **Scenarios / Analogies:** see scripts/2026-11-22-dw-s041/script.txt
+- **Scenarios / Analogies:** see scripts/Human-Brain-Tricks/script.txt
 - **Opinion Line:** నాకు నవ్వు తెప్పించేది...
 - **CTA + Comment Question:** recap opener సూటిగా అంటే...; topic-specific CTA + comment
 
 - **Topic:** Nuclear Submarines — S20, long rewrite
 - **Hook Type + Intro Closing:** c (intro closing: see script.txt)
-- **Scenarios / Analogies:** see scripts/2026-11-22-dw-s042/script.txt
+- **Scenarios / Analogies:** see scripts/Nuclear-Submarines/script.txt
 - **Opinion Line:** నా దృష్టిలో అసలు హీరో...
 - **CTA + Comment Question:** recap opener ముక్కలన్నీ జోడిస్తే...; topic-specific CTA + comment
 
 - **Topic:** The Lost City of Atlantis — S21, long rewrite
 - **Hook Type + Intro Closing:** f (intro closing: see script.txt)
-- **Scenarios / Analogies:** see scripts/2026-11-22-dw-s043/script.txt
+- **Scenarios / Analogies:** see scripts/Lost-City-Atlantis/script.txt
 - **Opinion Line:** ఇక్కడ నాకు ఒక చిన్న సందేహం...
 - **CTA + Comment Question:** recap opener చూశారా...; topic-specific CTA + comment
 
-- **Topic:** Voynich Manuscript – ఇప్పటికీ అర్థంకాని పుస్తకం — new 3-4 min long (2026-11-29, scripts/2026-11-29-voynich-manuscript/)
+- **Topic:** Voynich Manuscript – ఇప్పటికీ అర్థంకాని పుస్తకం — new 3-4 min long (2026-11-29, scripts/Voynich-Manuscript/)
 - **Hook Type + Intro Closing:** d (...ఒక్క వాక్యాన్ని కూడా ఇప్పటివరకు ఎవరూ కచ్చితంగా చదవలేకపోయారు.)
 - **Scenarios / Analogies:** తెలియని భాషలో ఉత్తరం (Dictionary లేదు); తెలుగులో అని/ఆ/ఈ (Zipf's Law)
 - **Opinion Line:** నన్ను ఎక్కువగా ఆలోచింపజేసేది ఇదే...
 - **CTA + Comment Question:** recap "మొత్తానికి చూస్తే..."; చరిత్ర వదిలిన puzzles CTA + భాషా / Code ఆ / ఆటా?
 
-- **Topic:** Rogue Planets (ఒంటరి గ్రహాలు) — new 3 min long (2026-11-29, scripts/2026-11-29-rogue-planets/)
+- **Topic:** Rogue Planets (ఒంటరి గ్రహాలు) — new 3 min long (2026-11-29, scripts/Rogue-Planets/)
 - **Hook Type + Intro Closing:** e (స్కూల్ లో నేర్చుకున్న రూల్ పాటించని గ్రహాలు; closing: ...ఒంటరిగా ప్రయాణించే గ్రహాలు అనమాట.)
 - **Scenarios / Analogies:** తాడుకు కట్టిన రాయి (Gravity తాడు తెగడం); Hydrogen దుప్పటి; Gravity = భూతద్దం (Microlensing)
 - **Opinion Line:** ఇది చదివినప్పుడు నాకు అనిపించింది... (నక్షత్రం తోడు ఉన్న గ్రహాలే అదృష్టవంతులు)
 - **CTA + Comment Question:** recap "ఒక్క లైన్‌లో అంటే..."; విశ్వంలో దాగిన వింతలు CTA + Rogue Planet మన Solar System పక్కనుండి వెళితే?
 
-- **Topic:** Time Travel శాస్త్రీయంగా సాధ్యమేనా? — new ~5 min long, sheet row 25 (2026-11-29, scripts/2026-11-29-time-travel/)
+- **Topic:** Time Travel శాస్త్రీయంగా సాధ్యమేనా? — new ~5 min long, sheet row 25 (2026-11-29, scripts/Time-Travel/)
 - **Hook Type + Intro Closing:** a (ప్రశ్న + సగం అవును, సగం కాదు + ఎందుకంటే...; closing: ...ఒక్క ఆధారం కూడా దొరకలేదు.)
 - **Scenarios / Analogies:** Nanosecond = సెకను వంద కోట్ల ముక్కలు; మోకాలి ఎత్తు (N-I-S-T); కవల సోదరులు Rocket; కాగితం మడిచి Pencil తో గుచ్చడం (Wormhole); Short: GPS గడియారాలు
 - **Opinion Line:** నాకు ఇందులో ఆశ్చర్యం అనిపించేది ఇదే... / నా దృష్టిలో Science లో ఇంత సరదా ప్రయోగం చాలా అరుదు...
 - **CTA + Comment Question:** recap "మొత్తం విషయం రెండు ముక్కల్లో చెప్పాలంటే..."; కాలం, Space వెనుక Physics CTA + Time Machine వస్తే Past కా Future కా?
 
-- **Topic:** Wow! Signal ఇప్పటికీ ఎందుకు Mystery గా ఉంది? — new long, sheet row 26 (2026-11-29, scripts/2026-11-29-wow-signal/)
+- **Topic:** Wow! Signal ఇప్పటికీ ఎందుకు Mystery గా ఉంది? — new long, sheet row 26 (2026-11-29, scripts/Wow-Signal/)
 - **Hook Type + Intro Closing:** d (1977 August 15 రాత్రి Big Ear, ఎర్ర పెన్నుతో Wow!; closing: ...ఇప్పటికీ ఎవరూ కచ్చితంగా చెప్పలేకపోయారు.)
 - **Scenarios / Analogies:** మూడు Football మైదానాల లోహపు నేల; Big Ear కి రెండు చెవులు (Feed Horns); ఫోన్ లేని స్నేహితులు Clock Tower దగ్గర కలవడం (Hydrogen Line); చీకటి గదిలో అద్దం మీద టార్చ్ (Magnetar + Hydrogen మేఘం); Short: మూడు నిమిషాల్లో మాయమైన Signal
 - **Opinion Line:** నా ఉద్దేశంలో ఈ Signal మనకు ఇచ్చిన అసలు బహుమతి సమాధానం కాదు...

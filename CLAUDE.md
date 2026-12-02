@@ -20,8 +20,9 @@ Research a topic in English -> write a natural Telugu narration script in the us
 | `script-system/epic-mythology/` | Ramayana + Mahabharata channel. writingdna.md is EMPTY: no rules yet, do not write scripts until the user gives them |
 | `script-system/check.py` | Script checker per channel; reads 06-banned-words.md live. `selftest` command |
 | `script-system/sheet.py` | Google Sheet connector, tabs "Health-Decode" + "Dark-World" (long+short, A-J) and "Zumba-Fitness" (short only, A-H). Never writes *-UPDATED user columns. `selftest` command |
+| `script-system/library.py` | Builds sheet tab "Script-Library": one row per script folder of all channels with long/short/other versions/facts. Run after new scripts: `python -X utf8 script-system/library.py` |
 | `script-system/credentials/service-account.json` | Google service-account key (gitignored, never commit) |
-| `script-system/<channel>/scripts/YYYY-MM-DD-<slug>/` | per-script outputs of THAT channel only: facts.md, script.txt / short.txt (old.txt = imported old version). |
+| `script-system/<channel>/scripts/<Title>/` | per-script outputs of THAT channel only (folder = topic Title, older versions `--old-<date>`): facts.md, script.txt / short.txt (old.txt = imported old version). |
 | `sample script/` | User's old sample scripts (Health-decode.txt removed). NOT analyzed, NOT used |
 
 ## Rules for future changes

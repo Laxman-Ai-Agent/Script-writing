@@ -1,0 +1,28 @@
+CHANGES MADE (S013 - విరేచనాలు ఎందుకు వస్తాయి?)
+No reasons given by the user for any change (My Feedback empty, paste holds only the script).
+
+1. HOOK / INTRO REWRITTEN (no reason given)
+   - Removed: the bold opening claim "విరేచనాలు మనిషిని చంపవు... వాటితో పాటు శరీరం నుంచి బయటకు పోయే నీళ్లు, salts నే అసలు ప్రమాదం."
+   - Added: the video now opens with the title question + 3 quick cause-questions: "విరేచనాలు ఎందుకు వస్తాయి? మనం తిన్న ఆహారం వల్లనా? తాగిన నీళ్ల వల్లనా? లేక మన పేగుల్లోకి వెళ్లే క్రిముల వల్లనా?"
+   - Rewritten: the danger is now said as a plain fact + consequence: "విరేచనాలు వచ్చినప్పుడు శరీరం నుంచి నీళ్లు, లవణాలు ఎక్కువగా బయటకు పోతాయి. వీటిని తిరిగి అందించకపోతే ప్రాణాపాయం కూడా రావచ్చు." (softer, hedged "రావచ్చు" instead of a provocative "don't kill" statement).
+   - Kept: "అందుకే ప్రతి సంవత్సరం లక్షల మంది చిన్న పిల్లలు ప్రాణాలు కోల్పోతున్నారు."
+   - Intro questions rewritten as short separate questions, each ending in "?":
+     "అసలు విరేచనాలు ఎందుకు వస్తాయి? పేగుల లోపల ఏం జరుగుతుంది?" -> "అసలు మన పేగుల్లో ఏం జరుగుతుంది?" (the "why" question moved to the very first line)
+     "ఎప్పుడు ఇంట్లోనే manage చేయొచ్చు, ఎప్పుడు వెంటనే hospital కి వెళ్ళాలి?" -> two questions: "విరేచనాలు వచ్చినప్పుడు ఇంట్లో ఏం చేయాలి? ఎలాంటి లక్షణాలు కనిపిస్తే వెంటనే ఆసుపత్రికి వెళ్లాలి?"
+     "చాలా తక్కువ ఖర్చుతో వచ్చే ORS నే ఎందుకు main treatment అనే విషయాలను in detail గా ఈ video లో చూద్దాం." -> "తక్కువ ఖర్చుతో దొరికే ORS ఎందుకు అంత ముఖ్యమైనది? ఈ విషయాలన్నీ ఇప్పుడు in detail గా ఈ video లో చూద్దాం."
+   - Layout: intro split into 3 lines (questions / danger / what we will see) instead of one long paragraph.
+
+2. WORD SWAPS (English -> Telugu, intro only; no reason given)
+   - salts -> లవణాలు
+   - hospital కి వెళ్ళాలి -> ఆసుపత్రికి వెళ్లాలి
+   - manage చేయొచ్చు -> ఇంట్లో ఏం చేయాలి
+   - main treatment -> అంత ముఖ్యమైనది
+   - వచ్చే (ORS) -> దొరికే
+   - germs (intro only) -> క్రిముల
+   - food (intro only) -> ఆహారం
+   - three గంటలకు -> మూడు గంటలకు (number said in Telugu)
+   - safe నీళ్లు -> మంచి నీళ్లు
+
+3. UNCHANGED
+   - Body paragraphs (normal gut, causes, symptoms, ORS, food, doctor, numbers), mid-CTA and ending kept word for word.
+   - No facts or numbers changed.

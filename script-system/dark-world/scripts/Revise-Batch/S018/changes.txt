@@ -1,0 +1,44 @@
+CHANGES MADE — S018 మూర్ఛ ఎందుకు వస్తుంది? (Epilepsy)
+(The user gave no reasons for any change: every item below = "no reason given".)
+
+1. TITLE
+- Removed: the title line "మూర్ఛ ఎందుకు వస్తుంది? | Epilepsy Causes, First Aid, Treatment Explained". The updated script starts directly with the narration. (no reason given)
+
+2. HOOK / INTRO (rewritten)
+- Removed the superstition questions: "దెయ్యం పట్టిందా? గాలి సోకిందా? లేక మెదడులోనే ఏదైనా జరుగుతుందా?"
+- Added science-first questions: "అసలు brain లో ఏం జరుగుతుంది? Brain లో electrical signals లో మార్పులు రావడం వల్లే ఇలా జరుగుతుందా?"
+- "శరీరం లోపల అసలు ఏం జరుగుతుంది?" -> "మనిషి body ఎలా react అవుతుంది?"
+- "ఏం చేయాలి, ఏం చేయకూడదు?" split into two questions: "ఏం చేయాలి? ఏం చేయకూడదు?"; "పక్కన ఉన్నవాళ్లు" -> "పక్కనున్న వాళ్ళు"
+- "ఆసుపత్రికి వెళ్ళాలి?" -> "hospital కి తీసుకెళ్లాలి?" (English word in Latin script + the helper takes the patient)
+- "ఇది పూర్తిగా control అవుతుందా?" -> "ఈ సమస్యను పూర్తిగా control చేయడం సాధ్యమేనా?"
+- The intro is one continuous block that flows straight into "ఈ విషయాలన్నీ ఇప్పుడు in detail గా ఈ video లో చూద్దాం." (no reason given)
+
+3. MID-VIDEO CTA (rewritten)
+- Old: "మరి మూర్ఛ వచ్చినప్పుడు ఏం చేయాలి? ఇక్కడే అసలు important విషయం ఉంది. ఈ video useful అనిపిస్తే like కొట్టి Health Decode ని subscribe చేయండి."
+- New: "మరి మూర్ఛ వచ్చినప్పుడు ఏం చేయాలో తెలుసుకునే ముందు ఈ video useful అనిపిస్తే like కొట్టి Health Decode ని subscribe చేయండి."
+- Teaser question + filler line merged into one bridge sentence; "ఇక్కడే అసలు important విషయం ఉంది" dropped. (no reason given)
+
+4. NUMBERS (spelled-out English -> digits)
+- "seventy percent" -> "70%"; "fifty million" -> "50 million"; "twenty five percent" -> "25%". (no reason given)
+
+5. WORD SWAPS
+- "చేయి" -> "చెయ్యి" (in "చెయ్యి కదపాలన్నా"; "ఒక చేయి మాత్రం" kept)
+- "గాయం అయినా" -> "గాయమైనా"
+- "ఆసుపత్రికి" -> "ఆస్పత్రికి" (emergency list) / "hospital కి" (intro)
+- "చాలామంది దీన్ని" -> "చాలా మంది దీన్ని" (spacing; "చాలామందికి భయం" kept)
+- "కలిసేవాళ్లు" -> "కలిసే వాళ్లు"; "అంటువ్యాధి" -> "అంటు వ్యాధి"
+- "50 million మందికి epilepsy ఉంది" -> "50 million మందికి మూర్ఛ వ్యాధి ఉంది" (Telugu word used here)
+(no reason given)
+
+6. PUNCTUATION / NARRATION RHYTHM
+- Every "..." pause removed (కొట్టుకుంటుంటే..., చూడాలన్నా..., genetic సమస్యలు..., అయినా..., ఉంచుకోవడం..., ఒక్కటే...). The list runs straight into its result in the same sentence.
+- Commas removed after "WHO ప్రకారం", "Current సరిగ్గా", "ఆశ్చర్యం ఏంటంటే", "WHO అంచనా ప్రకారం", "ఏది ఏమైనా", "మూర్ఛ వస్తుంటే", "లోపలికి వెళ్లి", "గర్భిణీకి వచ్చినా".
+- CDC first-aid steps: long comma chains split into short separate commands ("పడుకోబెట్టండి. అలా చేస్తే..." / "పెట్టండి. మెడ దగ్గర..." / "పెట్టకూడదు. గట్టిగా పట్టుకుని ఆపకూడదు. పూర్తిగా...").
+- "గుర్తుపెట్టుకోండి, seizures..." -> "గుర్తుపెట్టుకోండి. Seizures..."; "ఉంటుంది, అందులో..." -> "ఉంటుంది. అందులో..."; "చెప్పండి, ఈ video కి..." -> "చెప్పండి. ఈ video కి...".
+(no reason given)
+
+7. LAYOUT
+- No blank lines between paragraphs: the script is pasted as continuous lines, each line ~1-2 sentences, some sentences wrapped across lines (layout for reading, not new paragraphs). (no reason given)
+
+8. FACTS / STRUCTURE
+- No facts added, removed or changed. Order of sections unchanged: intro -> myths at the scene -> normal brain (wiring analogy) -> seizure vs epilepsy -> causes (incl. neurocysticercosis) -> types + triggers -> mid CTA -> CDC first aid + emergency signs -> treatment (70%) -> treatment gap + risks -> prevention (25%) -> myths -> lesson -> share/comment CTA.

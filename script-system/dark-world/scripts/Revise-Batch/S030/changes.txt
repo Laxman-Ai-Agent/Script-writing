@@ -1,0 +1,22 @@
+Revision 1 — Zumba Fitness category (user: "idi zumba catorgiry ki okkk"). No reason typed; analysis below is from the edits themselves.
+
+SENTENCE FORMATION (main)
+- Whole format changed: five-paragraph narration -> short reel in 5 timed blocks (Hook 0–3 సె, Proof 3–15, Twist 15–27, Safety 27–33, CTA 33–40). Each block = Visual line + Text on screen + VO. Caption block at the end with the disclaimer and hashtags.
+- Order: the original opened with title question, then a 2-sentence intro, then evidence. Now the hook is the first thing and is only 2 short sentences: a direct question ("Zumba అంటే జస్ట్ డాన్స్ అనుకుంటున్నారా?") + a payoff tease ("ఈ నిజం తెలిస్తే షాక్ అవుతారు!"). The old intro ("ఒక Study లో Record చేసిన … లెక్కలతో చూద్దాం") is gone; the Proof block starts straight with the study.
+- Proof block: the long original sentence (study + 19 women + average max + "ఒకసారి పైకి ఒకసారి కిందకి … Interval Workout లా కనిపించింది") was split. Now: sentence 1 = who/what ("ACE Study లో 19 మంది మహిళల Heart Rate చూశారు."), sentence 2 = the number result with "!" ("…దాదాపు 80% వరకు వెళ్లింది!"), sentence 3 = source verdict ("CDC ప్రకారం ఇది Vigorous Exercise."). The interval detail moved out of Proof into the Twist block.
+- Twist block: myth-correction pattern kept but shortened. "అయితే … అని అనుకోవడం పొరపాటు. ఎందుకంటే …" became "కానీ ఇది పూర్తిగా HIIT కాదు." + one sentence of how it works ("డాన్స్ మూవ్స్‌తో Heart Rate పెరుగుతూ, తగ్గుతూ ఉంటుంది.") + a closing "అంటే …" sentence that names it plainly ("అంటే Interval లాంటి Cardio Workout!"). The "ఎందుకంటే" reason clause was dropped; the "అంటే" summary line replaces it.
+- Sentence length: nearly every sentence is one clause, 6–12 words; commas only for pauses ("పెరుగుతూ, తగ్గుతూ"). Exclamation marks used for the payoff sentences (hook, 80%, interval name, CTA).
+- Safety block: same two sentences as the original but the endings changed from formal "…ఆపి Doctor ని సంప్రదించాలి / సలహా తీసుకోవాలి" to direct commands "…వెంటనే ఆపండి / సలహా తీసుకోండి". The "ఆపి Doctor ని సంప్రదించాలి" chain was split: stop now (first sentence), doctor first for conditions (second sentence).
+- CTA block order flipped: original = viewer question -> "కింద రాయండి" -> payoff line. Now = payoff line first ("చూడటానికి డాన్స్ లా ఉన్నా, Heart కి Zumba సూపర్ Cardio!") -> question ("మీరు ఎప్పుడైనా ట్రై చేశారా?") -> "Comment లో చెప్పండి." -> share to a Zumba friend ("…షేర్ చేయండి!"). The payoff sentence is the same idea as the original last line but moved to the front and made stronger ("నిజమైన Cardio" -> "సూపర్ Cardio").
+- Removed: mid-video subscribe line for Health Decode (a Zumba reel does not mention Health Decode), the 2-sentence spoken disclaimer ("ఇది సాధారణ అవగాహన కోసం మాత్రమే. … Doctor మాత్రమే చెప్పగలరు.") — the disclaimer now lives only in the caption, one sentence + one instruction.
+- Added: Text on screen per block (about 4–7 words, one emoji), Visual cue per block, Caption with a one-line disclaimer and 5 hashtags (#Zumba #Cardio #FitnessTelugu #HeartHealth #TeluguFitness), plus a final line asking the viewer to comment.
+
+WORD / VOCAB
+- Added: "జస్ట్ డాన్స్", "షాక్ అవుతారు", "సూపర్ Cardio", "ఎప్పుడైనా ట్రై చేశారా", "ఫ్రెండ్‌కి షేర్ చేయండి", "డాన్స్ మూవ్స్‌తో" — casual spoken words.
+- Numbers written as digits (19, 80%) in VO and on-screen text (the old script spelled them in Telugu words) — NOT made a rule: the paste looks AI-written, ask the user before adopting.
+- Several English words are in Telugu script here (డాన్స్, మూవ్స్, ట్రై, షేర్, ఫ్రెండ్, రీల్) while Zumba, Heart Rate, Cardio, Doctor, Comment stay Latin — NOT made a rule, ask the user.
+- "లెక్కల ప్రకారం" -> "ప్రకారం" (CDC), "సగటున" removed, "పందొమ్మిది" -> 19.
+
+FACTS: ACE Study 19 women, ~80% of max Heart Rate, CDC Vigorous Exercise, not full HIIT — all kept; nothing dropped. Safety symptoms and conditions kept.
+
+NOTE: the paste also carried an AI-style intro line, shooting tips ("చిట్కాలు") and an offer to shorten — these were treated as explanation, not as script.

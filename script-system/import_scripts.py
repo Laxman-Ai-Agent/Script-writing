@@ -121,7 +121,7 @@ def ensure_epic_tab():
     api.batchUpdate(spreadsheetId=sheet.SID, body={"requests": reqs}).execute()
 
 
-ORIG = {"health": 19, "dark": 21, "zumba": 21, "epic": 0}  # IDs that existed before the import (never renumbered)
+ORIG = {"health": 19, "dark": 29, "zumba": 21, "epic": 0}  # IDs that existed before the import (never renumbered)
 
 
 def prune():

@@ -8,7 +8,7 @@ Research a topic in English -> write a natural Telugu narration script in the us
 - Wants narration text only in script.txt: no b-roll cues, no timestamps. Final script shown directly (no fact-sheet approval step).
 
 ## How to use
-- `/script run` processes all three sheet tabs (RUN=START generate, CHECK=START template check); Zumba = Short only. See SKILL.md.
+- `/script run [health|zumba|dark]` processes that one tab, or all three with no channel given (RUN=START generate, CHECK=START template check); Zumba = Short only. watcher.py (2026-12-04) runs one such session per pending channel in parallel, not one session for all three. See SKILL.md.
 
 ## File map
 | Path | What it is |

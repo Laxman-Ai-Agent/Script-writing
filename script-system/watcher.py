@@ -1,5 +1,6 @@
 """Auto-run: every POLL_SECONDS checks all three sheet tabs for RUN=START / CHECK=START (no tokens while idle).
-When one is found it starts one unattended `claude -p "/script run"`, then goes back to polling.
+Channels with pending rows each get their own unattended `claude -p "/script run <ch>"`, run in parallel
+(2026-12-04, user: channels are independent folders/tabs, no need to serialize them), then back to polling.
 
   pythonw script-system/watcher.py                  # loop, hidden (log: script-system/watcher.log)
   python  script-system/watcher.py --once           # check once, run if something is pending
@@ -17,6 +18,7 @@ import shutil
 import subprocess
 import sys
 import time
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -35,11 +37,14 @@ ALLOWED = ["Read", "Glob", "Grep", "WebSearch", "WebFetch", "Skill", "Agent",
            "PowerShell(python -X utf8 script-system/sheet.py:*)", "PowerShell(python -X utf8 script-system/check.py:*)",
            # wildcards: the run may write the command with cd, an absolute path or quotes (exact prefix got denied)
            "Bash(*script-system/sheet.py*)", "Bash(*script-system/check.py*)", "Bash(cd *)"]
-PROMPT = ("/script run  (unattended run from watcher.py: do every pending row of all three tabs, then stop. "
-          "Every shell call = the Bash tool (not PowerShell) with ONE plain command like "
-          "`python -X utf8 script-system/sheet.py ...` or `... check.py ...`: no loops, echo, cd or && chains, "
-          "those are denied here)")
 NOWIN = getattr(subprocess, "CREATE_NO_WINDOW", 0)
+
+
+def prompt_for(ch):
+    return (f"/script run {ch}  (unattended run from watcher.py: do every pending row of the {ch} tab only, "
+            "then stop. Every shell call = the Bash tool (not PowerShell) with ONE plain command like "
+            "`python -X utf8 script-system/sheet.py ...` or `... check.py ...`: no loops, echo, cd or && chains, "
+            "those are denied here)")
 
 
 def log(msg):
@@ -48,14 +53,17 @@ def log(msg):
 
 
 def pending():
-    """-> list of 'ch:row' with START, or None if the sheet could not be read (network blip: try next minute)."""
-    found = []
+    """-> {channel: [(row, run_or_check), ...]} for channels with pending rows (missing key = none),
+    or None if a sheet could not be read (network blip: try next minute)."""
+    found = {}
     for ch in CHANNELS:
         r = subprocess.run([sys.executable, "-X", "utf8", str(HERE / "sheet.py"), ch, "pending"], cwd=ROOT,
                            capture_output=True, text=True, encoding="utf-8", creationflags=NOWIN)
         if r.returncode:
             return None
-        found += [(ch, x["row"], "run" if x["run"] else "check") for x in json.loads(r.stdout or "[]")]
+        rows = [(x["row"], "run" if x["run"] else "check") for x in json.loads(r.stdout or "[]")]
+        if rows:
+            found[ch] = rows
     return found
 
 
@@ -64,9 +72,11 @@ def sheet(*args):
                    capture_output=True, creationflags=NOWIN)
 
 
-def run_claude():
+def run_claude(ch):
+    """Run one channel's unattended session; -> True if it hit a usage limit (rows left as-is, retried later)."""
     exe = shutil.which("claude") or str(Path.home() / ".local/bin/claude.exe")
-    cmd = [exe, "-p", PROMPT, "--output-format", "json", "--permission-mode", "dontAsk", "--allowedTools", *ALLOWED]
+    cmd = [exe, "-p", prompt_for(ch), "--output-format", "json", "--permission-mode", "dontAsk",
+           "--allowedTools", *ALLOWED]
     # PATH can carry "Program Files\WindowsApps\<package>" dirs: their python3.exe can't run outside the package,
     # so every hook calling python3 popped a blank App Installer window (2026-12-03). Drop those dirs.
     env = dict(os.environ, PATH=os.pathsep.join(
@@ -76,29 +86,35 @@ def run_claude():
                            timeout=RUN_TIMEOUT_MIN * 60, creationflags=NOWIN)
         try:
             d = json.loads(r.stdout)
-            log(f"claude exit {r.returncode}, ${d.get('total_cost_usd', 0):.2f}: {(d.get('result') or '').strip()[-300:]}")
+            log(f"[{ch}] claude exit {r.returncode}, ${d.get('total_cost_usd', 0):.2f}: "
+                f"{(d.get('result') or '').strip()[-300:]}")
             for x in d.get("permission_denials") or []:  # what the run wanted but was not allowed
-                log(f"DENIED {x.get('tool_name')}: {json.dumps(x.get('tool_input'), ensure_ascii=False)[:300]}")
-            return r.returncode and "hit your" in (d.get("result") or "")  # usage limit: rows stay as they are
+                log(f"[{ch}] DENIED {x.get('tool_name')}: {json.dumps(x.get('tool_input'), ensure_ascii=False)[:300]}")
+            return bool(r.returncode) and "hit your" in (d.get("result") or "")  # usage limit
         except ValueError:
-            log(f"claude exit {r.returncode}: {(r.stdout or r.stderr).strip()[-300:]}")
+            log(f"[{ch}] claude exit {r.returncode}: {(r.stdout or r.stderr).strip()[-300:]}")
     except subprocess.TimeoutExpired:
-        log(f"claude timed out after {RUN_TIMEOUT_MIN} min")
+        log(f"[{ch}] claude timed out after {RUN_TIMEOUT_MIN} min")
+    return False
 
 
 def once():
-    rows = pending()
-    if rows:
-        log(f"START found {rows} -> running claude")
-        if run_claude():  # usage limit hit: do NOT mark ERROR, loop() waits and retries later
+    found = pending()
+    if found:
+        log(f"START found {found} -> running {len(found)} channel(s) in parallel")
+        with ThreadPoolExecutor(max_workers=len(found)) as ex:
+            limits = dict(zip(found, ex.map(run_claude, found)))
+        if any(limits.values()):  # usage limit hit: do NOT mark ERROR, loop() waits and retries later
             log("usage limit -> rows kept, retry later")
             return "LIMIT"
-        stuck = set(rows) & set(pending() or [])  # run ended but row still START: mark ERROR, else it re-runs every minute
-        for ch, row, col in stuck:
-            sheet(ch, "status", row, col, "ERROR")
-        if stuck:
-            log(f"still START after run -> set ERROR {sorted(stuck)}")
-    return rows
+        after = pending() or {}  # run ended but row still START: mark ERROR, else it re-runs every minute
+        for ch, rows in found.items():
+            stuck = set(rows) & set(after.get(ch, []))
+            for row, col in stuck:
+                sheet(ch, "status", row, col, "ERROR")
+            if stuck:
+                log(f"[{ch}] still START after run -> set ERROR {sorted(stuck)}")
+    return found
 
 
 def loop():

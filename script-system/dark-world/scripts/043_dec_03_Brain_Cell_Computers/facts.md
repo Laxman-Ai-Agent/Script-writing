@@ -1,0 +1,10 @@
+# Computers made with living brain cells (biocomputing) - facts
+Claim - source - confidence
+
+- DishBrain (Cortical Labs, Melbourne, 2022): ~800,000 human + mouse neurons on a CMOS chip learned to play Pong in a simulated environment; predictable feedback on hit, unpredictable stimulation on miss - https://spectrum.ieee.org/biological-computer-for-sale ; https://www.tomshardware.com/tech-industry/worlds-first-body-in-a-box-biological-computer-uses-human-brain-cells-with-silicon-based-computing - high
+- CL1 (Cortical Labs, launched 2025): first commercial biocomputer, ~$35,000 per unit, built-in life support, neurons last up to ~6 months; cloud access ~$300/week - https://hothardware.com/news/cortical-labs-ships-35k-bio-computer-human-brain-cells-ai-research ; techradar - high
+- FinalSpark (Switzerland) Neuroplatform: 16 human brain organoids on electrodes, rented remotely to universities; dopamine used as reward signal; organoids live ~100 days on average - https://www.nationalgeographic.com/science/article/brain-cells-organoids-computers-ai-energy ; https://scientificamerican.com/article/these-living-computers-are-made-from-human-neurons - high
+- Brainoware (Indiana University, Nature Electronics, Dec 2023): brain organoid reservoir computing; 240 recordings of 8 people speaking Japanese vowels; ~78% speaker identification; below traditional AI; organoids only react to electrical pulses, proof of concept - https://www.popsci.com/technology/brainoware-brain-organoid-chip/ ; https://techxplore.com/news/2023-12-brain-tissue-chip-voice-recognition.pdf - high
+- Organoids grown from stem cells; small (sub-millimetre) clusters - National Geographic / Scientific American - medium
+- Human brain runs on roughly 20 watts (widely cited estimate); main motivation of biocomputing = energy efficiency - National Geographic (energy angle) - medium
+- Companies say they work with bioethicists; wetware unlikely to replace silicon soon, expected to complement it - National Geographic - high

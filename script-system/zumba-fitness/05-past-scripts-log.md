@@ -18,32 +18,92 @@ Only for Zumba Fitness. Other channels never use these files.
 
 ## PAST_SCRIPTS_LOG (ప్రతి వీడియో తర్వాత కింద 4-లైన్ల లాగ్ జత చేయండి — Max 15 Latest Entries)
 
-### S026 (Short, 2026-11-22)
-- **Topic:** Belly fat - look కాదు, లోపలి Visceral fat signal
-- **Hook Style Used:** Surprising-fact question ("రెండు వేర్వేరు రకాలు అని మీకు తెలుసా?") | Ending: Heart మీద ప్రభావం -> Related Video; Reels keyword CORE
-- **Analogies Used:** Radio tower (Cytokines broadcast)
-- **Key Cellular Chain:** Visceral Fat cells -> Cytokines Blood లోకి -> Liver, Blood vessels Inflammation; W-H-O waist marker; Muscles లోపలి కొవ్వును fuel గా ఖర్చు
+### S006 (Short, 2026-12-03)
+- **Topic:** Happy Hormones - Zumba తో Stress ఎలా తగ్గుతుంది
+- **Hook Style Used:** Specific observation (Happy Hormones వల్ల ఒక్క class తోనే Stress తేలిక) + Observation -> Reason -> Mechanism -> Result | Ending: Brain science topic Comment + Follow
+- **Analogies Used:** none (Reward signal = "ఈ పని బాగుంది, మళ్ళీ చేద్దాం")
+- **Key Cellular Chain:** Beat -> Brain లో Endorphins + Dopamine reward -> group synchrony Endorphins ఎక్కువ (Oxford) -> steps మారడం = కొత్తదనం -> adherence; W-H-O Stress/Anxiety
 
-### S027 (Short, 2026-11-22)
-- **Topic:** Insulin resistance - food energy కాకుండా fat గా ఎందుకు
-- **Hook Style Used:** Direct why-question ("కొవ్వుగా ఎందుకు జమ అవుతుంది?") | Ending: gates ఎంతసేపు -> Related Video మిస్ అవ్వకండి; Reels keyword MUSCLE
-- **Analogies Used:** Messenger hormone; Doorbell పనిచేయకపోయినా వెనక తలుపు (GLUT four)
-- **Key Cellular Chain:** Glucose -> Insulin -> Cells వినవు -> అదనపు Insulin -> Fat storage; Muscle contraction -> GLUT four పైకి -> Insulin లేకుండా Glucose లోపలికి; A-C-S-M
+### S007 (Short, 2026-12-03)
+- **Topic:** Diet vs Workout - Zumba చేసినా బరువు ఎందుకు తగ్గట్లేదు
+- **Hook Style Used:** Misconception ("అసలు కారణం Workout కాదు...") + Misconception -> Truth -> Evidence -> Explanation | Ending: Workout topic Comment + Follow
+- **Analogies Used:** none (Energy balance = లెక్క; plate snack example)
+- **Key Cellular Chain:** గంట Zumba మూడు-ఆరు వందల Calories -> Glycogen తర్వాత Fat cells -> Glycogen refill ఆకలి -> తక్కువ కదలిక compensation; A-C-S-M workout alone modest, maintenance కి ముఖ్యం
 
-### S028 (Short, 2026-11-22)
-- **Topic:** Zumba vs Walking - energy ఖర్చు, Heart rate తేడా
-- **Hook Style Used:** Side-by-side comparison question ("ఒక గంట నడక... ఒక గంట Zumba... ఒకటేనా?") | Ending: Heart rate zone పూర్తి లెక్క -> నొక్కి చూడండి; Reels keyword STAMINA
-- **Analogies Used:** ఒక bulb vs ఇంట్లో అన్ని lights
-- **Key Cellular Chain:** MET (నడక మూడు-నాలుగు, Zumba ఆరు పైగా) -> ఎక్కువ Muscle fibers -> ATP -> Oxygen -> Heart rate; W-H-O ఒక నిమిషం vigorous = రెండు నిమిషాల నడక
+### S008 (Short, 2026-12-03)
+- **Topic:** Age is Just a Number - నలభై దాటినా Zumba
+- **Hook Style Used:** Question + ఎందుకంటే... + answer (Mitochondria పెరిగే గుణం) + Problem -> Mechanism -> Result | Ending: వయసు/Body science Comment + Follow; Doctor సలహా + low-impact line
+- **Analogies Used:** none (నాలుగు మెట్లు ఎక్కినా ఆయాసం example)
+- **Key Cellular Chain:** Sarcopenia -> Mitochondria తగ్గడం -> Zumba signal -> కొత్త Mitochondria + Blood vessels -> Oxygen వేగంగా; A-C-S-M అరవై దాటినవారిలో కూడా
 
-### S029 (Short, 2026-11-22)
-- **Topic:** Spot reduction myth - Crunches తో పొట్ట కొవ్వు మాత్రమే?
-- **Hook Style Used:** Myth statement then contradiction ("చాలామంది నమ్మే మాట ఇదే... కానీ") | Ending: Body ముందుగా ఏ ప్రాంతం -> ఆ సైన్స్ Related Video; Reels keyword ZUMBA
-- **Analogies Used:** ఏ ATM అయినా ఒకే bank account
-- **Key Cellular Chain:** Triglycerides -> Adrenaline Body అంతటా -> అన్ని Fat cells లో Lipolysis -> Blood -> పనిచేసే Muscles కి fuel; A-C-S-M no spot reduction
+### S009 (Short, 2026-12-03)
+- **Topic:** Delivery తర్వాత బరువు - Zumba తో Safe Fitness
+- **Hook Style Used:** Consequence/state frame (Joints, పొట్ట Muscles ఇంకా బలపడి ఉండవు) + Process -> Why -> Outcome | Ending: అమ్మల Fitness topic Comment + Follow; Doctor అనుమతి, C-section ఎక్కువ సమయం
+- **Analogies Used:** none (Muscle పట్టీలు పక్కకి జరగడం)
+- **Key Cellular Chain:** Relaxin -> Pelvis Joints వదులు (నెలల వరకు) -> Diastasis recti -> Pelvic floor సాగడం -> దూకితే కుదుపు -> Low-impact ఒక కాలు నేల మీద; W-H-O నూట యాభై నిమిషాలు
 
-### S030 (Short, 2026-11-22)
-- **Topic:** Zumba = Dance మాత్రమే కాదు, Interval cardio
-- **Hook Style Used:** Sensory feeling hook (chorus దగ్గర గుండె దడ, slow beat లో తగ్గడం) | Ending: ఆపిన తర్వాత Calories? question -> క్లిక్ చేయండి; Reels keyword HEART
-- **Analogies Used:** సముద్రపు అలలు (శ్రమ పెరుగుతూ తగ్గుతూ)
-- **Key Cellular Chain:** Fast steps -> Glycogen ఖర్చు -> Lactate -> slow part లో Oxygen తో Lactate fuel గా; A-C-S-M డెబ్బై ఏడు శాతం vigorous; పూర్తి HIIT కాదు
+### S010 (Short, 2026-12-03)
+- **Topic:** Stamina & Energy - రోజంతా నీరసం, Zumba
+- **Hook Style Used:** Contrast/state (Stamina తక్కువ Body లో Heart వేగం, నీరసం) + Comparison -> Difference -> Reason | Ending: Body energy topic Comment + Follow
+- **Analogies Used:** Heart కూడా ఒక Muscle లాగే బలపడుతుంది
+- **Key Cellular Chain:** Heart బలం -> Stroke volume -> Resting heart rate తగ్గడం -> Myoglobin -> ఉదయం Noradrenaline + ఒంటి వేడి -> సాయంత్రం నిద్ర (C-D-C)
+
+### S011 (Short, 2026-12-03)
+- **Topic:** ఒక గంట Zumba - ఎన్ని Calories
+- **Hook Style Used:** Misconception ("అందరికీ ఒకే లెక్క కాదు") + Definition -> Formula -> Example -> Sweat myth | Ending: ఏ Workout Calories Comment + Fitness లెక్కల Follow
+- **Analogies Used:** none (అరవై vs ఎనభై కిలోల example; తడిసిన T-shirt)
+- **Key Cellular Chain:** MET (A-C-S-M Compendium ~ఏడు) x బరువు -> ఎక్కువ ATP -> ఎక్కువ Muscle fibers; చెమట = నీరు, తగ్గిన బరువు నీళ్లదే
+
+### S012 (Short, 2026-12-03)
+- **Topic:** Workout ముందు, తర్వాత ఏం తినాలి
+- **Hook Style Used:** Direct explanation (ఆహారం energy + రిపేర్ మారుస్తుంది) + Two-sides contrast (ఖాళీ కడుపు vs భారీ భోజనం) -> After | Ending: Food-Fitness topic Comment + Follow; Dietitian సలహా
+- **Analogies Used:** none (Glycogen = దాచిపెట్టిన fuel)
+- **Key Cellular Chain:** ఖాళీ కడుపు -> Low Glucose -> కళ్లు తిరగడం; భారీ భోజనం -> Blood Muscles వైపు -> ఉబ్బరం; తర్వాత Glycogen refill + Protein repair; A-C-S-M ఒకటి రెండు గంటల ముందు
+
+### S013 (Short, 2026-12-03)
+- **Topic:** నిద్ర తక్కువైతే Fat loss ఎందుకు ఆగుతుంది
+- **Hook Style Used:** Consequence (Fat loss నెమ్మది, Muscle పోతుంది) + Evidence -> Why? -> Hormones | Ending: Fat loss topic Comment + వివరణల Follow
+- **Analogies Used:** none (Ghrelin = "ఇంకా తిను" signal)
+- **Key Cellular Chain:** N-I-H Chicago study ఐదున్నర vs ఎనిమిదిన్నర గంటలు -> fat loss సగం కంటే తక్కువ -> Ghrelin పెరుగు, Leptin తగ్గు -> గాఢ నిద్రలో repair; C-D-C ఏడు గంటలు
+
+### S014 (Short, 2026-12-03)
+- **Topic:** నీళ్లు తక్కువైతే Fat burn ఎందుకు నెమ్మది
+- **Hook Style Used:** Statement + ఎందుకంటే... (కొవ్వు కరిగే దారి నీళ్ల మీద) + Process -> Blood -> Performance drop | Ending: నీళ్లు/Body topic Comment + Follow
+- **Analogies Used:** none (కొవ్వు బిందువులు -> fuel ముక్కలు)
+- **Key Cellular Chain:** Lipolysis (నీటితో విడగొట్టడం) -> Blood లో Muscles కి -> Dehydration Blood పరిమాణం తగ్గు -> Heart వేగం -> A-C-S-M రెండు శాతం -> వేగం తగ్గి energy ఖర్చు తగ్గు + చెమట తగ్గి వేడి
+
+### S015 (Short, 2026-12-03)
+- **Topic:** Zumba Beginners చేసే మూడు తప్పులు
+- **Hook Style Used:** Direct list reveal (మూడు తప్పులు వాక్యం ఒకటిలోనే) + Problem-by-problem mechanism | Ending: కొత్తవాళ్ళ topic Comment + Follow
+- **Analogies Used:** none (Shoe గ్రిప్ నేలను పట్టుకోవడం, మెలిక)
+- **Key Cellular Chain:** Running shoe grip -> మోకాలు/చీలమండ twist; full speed -> Muscle fibers micro-tears -> DOMS; A-C-S-M క్రమంగా పెంచడం; పాతవాళ్ళలో Blood vessels + energy భాగాలు పెరిగి ఉంటాయి
+
+### S016 (Short, 2026-12-03)
+- **Topic:** ముప్పై రోజుల Zumba - Body మార్పులు
+- **Hook Style Used:** Timeline/process ("మార్పులు అద్దంలో కాదు లోపల") + Week-by-week Process -> Outcome | Ending: Fitness ప్రయాణం topic Comment + Body science Follow
+- **Analogies Used:** none
+- **Key Cellular Chain:** వారం ఒకటి Brain signals సరిదిద్దుకోవడం -> Repeated bout effect -> Plasma volume పెరుగు -> Mitochondria ఎంజైమ్‌లు -> వారం నాలుగు ఆయాసం తగ్గు; బరువు మార్పు వేర్వేరు; W-H-O నూట యాభై నిమిషాలు
+
+### S017 (Short, 2026-12-03)
+- **Topic:** అన్నం, పప్పు మానకుండా బరువు తగ్గడం
+- **Hook Style Used:** Reassurance statement (మార్చాల్సింది వాటా మాత్రమే) + Mechanism -> Plate Method | Ending: ఇంటి వంటల science Comment + Follow; Sugar ఉన్నవాళ్ళకి Doctor సలహా
+- **Analogies Used:** none (plate సగం/పావు/పావు)
+- **Key Cellular Chain:** అన్నం -> Glucose spike -> Insulin -> అదనం Fat cells; Protein + పీచు అరుగుదల నెమ్మది -> Glucose మెల్లగా; C-D-C Plate Method
+
+### S018 (Short, 2026-12-03)
+- **Topic:** Weekend Binge Eating - ఒక్క Sunday progress పాడు
+- **Hook Style Used:** Consequence (వారం లెక్క మొదటికి) + Arithmetic -> Evidence -> Water weight explanation | Ending: Weekend food science Comment + "దారి తప్పకుండా" Follow
+- **Analogies Used:** none (రోజుకు ఐదు వందల x ఆరు = మూడు వేల లెక్క)
+- **Key Cellular Chain:** Deficit లెక్క -> బిర్యానీ రోజు రెండు మూడు వేలు; N-I-H weekend study; Glycogen + మూడు గ్రాముల నీళ్లు + ఉప్పు -> సోమవారం బరువు నీళ్లదే
+
+### S019 (Short, 2026-12-03)
+- **Topic:** Community Power - Group Workout consistency
+- **Hook Style Used:** Comparison (Group vs ఇంట్లో ఒంటరిగా) + Effect -> Evidence -> Commitment | Ending: Group/Brain science Comment + "Zumba family" Follow
+- **Analogies Used:** none (Team లో వెనకబడకూడదు feeling)
+- **Key Cellular Chain:** Kohler effect -> music + group energy -> UNE పన్నెండు వారాల Stress study -> ఒకరికొకరు మాట -> A-C-S-M fitness trends
+
+### S021 (Short, 2026-12-03)
+- **Topic:** Free Trial - Transformation ఇక్కడే మొదలు (studio invite)
+- **Hook Style Used:** Invite + what one class does (మొదటి class లోనే మార్పులు) + Acute effects -> Short-lived -> Regular -> Invite | Ending: free demo class line (user) + Workout science Comment + Studio updates Follow
+- **Analogies Used:** none
+- **Key Cellular Chain:** Post exercise hypotension (Blood vessels వెడల్పు) -> Muscles Glucose uptake -> Endorphins; A-C-S-M acute effects గంటలు/ఒక రోజే, Regular తో నిలుస్తాయి

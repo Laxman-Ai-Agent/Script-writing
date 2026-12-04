@@ -46,9 +46,17 @@ Only for Health Decode. Zumba Fitness and The Dark World never use these files.
 **5.0 Topic Understanding (రాసే ముందు):** (1) Topic అసలు ఏంటి? (2) Audience కి తెలియాల్సిన అతి ముఖ్యమైన విషయం ఏంటి? (3) దీనికి కారణం ఏంటి? (4) శరీరం లోపల ఏం జరుగుతుంది? (5) ఈ topic ఎందుకు ఆసక్తికరం / ముఖ్యం? (6) చివరికి viewer కి ఏం అర్థం కావాలి? — ఈ జవాబుల నుండే opening, flow ఎంచుకోవాలి.
 
 **5.0a Topic-First Opening (user, 2026-12-02 — ప్రతి script, long + short; delayed hooks వద్దు):**
-- **వాక్యం 1 లోనే** అసలు topic పేరు (disease / organ issue / core topic) + దాని ముఖ్యమైన కనిపించే లక్షణం / ప్రభావం ఉండాలి. Viewer కి మొదటి 3 సెకన్లలోనే topic తెలియాలి. Frame: *"[Disease పేరు] అనే [category] వస్తే [లక్షణం 1], [లక్షణం 2] కనిపిస్తాయి."*
+- **వాక్యం 1 లోనే** అసలు topic పేరు (disease / organ issue / core topic) + దాని ముఖ్యమైన కనిపించే లక్షణం / ప్రభావం ఉండాలి. Viewer కి మొదటి 3 సెకన్లలోనే topic తెలియాలి. Fixed frame లేదు — వాక్యం 1 నిర్మాణం topic ని బట్టే.
 - ❌ Mystery buildup, delayed reveal, topic పేరు లేకుండా లక్షణాలు మాత్రమే: `ఈ మూడు లక్షణాలు కనిపిస్తే...`, `మనం ఇప్పుడు తెలుసుకోబోయే...`.
-- **వాక్యం 2 నుండే** నేరుగా anatomy / కణాల mechanism లోకి — సహజమైన వాడుక Telugu-English లో. `X మన లోపల ఎలా పనిచేస్తుందో చూద్దాం` లాంటి filler / documentary మాటలు వద్దు.
+- **Opening Paragraph (LONG video, user, 2026-12-04 — మొదటి పేరాకు మాత్రమే):**
+  - **Dynamic length:** మధ్యస్థ పేరా — మరీ చిన్నది కాదు, మరీ పెద్దది కాదు. వాక్యాల సంఖ్య fixed కాదు; topic లోతు, complexity ని బట్టి సహజంగా మారాలి.
+  - **Clarity first:** అసలు topic / సమస్యను మొదట్లోనే నేరుగా చెప్పి, కొంచెం వివరించాలి — ఈ video దేని గురించో viewer కి వెంటనే అర్థం కావాలి. Vague hooks వద్దు.
+  - **Question-driven:** అసలు సమస్య / లక్షణాన్ని ఒక స్పష్టమైన, specific ప్రశ్నగా పెట్టాలి — మిగతా video ఆ ప్రశ్నకే జవాబు. (Vague `మీకు తెలుసా?` / `తెలుసుకుందాం` ప్రశ్నలు కాదు; ఆ topic కే చెందిన నిజమైన ప్రశ్న.)
+  - **Credible anchor:** Authority Line (దశ 2 శైలి: N-I-H, W-H-O లాంటి అధికారిక medical / scientific source) ఈ పేరాలోనే సహజంగా రావాలి.
+  - **Anti-template:** వాక్యాల సంఖ్య, ప్రశ్న స్థానం, source వాక్యం స్థానం, wording — ఏదీ scripts మధ్య ఒకేలా ఉండకూడదు. ప్రతి opening topic నుండి కొత్తగా (AI లా / YouTube "Repetitious Content" లా అనిపించకూడదు).
+  - **Format:** సహజమైన spoken Telugu, Telugu లిపిలో; English medical terms English లిపిలోనే; అంకెలు రాయకూడదు — 04 §3 ప్రకారం అక్షరాల్లో.
+  - Mechanism వివరణ ఈ పేరా తర్వాతే. `X మన లోపల ఎలా పనిచేస్తుందో చూద్దాం` లాంటి filler / documentary మాటలు వద్దు.
+- **Short:** మొదట్లోనే topic + అసలు issue highlight, తర్వాత వెంటనే mechanism (04 Short Opening).
 - Topic పేరు వాక్యం 1 లో ఉంచుతూ, వాక్యం 1 wording ప్రతి script కి మారాలి; 05 log లోని తాజా scripts లో వాడిన approach వరుసగా రిపీట్ కాకూడదు. కింది approaches ఉదాహరణలు మాత్రమే, fixed templates కాదు:
 - **Category frame:** *"Meningitis అనే Brain పొరల ఇన్ఫెక్షన్ వస్తే జ్వరం, తలనొప్పితో పాటు మెడ కర్రలా బిగుసుకుపోతుంది."*
 - **Everyday situation:** *"Acidity ఉన్నవారికి భోజనం తర్వాత గుండె భాగంలో మంట మొదలవుతుంది, పడుకుంటే అది ఇంకా పెరుగుతుంది."*
@@ -60,11 +68,11 @@ Only for Health Decode. Zumba Fitness and The Dark World never use these files.
 - **Specific observation:** *"Migraine ఉన్న కొంతమందికి తలనొప్పి రాకముందే కళ్ళ ముందు మెరిసే గీతలు కనిపిస్తాయి."*
 - **Contrast:** *"Cancer లో కొన్ని కణాలు మామూలు కణాల్లా పద్ధతిగా పెరగకుండా, కంట్రోల్ కోల్పోయి పెరుగుతూనే ఉంటాయి."*
 - ఒకే topic ని చాలా రకాలుగా మొదలుపెట్టొచ్చు (ఉదా: Migraine → topic పేరుతోనే direct explanation / కళ్ళ ముందు కనిపించే మార్పు / Brain mechanism / రోజువారీ అనుభవం). పై ఉదాహరణలను copy చేయకూడదు — variation అర్థం చేసుకుని కొత్త opening రాయాలి.
-- ❌ *"X ఎలా వస్తుందో మీకు తెలుసా? అసలు దీని వెనుక ఏం జరుగుతుందో తెలుసుకుందాం."* ✅ మొదటి వాక్యం నుండే అసలు సమాచారం.
+- ❌ *"X ఎలా వస్తుందో మీకు తెలుసా? అసలు దీని వెనుక ఏం జరుగుతుందో తెలుసుకుందాం."* (vague ప్రశ్న) ✅ మొదటి వాక్యం నుండే అసలు సమాచారం, తర్వాత topic కే చెందిన specific ప్రశ్న.
 
 **5.0b Explanation Flow:** ప్రతి script ని Definition → Cause → Symptoms → Mechanism → Result → Conclusion ఒక్క క్రమంలోనే రాయకూడదు. Topic ని బట్టి ఎంచుకోవాలి (optional, ఇంకా కొత్తవి కూడా తయారు చేయొచ్చు): Observation → Reason → Internal mechanism → Result · Definition → ఎలా develop అవుతుంది → లోపల మార్పు → Effects · Everyday situation → Science → ముఖ్యమైన detail → Conclusion · Misconception → అసలు నిజం → Evidence → Explanation · Process → తర్వాత ఏం జరుగుతుంది → ఎందుకు → Final outcome · Problem → Internal mechanism → ఊహించని consequence → Explanation · Comparison → Difference → కారణం · Event → Step-by-step mechanism → దాని ప్రాముఖ్యత. వరుస scripts లో ఒకే flow రిపీట్ కాకూడదు.
 
-**కింది 7 దశలు = cover చేయాల్సిన content checklist, fixed క్రమం కాదు.** Topic కి సంబంధించిన దశలే, 5.0b లో ఎంచుకున్న క్రమంలో రాయాలి. మారనివి: Authority Line మొదటి పేరాలో / దగ్గర, దశ 7 (ending + CTA) ఎప్పుడూ చివరే. మధ్యలో headings ఉండకూడదు. (**Zero Verbatim Template Rule:** కింద డబుల్ కోట్స్‌లో ఇచ్చిన వాక్యాలు కేవలం భావం కోసం ఉదాహరణలు మాత్రమే — copy-paste చేయకూడదు.)
+**కింది 7 దశలు = cover చేయాల్సిన content checklist, fixed క్రమం కాదు.** Topic కి సంబంధించిన దశలే, 5.0b లో ఎంచుకున్న క్రమంలో రాయాలి. మారనివి: Authority Line మొదటి పేరాలోనే (5.0a Opening Paragraph), దశ 7 (ending + CTA) ఎప్పుడూ చివరే. మధ్యలో headings ఉండకూడదు. (**Zero Verbatim Template Rule:** కింద డబుల్ కోట్స్‌లో ఇచ్చిన వాక్యాలు కేవలం భావం కోసం ఉదాహరణలు మాత్రమే — copy-paste చేయకూడదు.)
 
 5.0, 5.0a, 5.0b Shorts కి కూడా వర్తిస్తాయి (04 లోని length, ending నియమాలు మారవు).
 

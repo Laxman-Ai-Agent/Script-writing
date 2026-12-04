@@ -29,11 +29,15 @@ RUN_TIMEOUT_MIN = 90
 CHANNELS = ("health", "zumba", "dark")
 ALLOWED = ["Read", "Glob", "Grep", "WebSearch", "WebFetch", "Skill", "Agent",
            "Edit(script-system/*/scripts/**)", "Edit(**/05-past-scripts-log.md)",  # Edit rules also cover the Write tool
+           "Edit(script-system/tmp/**)",  # check-result / fix text files (no write there = row left START -> ERROR)
            "PowerShell(*script-system/sheet.py*)", "PowerShell(*script-system/check.py*)",
+           # leading-* PowerShell rules got DENIED (log 15:56, 16:14): plain prefix forms too
+           "PowerShell(python -X utf8 script-system/sheet.py:*)", "PowerShell(python -X utf8 script-system/check.py:*)",
            # wildcards: the run may write the command with cd, an absolute path or quotes (exact prefix got denied)
            "Bash(*script-system/sheet.py*)", "Bash(*script-system/check.py*)", "Bash(cd *)"]
 PROMPT = ("/script run  (unattended run from watcher.py: do every pending row of all three tabs, then stop. "
-          "Every shell call = ONE plain sheet.py or check.py command: no loops, echo, cd or && chains, "
+          "Every shell call = the Bash tool (not PowerShell) with ONE plain command like "
+          "`python -X utf8 script-system/sheet.py ...` or `... check.py ...`: no loops, echo, cd or && chains, "
           "those are denied here)")
 NOWIN = getattr(subprocess, "CREATE_NO_WINDOW", 0)
 
@@ -63,8 +67,12 @@ def sheet(*args):
 def run_claude():
     exe = shutil.which("claude") or str(Path.home() / ".local/bin/claude.exe")
     cmd = [exe, "-p", PROMPT, "--output-format", "json", "--permission-mode", "dontAsk", "--allowedTools", *ALLOWED]
+    # PATH can carry "Program Files\WindowsApps\<package>" dirs: their python3.exe can't run outside the package,
+    # so every hook calling python3 popped a blank App Installer window (2026-12-03). Drop those dirs.
+    env = dict(os.environ, PATH=os.pathsep.join(
+        p for p in os.environ.get("PATH", "").split(os.pathsep) if "program files\\windowsapps" not in p.lower()))
     try:
-        r = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True, encoding="utf-8",
+        r = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True, encoding="utf-8", env=env,
                            timeout=RUN_TIMEOUT_MIN * 60, creationflags=NOWIN)
         try:
             d = json.loads(r.stdout)

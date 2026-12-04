@@ -4,7 +4,8 @@ Only for The Dark World. Other channels never use these files.
 ## MODULE 6: SHORT SCRIPT నియమాలు & PLATFORM-SAFE CTAs
 - **Target Length:** 135 నుండి 150 పదాలు (45 నుండి 55 సెకన్లు).
 - **Content Focus:** Main script లోని అత్యంత ఆశ్చర్యపరిచే ఒకే ఒక twist లేదా logic.
-- **Flow:** మొదటి 3 సెకన్లలో షాక్ నిజం / ప్రశ్న → key term పరిచయం (Module 1.3) → logic → ending.
+- **Short Opening (user, 2026-12-04):** మొదట్లోనే topic పేరు + అసలు issue (ముఖ్య నిజం / ప్రభావం / Short చెప్పబోయే ప్రశ్న) స్పష్టంగా highlight చేయాలి — మొదటి ఒకటి, రెండు వాక్యాల్లోనే ఏ topic, ఏ issue గురించో viewer కి తెలియాలి. Vague hook, delayed reveal వద్దు; wording / నిర్మాణం రిపీట్ కాకూడదు.
+- **Flow:** topic + issue → key term పరిచయం (Module 1.3) → logic → ending.
 - వాయిస్‌లో ఒక source పేరు (ఉదా: `N-A-S-A`, `I-S-R-O`, అధికారిక report) ఒక చిన్న పదంలో.
 - **Ending (Shorts + Reels ఒక్కటే):** చివర్లో సింపుల్ CTA మాత్రమే: Follow చేయండి / Comment చేయండి / పూర్తి వీడియో మా channel లో ఉంది కాబట్టి channel ని Follow అవ్వండి. "Related Video క్లిక్ చేయండి", కీవర్డ్ Comment, "DM కి లింక్" వద్దు. వాక్యం ప్రతి షార్ట్‌కి topic కి కనెక్ట్ చేస్తూ కొత్త పదాలతో రాయాలి. చివర్లో "ధన్యవాదాలు" / "Thank you" వద్దు.
 

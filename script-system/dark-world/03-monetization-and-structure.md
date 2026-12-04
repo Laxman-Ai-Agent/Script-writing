@@ -52,7 +52,15 @@ Only for The Dark World. Other channels never use these files.
 - **Contrast:** *"భూమి మీద సూర్యకాంతి మామూలుగా అందుతుంది. కానీ సముద్రంలో కొన్ని వేల మీటర్ల లోతుకు వెళ్లేకొద్దీ ఆ వెలుతురు పూర్తిగా మాయమవుతుంది."*
 - **"అనుకుందాం" scenario (Module 1.4) / చరిత్రలో ఒక క్షణం / Consequence / Process / Specific observation** కూడా topic కి సరిపోతే వాడొచ్చు — scenario, చరిత్రను drama తో సాగదీయకూడదు.
 - ఒకే topic ని చాలా రకాలుగా మొదలుపెట్టొచ్చు (ఉదా: Migraine → direct explanation / కళ్ళ ముందు కనిపించే మార్పు / Brain mechanism / రోజువారీ అనుభవం). పై ఉదాహరణలను copy చేయకూడదు — variation అర్థం చేసుకుని కొత్త opening రాయాలి.
-- ❌ *"X ఎలా వస్తుందో మీకు తెలుసా? అసలు దీని వెనుక ఏం జరుగుతుందో తెలుసుకుందాం."* ✅ మొదటి వాక్యం నుండే అసలు సమాచారం.
+- ❌ *"X ఎలా వస్తుందో మీకు తెలుసా? అసలు దీని వెనుక ఏం జరుగుతుందో తెలుసుకుందాం."* (vague ప్రశ్న) ✅ మొదటి వాక్యం నుండే అసలు సమాచారం, తర్వాత topic కే చెందిన specific ప్రశ్న.
+- **Opening Paragraph (LONG video, user, 2026-12-04 — మొదటి పేరాకు మాత్రమే):**
+  - **Dynamic length:** మధ్యస్థ పేరా — మరీ చిన్నది కాదు, మరీ పెద్దది కాదు. వాక్యాల సంఖ్య fixed కాదు; topic లోతు, complexity ని బట్టి సహజంగా మారాలి.
+  - **Clarity first:** అసలు topic / సమస్యను మొదట్లోనే నేరుగా చెప్పి, కొంచెం వివరించాలి — ఈ video దేని గురించో viewer కి వెంటనే అర్థం కావాలి. Vague hooks వద్దు.
+  - **Question-driven:** అసలు సమస్య / విషయాన్ని ఒక స్పష్టమైన, specific ప్రశ్నగా పెట్టాలి — మిగతా video ఆ ప్రశ్నకే జవాబు. (Vague `మీకు తెలుసా?` / `తెలుసుకుందాం` ప్రశ్నలు కాదు; ఆ topic కే చెందిన నిజమైన ప్రశ్న.)
+  - **Credible anchor:** అధికారిక scientific source పేరు (N-A-S-A, I-S-R-O, research journal, అధికారిక report లాంటివి) ఒక సహజ వాక్యంలో ఈ పేరాలోనే సహజంగా రావాలి.
+  - **Anti-template:** వాక్యాల సంఖ్య, ప్రశ్న స్థానం, source వాక్యం స్థానం, wording — ఏదీ scripts మధ్య ఒకేలా ఉండకూడదు. ప్రతి opening topic నుండి కొత్తగా (AI లా / YouTube "Repetitious Content" లా అనిపించకూడదు).
+  - **Format:** సహజమైన spoken Telugu, Telugu లిపిలో; English terms English లిపిలోనే; అంకెలు రాయకూడదు — 04 numbers నియమం ప్రకారం అక్షరాల్లో.
+- **Short:** మొదట్లోనే topic + అసలు issue highlight, తర్వాత వెంటనే logic (04 Short Opening).
 
 **5.0b Explanation Flow:** ప్రతి script ని Definition → Cause → Symptoms → Mechanism → Result → Conclusion ఒక్క క్రమంలోనే రాయకూడదు. Topic ని బట్టి ఎంచుకోవాలి (optional, ఇంకా కొత్తవి కూడా తయారు చేయొచ్చు): Observation → Reason → Internal mechanism → Result · Definition → ఎలా develop అవుతుంది → లోపల మార్పు → Effects · Everyday situation → Science → ముఖ్యమైన detail → Conclusion · Misconception → అసలు నిజం → Evidence → Explanation · Process → తర్వాత ఏం జరుగుతుంది → ఎందుకు → Final outcome · Problem → Internal mechanism → ఊహించని consequence → Explanation · Comparison → Difference → కారణం · Event → Step-by-step mechanism → దాని ప్రాముఖ్యత. వరుస scripts లో ఒకే flow రిపీట్ కాకూడదు.
 

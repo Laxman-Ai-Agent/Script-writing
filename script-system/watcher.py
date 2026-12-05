@@ -61,7 +61,8 @@ def pending():
                            capture_output=True, text=True, encoding="utf-8", creationflags=NOWIN)
         if r.returncode:
             return None
-        rows = [(x["row"], "run" if x["run"] else "check") for x in json.loads(r.stdout or "[]")]
+        # "fix" kept apart from "check": a FIX ALL set while a check run ends must not look like a stuck check
+        rows = [(x["row"], "run" if x["run"] else "check" if x["check"] else "fix") for x in json.loads(r.stdout or "[]")]
         if rows:
             found[ch] = rows
     return found
@@ -111,7 +112,7 @@ def once():
         for ch, rows in found.items():
             stuck = set(rows) & set(after.get(ch, []))
             for row, col in stuck:
-                sheet(ch, "status", row, col, "ERROR")
+                sheet(ch, "status", row, "run" if col == "run" else "check", "ERROR")
             if stuck:
                 log(f"[{ch}] still START after run -> set ERROR {sorted(stuck)}")
     return found

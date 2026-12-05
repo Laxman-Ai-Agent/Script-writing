@@ -6,7 +6,7 @@ Only for The Dark World. Other channels never use these files.
 ### 3.1 Channel Mission
 - **Channel Name:** The Dark World
 - **Topics:** రోజువారీ science, tech ఎలా పనిచేస్తుంది, engineering, చరిత్రలోని సంఘటనలు / mysteries, space, tech & AI incidents.
-- ప్రతి script ఈ ప్రశ్నల చుట్టూ తిరగాలి: ఇది ఏమిటి? ఎలా పనిచేస్తుంది / ఎలా జరిగింది? ఎందుకు ఇలా ఉంది? మనకు తెలియని twist ఏంటి? దీని గురించి narrator ఏమనుకుంటున్నాడు?
+- ప్రతి script ఈ ప్రశ్నల చుట్టూ తిరగాలి: ఇది ఏమిటి? ఎలా పనిచేస్తుంది / ఎలా జరిగింది? ఎందుకు ఇలా ఉంది? మనకు తెలియని twist ఏంటి? దీని నుంచి వచ్చే పెద్ద అర్థం / రెండు వైపులు ఏంటి?
 
 ### 3.2 Verified Facts Only (Zero Gossip)
 - ముఖ్యమైన number / claim కి వాయిస్‌లోనే source పేరు చెప్పాలి (ఉదా: `N-A-S-A ప్రకారం`, `I-S-R-O చెప్పిన వివరాల ప్రకారం`, `ఆ company అధికారికంగా చెప్పిన దాని ప్రకారం`).
@@ -36,50 +36,36 @@ Only for The Dark World. Other channels never use these files.
 
 ---
 
-## MODULE 5: TOPIC-DRIVEN SCRIPT FLOW & RETENTION RULES
+## MODULE 5: SURYA SCRIPT FLOW (user, 2026-12-05)
 
-**ముఖ్య నియమం (2026-12-02): Topic నే writing style ని నిర్ణయిస్తుంది — topic ని ముందే ఉన్న template లోకి బలవంతంగా పెట్టకూడదు.** ప్రతి script ఆ topic కోసమే కొత్తగా రాసినట్టు ఉండాలి: topic పరిచయం, మొదటి వాక్యం, సమాచారం చెప్పే తీరు, mechanism వివరణ, ఒక point నుండి మరో point కి కనెక్షన్, ముగింపు — అన్నీ topic ని బట్టి మారాలి. పదాలకు synonyms మార్చడం variety కాదు. Natural explanation కావాలి, కృత్రిమ excitement / suspense కాదు.
+**ముఖ్య నియమం:** Surya flow = అస్థిపంజరం మాత్రమే; ప్రతి భాగం wording, పోలిక, ఏ దశలు అవసరమో topic ని బట్టి మారాలి. పదాలకు synonyms మార్చడం variety కాదు. Natural explanation కావాలి, కృత్రిమ excitement కాదు. (**Zero Verbatim:** కింద కోట్స్ లో ఉన్నవి భావం కోసం మాత్రమే — copy చేయకూడదు.)
 
-**5.0 Topic Understanding (రాసే ముందు):** (1) Topic అసలు ఏంటి? (2) Audience కి తెలియాల్సిన అతి ముఖ్యమైన విషయం ఏంటి? (3) దీనికి కారణం ఏంటి? (4) ఆ వస్తువు / system / సంఘటన లోపల ఏం జరుగుతుంది? (5) ఈ topic ఎందుకు ఆసక్తికరం / ముఖ్యం? (6) చివరికి viewer కి ఏం అర్థం కావాలి? — ఈ జవాబుల నుండే opening, flow ఎంచుకోవాలి.
+**5.0 Topic Understanding (రాసే ముందు):** (1) Topic అసలు ఏంటి? (2) Audience కి తెలియాల్సిన అతి ముఖ్యమైన విషయం ఏంటి? (3) కారణం ఏంటి? (4) ఆ వస్తువు / system / సంఘటన లోపల ఏం జరుగుతుంది / ఏం జరిగింది? (5) ఈ topic ఎందుకు ఆసక్తికరం? (6) చివరికి viewer కి ఏం అర్థం కావాలి?
 
-**5.0a Opening Approaches (ఉదాహరణలు మాత్రమే, fixed templates కాదు):** ప్రతి video ని ప్రశ్న, షాక్ నిజం, లేదా డ్రామా వాక్యంతో automatic గా మొదలుపెట్టకూడదు. Topic కి సరిపోయేది ఎంచుకోవాలి; 05 log లోని తాజా scripts లో వాడిన approach వరుసగా రిపీట్ కాకూడదు:
-- **Direct explanation:** *"Black Hole అంటే అంతరిక్షంలో గురుత్వాకర్షణ చాలా బలంగా ఉండే ఒక ప్రాంతం. దాని దగ్గరకు వెళ్లిన వెలుతురు కూడా బయటకు రాలేదు."*
-- **Everyday situation:** *"Remote నొక్కగానే TV లో బొమ్మ కనిపిస్తుంది. కానీ ఆ బొమ్మ తయారయ్యే పని Screen వెనుక చాలా వేగంగా జరుగుతుంది."*
-- **Cause:** *"ఇనుము గాలిలోని Oxygen, తేమతో కలిసినప్పుడు నెమ్మదిగా తుప్పు పట్టడం మొదలవుతుంది."*
-- **Misconception:** *"ప్రతి గ్రహానికి ఒక నక్షత్రం ఉండాల్సిన అవసరం లేదు. కొన్ని గ్రహాలు ఏ నక్షత్రం చుట్టూ తిరగకుండా ఒంటరిగా ప్రయాణిస్తాయి."*
-- **Scientific fact:** *"సూర్యుడి లోపల Hydrogen అణువులు కలిసి Helium గా మారే Nuclear Fusion ఆగకుండా జరుగుతూనే ఉంటుంది."*
-- **Comparison:** *"SSD, HDD రెండూ Data ని దాచుకుంటాయి. కానీ ఒకటి Flash Memory వాడితే, మరొకటి తిరిగే Magnetic Disks వాడుతుంది."*
-- **Contrast:** *"భూమి మీద సూర్యకాంతి మామూలుగా అందుతుంది. కానీ సముద్రంలో కొన్ని వేల మీటర్ల లోతుకు వెళ్లేకొద్దీ ఆ వెలుతురు పూర్తిగా మాయమవుతుంది."*
-- **"అనుకుందాం" scenario (Module 1.4) / చరిత్రలో ఒక క్షణం / Consequence / Process / Specific observation** కూడా topic కి సరిపోతే వాడొచ్చు — scenario, చరిత్రను drama తో సాగదీయకూడదు.
-- ఒకే topic ని చాలా రకాలుగా మొదలుపెట్టొచ్చు (ఉదా: Migraine → direct explanation / కళ్ళ ముందు కనిపించే మార్పు / Brain mechanism / రోజువారీ అనుభవం). పై ఉదాహరణలను copy చేయకూడదు — variation అర్థం చేసుకుని కొత్త opening రాయాలి.
-- ❌ *"X ఎలా వస్తుందో మీకు తెలుసా? అసలు దీని వెనుక ఏం జరుగుతుందో తెలుసుకుందాం."* (vague ప్రశ్న) ✅ మొదటి వాక్యం నుండే అసలు సమాచారం, తర్వాత topic కే చెందిన specific ప్రశ్న.
-- **Opening Paragraph (LONG video, user, 2026-12-04 — మొదటి పేరాకు మాత్రమే):**
-  - **Dynamic length:** మధ్యస్థ పేరా — మరీ చిన్నది కాదు, మరీ పెద్దది కాదు. వాక్యాల సంఖ్య fixed కాదు; topic లోతు, complexity ని బట్టి సహజంగా మారాలి.
-  - **Clarity first:** అసలు topic / సమస్యను మొదట్లోనే నేరుగా చెప్పి, కొంచెం వివరించాలి — ఈ video దేని గురించో viewer కి వెంటనే అర్థం కావాలి. Vague hooks వద్దు.
-  - **Question-driven:** అసలు సమస్య / విషయాన్ని ఒక స్పష్టమైన, specific ప్రశ్నగా పెట్టాలి — మిగతా video ఆ ప్రశ్నకే జవాబు. (Vague `మీకు తెలుసా?` / `తెలుసుకుందాం` ప్రశ్నలు కాదు; ఆ topic కే చెందిన నిజమైన ప్రశ్న.)
-  - **Credible anchor:** అధికారిక scientific source పేరు (N-A-S-A, I-S-R-O, research journal, అధికారిక report లాంటివి) ఒక సహజ వాక్యంలో ఈ పేరాలోనే సహజంగా రావాలి.
-  - **Anti-template:** వాక్యాల సంఖ్య, ప్రశ్న స్థానం, source వాక్యం స్థానం, wording — ఏదీ scripts మధ్య ఒకేలా ఉండకూడదు. ప్రతి opening topic నుండి కొత్తగా (AI లా / YouTube "Repetitious Content" లా అనిపించకూడదు).
-  - **Format:** సహజమైన spoken Telugu, Telugu లిపిలో; English terms English లిపిలోనే; అంకెలు రాయకూడదు — 04 numbers నియమం ప్రకారం అక్షరాల్లో.
-- **Short:** మొదట్లోనే topic + అసలు issue highlight, తర్వాత వెంటనే logic (04 Short Opening).
+**5.0a Opening — Surya hooks (వరుస videos లో రకం మారాలి, 05 log చూసి):**
+- (a) **తేదీ-సమయం సీన్** — *"అది పంతొమ్మిది వందల అరవై ఆరు, జనవరి ఇరవై నాలుగు, ఉదయం ఎనిమిది గంటలు..."* (చరిత్ర / incident topics)
+- (b) **మనకు తెలిసిన చోటు / వస్తువు → ఆశ్చర్యపరిచే నిజం** — *"మనం హైదరాబాద్ లో గచ్చిబౌలి వైపు వెళ్తే... కానీ ..."*
+- (c) **సినిమా / పండగ / రోజువారీ link** — *"గుడ్డు పగలకుండా పట్టుకోవడం మనకు చాలా సులువు... కానీ Robot కి ..."*
+- (d) **News లో వైరుధ్యం** — *"ఏడు నెలల క్రితం ఓడిపోయిన బిల్ మళ్ళీ వస్తోంది, అప్పుడు వ్యతిరేకించిన పార్టీ ఇప్పుడు సపోర్ట్ ఇస్తోంది."*
+- (e) Science topics కి: **Misconception / Contrast** — *"ప్రతి గ్రహానికి ఒక నక్షత్రం ఉండాల్సిన అవసరం లేదు..."*
+- ఆశ్చర్యపరిచే నిజం తర్వాత confirm line `అవును మీరు కరెక్ట్ గానే విన్నారు,` + అదే నిజం సింపుల్ గా (వరుసగా రెండు videos లో వద్దు). సీన్ 2-3 వాక్యాలకే; topic పేరు మొదటి 2-3 వాక్యాల్లోనే. ❌ vague `మీకు తెలుసా?` / `తెలుసుకుందాం`.
+- **Opening Paragraph (LONG):** మధ్యస్థ పేరా → open loop (ఉంటే) → **Credible anchor** (N-A-S-A, I-S-R-O, research journal, అధికారిక report ఒక సహజ వాక్యంలో) → **2-3 specific ప్రశ్నల stack** (`... ఎందుకు? ... ఎలా? ... ఏమవుతుంది?`) → intro close line (`ఈ విషయాలన్నిటి గురించి ఈ వీడియోలో చెప్తాను` భావం, wording ప్రతిసారీ మారాలి: `ఈ ప్రశ్నలకు జవాబులు ఒక్కొక్కటిగా చూద్దాం`, `ఇవన్నీ ఈ వీడియోలో చెప్తాను`). అంకెలు అక్షరాల్లో.
+- **Short:** మొదట్లోనే topic + అసలు issue, వెంటనే logic (04).
 
-**5.0b Explanation Flow:** ప్రతి script ని Definition → Cause → Symptoms → Mechanism → Result → Conclusion ఒక్క క్రమంలోనే రాయకూడదు. Topic ని బట్టి ఎంచుకోవాలి (optional, ఇంకా కొత్తవి కూడా తయారు చేయొచ్చు): Observation → Reason → Internal mechanism → Result · Definition → ఎలా develop అవుతుంది → లోపల మార్పు → Effects · Everyday situation → Science → ముఖ్యమైన detail → Conclusion · Misconception → అసలు నిజం → Evidence → Explanation · Process → తర్వాత ఏం జరుగుతుంది → ఎందుకు → Final outcome · Problem → Internal mechanism → ఊహించని consequence → Explanation · Comparison → Difference → కారణం · Event → Step-by-step mechanism → దాని ప్రాముఖ్యత. వరుస scripts లో ఒకే flow రిపీట్ కాకూడదు.
+**5.0b Body Flow (LONG — Surya order, topic కి అవసరమైన దశలే):**
+1. **Context:** `ముందు మీకు ... చెప్పాలి` — ముఖ్య పదం (Module 1.3 Hard Word Rule), కథ background.
+2. **Timeline / Mechanism step by step:** చరిత్ర / incident అయితే సంవత్సరం వారీగా (`ఇక ... లో ఏం జరిగిందో చూద్దాం`); tech / science అయితే `ముందుగా... ఆ తర్వాత...` ఏ step వదలకుండా. కష్టమైన step కి మాత్రమే పోలిక / `...ఉందనుకోండి`.
+3. **Doubt device:** `ఇప్పుడు మీకు ఒక డౌట్ రావచ్చు, ... అని.` → `ఉంది, కానీ ఇక్కడే ...`.
+4. **Twist / Unknown fact:** source తో (`ఇక్కడ ఇంకొక ఇంట్రెస్టింగ్ విషయం ఏంటంటే` / `ఇక్కడే ఈ స్టోరీలో ఒక పెద్ద ట్విస్ట్ ఉంది` — `06` ప్రకారం ఒక్కసారి).
+5. **Numbered list (అవసరమైతే):** `కారణం నెంబర్ వన్ ...`, `థియరీ నెంబర్ టూ ...` — ముందు setup line, రుజువు కాని theory ని fact లాగా చెప్పకూడదు (3.2).
+6. **Two sides (వివాదం ఉంటే):** Module 1.2.
+7. **Open loop payoff:** `మొదట్లో ... చెప్తాను అన్నాను గుర్తుందా?` భావం.
+8. **Ending (5.0c).**
 
-**కింది 7 దశలు = cover చేయాల్సిన content checklist, fixed క్రమం కాదు.** Topic కి సంబంధించిన దశలే, 5.0b లో ఎంచుకున్న క్రమంలో రాయాలి. మారనిది: దశ 7 (recap + CTA) ఎప్పుడూ చివరే. మధ్యలో headings ఉండకూడదు. (**Zero Verbatim Template Rule:** కింద డబుల్ కోట్స్‌లో ఇచ్చిన వాక్యాలు కేవలం భావం కోసం ఉదాహరణలు మాత్రమే — copy-paste చేయకూడదు.)
-
-5.0, 5.0a, 5.0b Shorts కి కూడా వర్తిస్తాయి (04 లోని length, ending నియమాలు మారవు).
-
-1. **దశ 1 — Opening (5.0a, ప్రతి video కి మారాలి — Module 9 log చూసి):**
-   - ఏ approach అయినా మొదటి వాక్యం నుండే topic point తెలియాలి; scenario / చరిత్ర క్షణాన్ని story లా, drama తో సాగదీయకూడదు (Module 1.1 Direct Explanation).
-   - మొదటి పేరా చివర్లో ప్రతిసారీ ఒకే intro closing line రాకూడదు.
-2. **దశ 2 — Basics:** topic లోని ముఖ్య పదాన్ని Module 1.3 Term-Introduction Rule తో చిన్న వాక్యాల్లో.
-3. **దశ 3 — Problem / Scenario:** "అనుకుందాం" తో అసలు సమస్య లేదా ప్రశ్నను కళ్ళకు కట్టినట్టు.
-4. **దశ 4 — Step-by-Step Logic:** `ముందుగా... ఆ తర్వాత...` క్రమంలో, ఏ step వదలకుండా; కష్టమైన step కి మాత్రమే ఒక కొత్త రోజువారీ పోలిక (ప్రతి step కి బలవంతంగా వద్దు).
-5. **దశ 5 — Unknown Fact:** viewer కి తెలియని ఒక interesting విషయం (source తో) — "ఇక్కడే ఒక ట్విస్ట్" లాంటి announce లేకుండా సూటిగా.
-6. **దశ 6 — Narrator Opinion:** Module 1.2 ప్రకారం, విలువ ఉన్న చోట 1–2 వాక్యాల్లో సొంత అభిప్రాయం (సహజమైన thought లేకపోతే వదిలేయొచ్చు).
-7. **దశ 7 — Recap, Mid-Video Rule & Single End CTA:**
-   - **Mid-Video Subscribe Rule:** 2–5 నిమిషాల script లో మధ్యలో subscribe అడగకూడదు; 6–7 నిమిషాలు అయితే దశ 4 తర్వాత ఒక 3 సెకన్ల line మాత్రమే.
-   - **Ending:** 2 వాక్యాల recap → ఒకే ఒక Subscribe CTA → topic కి సంబంధించిన ఒక comment ప్రశ్న. CTA, comment ప్రశ్న ప్రతి video కి కొత్త పదాలతో.
+**5.0c Ending (LONG — Surya):**
+- **Mid-Video Subscribe Rule:** 2-5 నిమిషాల script లో మధ్యలో subscribe అడగకూడదు; 6-7 నిమిషాలు అయితే దశ 2 తర్వాత ఒక 3 సెకన్ల line మాత్రమే.
+- recap opener `ఇప్పుడు మనం మొత్తం స్టోరీ చూద్దాం` భావం (wording మారుస్తూ) + 2-3 `ఒకప్పుడు ..., ఇప్పుడు ...` / ముఖ్య మలుపుల lines → hook image కి callback (సరిపోతే) → 1 lesson line (1.2) → రెండు options తో debate ప్రశ్న + `కామెంట్ లో చెప్పండి` → ఒకే CTA వాక్యం: Like, Share, Subscribe (`నా explanation నచ్చితే ...` భావం). Ongoing news అయితే `కొత్త అప్డేట్స్ వస్తే మళ్ళీ చెప్తాను` భావం. CTA, ప్రశ్న wording ప్రతి video కి కొత్తగా; bell line, `థాంక్యూ` వద్దు.
 
 ### 5.1 Retention & Visual-Anchor Rules
-- **Open-Loop Bridge:** ప్రతి 60–90 సెకన్లకు తర్వాతి దశలోకి వెళ్లే ముందు ఒక చిన్న ట్రాన్సిషన్ — ప్రతిసారీ ప్రశ్న కాదు, ఎక్కువసార్లు సమాచారంతోనే సహజంగా కలిపే వాక్యం; కృత్రిమ suspense వద్దు.
-- **Visual-Anchor Narration:** వస్తువుల రంగు, ఆకారం, కదలికను వర్ణించాలి (ఉదా: *ఎండకు మెరుస్తున్న పట్టాలు*, *గిర్రున తిరిగే Turbine*), అప్పుడు visuals కచ్చితంగా generate అవుతాయి.
+- **Bridge:** ప్రతి 60-90 సెకన్లకు తర్వాతి దశలోకి కలిపే చిన్న వాక్యం — ఎక్కువసార్లు సమాచారంతోనే; కృత్రిమ suspense వద్దు.
+- **Visual-Anchor Narration:** వస్తువుల రంగు, ఆకారం, కదలిక (*ఎండకు మెరుస్తున్న పట్టాలు*, *గిర్రున తిరిగే Turbine*) వర్ణించాలి.

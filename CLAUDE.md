@@ -16,7 +16,8 @@ Research a topic in English -> write a natural Telugu narration script in the us
 | `.claude/skills/script/SKILL.md` | Status (no rules) + research mechanics |
 | `script-system/health-decode/` | ALL Health Decode rules, nothing else: writingdna (Directive, Module 1.1-1.6, 2), 02-style-examples (1.7 training pack), 03-ymyl-and-structure (3-5), 04-shorts-tts (6-7), 05-past-scripts-log (9 + log), 06-banned-words (8 + 10: every banned word of the channel, by section) |
 | `script-system/zumba-fitness/` | ALL Zumba Fitness rules: same 6-file layout, adapted to fitness science (independent copy made 2026-11-22; never sync with health-decode/) |
-| `script-system/dark-world/` | ALL Dark World rules: writingdna (voice; narrator opinion in LONG videos only), 02-style-examples, 03-monetization-and-structure (3-5), 04-shorts-tts (6-7), 05-past-scripts-log (9), 06-banned-words (8 + 10: word bans, gossip, limited frames, monetization words); `sample_content.txt` = style reference only (2026-11-22) |
+| `script-system/dark-world/` | ALL Dark World rules: writingdna (Surya explainer voice; Surya-style observation in LONG videos only), 02-style-examples, 03-monetization-and-structure (3-5, Surya flow), 04-shorts-tts (6-7), 05-past-scripts-log (9), 06-banned-words (8 + 10). Old sample_content.txt removed 2026-12-05 |
+| `script-system/surya/` | surya_dna.md: Surya explainer style profile (source of the 2026-12-05 style of all 3 channels; channels hold their own adapted copy) |
 | `script-system/epic-mythology/` | Ramayana + Mahabharata channel. writingdna.md is EMPTY: no rules yet, do not write scripts until the user gives them |
 | `script-system/check.py` | Script checker per channel; reads 06-banned-words.md live. `selftest` command |
 | `script-system/sheet.py` | Google Sheet connector, tabs "Health-Decode" + "Dark-World" (long+short, A-J) and "Zumba-Fitness" (short only, A-H). Never writes *-UPDATED user columns. `selftest` command |
@@ -35,4 +36,5 @@ Research a topic in English -> write a natural Telugu narration script in the us
 
 ## Status
 - 2026-11-22: all old rules/outputs reset (old code only in git history, commit 7c8ea07 and earlier). Current rules written fresh per channel.
+- 2026-12-05: all 3 channels rewritten to Surya explainer style (01 + 03 Module 5 + 02 models); Health Decode / Zumba never use narrator opinion.
 - 2026-11-22 restructure: every channel folder = 01 style DNA, 02 examples, 03 structure, 04 shorts + TTS, 05 log, 06 ALL banned words (Module 8 blacklist + word swaps + Module 10 lists). New banned words go only into that channel's 06. `script-system/check.py` enforces 06 automatically.

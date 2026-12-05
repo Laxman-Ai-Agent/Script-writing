@@ -32,7 +32,7 @@ Calm-tone rule (Module 2 / Module 3) still wins over any replacement here.
 
 - **Medical doubts CTA (NEVER USE — host educator, doctor కాదు; user 2026-12-02):** `డౌట్`, `సందేహా`, `మీ ప్రశ్నలు`, `ఆరోగ్య ప్రశ్న`.
 - **Robotic closing templates (NEVER USE):** `కుటుంబంలో చేరండి`, `Bell icon`, `మరిన్ని వీడియోల కోసం Health Decode`, `పూర్తి వీడియో` (ఏ రూపంలో వచ్చినా — user, 2026-12-04; Short ending Follow + next-topic Comment మాత్రమే).
-- **Problem-to-solution transition templates (NEVER USE):** `పని మొదలవుతుంది`, `అసలు మ్యాజిక్`, `అసలు magic`, `ఇక్కడే అసలు మార్పు మొదలవుతుంది` (01 §1.9 లోని 4 angles వాడాలి).
+- **Problem-to-solution transition templates (NEVER USE):** `పని మొదలవుతుంది`, `అసలు మ్యాజిక్`, `అసలు magic`, `ఇక్కడే అసలు మార్పు మొదలవుతుంది`.
 - **Studies/reports-say verbs (NEVER USE — translated sound):** `చెబుతున్నాయి`, `చెప్తున్నాయి`, `అంటున్నాయి`, `సూచిస్తున్నాయి`, `చూపిస్తున్నాయి`, `వెల్లడిస్తున్నాయి`, `తెలుపుతున్నాయి`, `హెచ్చరిస్తున్నాయి` (బదులు: source పేరు + ప్రకారం, లేదా ...లో తేలింది).
 - **User ban (NEVER USE):** `ఉత్పత్తి`, `ఉత్పత్తు` (బదులు: తయారు చేస్తుంది / తయారవుతుంది; వస్తువు అయితే Product).
 

@@ -40,65 +40,34 @@ Only for Zumba Fitness. Other channels never use these files.
 
 ---
 
-## MODULE 5: TOPIC-DRIVEN SCRIPT FLOW & RETENTION RULES
+## MODULE 5: SURYA SCRIPT FLOW (user, 2026-12-05)
 
-**ముఖ్య నియమం (2026-12-02): Topic నే writing style ని నిర్ణయిస్తుంది — topic ని ముందే ఉన్న template లోకి బలవంతంగా పెట్టకూడదు.** ప్రతి script ఆ topic కోసమే కొత్తగా రాసినట్టు ఉండాలి: topic పరిచయం, మొదటి వాక్యం, సమాచారం చెప్పే తీరు, mechanism వివరణ, ఒక point నుండి మరో point కి కనెక్షన్, ముగింపు — అన్నీ topic ని బట్టి మారాలి. పదాలకు synonyms మార్చడం variety కాదు. Natural explanation కావాలి, కృత్రిమ excitement / suspense కాదు.
+**ముఖ్య నియమం:** Surya flow = అస్థిపంజరం మాత్రమే; ప్రతి భాగం wording, పోలిక, ఏ దశలు అవసరమో topic ని బట్టి మారాలి. పదాలకు synonyms మార్చడం variety కాదు. Natural explanation కావాలి, కృత్రిమ excitement కాదు. (**Zero Verbatim:** కింద కోట్స్ లో ఉన్నవి భావం కోసం మాత్రమే — copy చేయకూడదు.)
 
-**5.0 Topic Understanding (రాసే ముందు):** (1) Topic అసలు ఏంటి? (2) Audience కి తెలియాల్సిన అతి ముఖ్యమైన విషయం ఏంటి? (3) దీనికి కారణం ఏంటి? (4) Body / కండరాల లోపల ఏం జరుగుతుంది? (5) ఈ topic ఎందుకు ఆసక్తికరం / ముఖ్యం? (6) చివరికి viewer కి ఏం అర్థం కావాలి? — ఈ జవాబుల నుండే opening, flow ఎంచుకోవాలి.
+**5.0 Topic Understanding (రాసే ముందు):** (1) Topic అసలు ఏంటి? (2) Audience కి తెలియాల్సిన అతి ముఖ్యమైన విషయం ఏంటి? (3) కారణం ఏంటి? (4) Body / కండరాల లోపల ఏం జరుగుతుంది? (5) ఈ topic ఎందుకు ఆసక్తికరం? (6) చివరికి viewer కి ఏం అర్థం కావాలి?
 
-**5.0a Topic-First Opening (user, 2026-12-02 — ప్రతి script, long + short; delayed hooks వద్దు):**
-- **వాక్యం 1 లోనే** అసలు topic పేరు (workout / body response / core topic) + దాని ముఖ్యమైన కనిపించే లక్షణం / ప్రభావం ఉండాలి. Viewer కి మొదటి 3 సెకన్లలోనే topic తెలియాలి. Fixed frame లేదు — వాక్యం 1 నిర్మాణం topic ని బట్టే. **Opening Variety (2026-12-05):** వరుస scripts లో topic పేరు వాక్యంలో మొదటి పదం కాకూడదు: ఒకసారి లక్షణం / సమస్య ముందు, ఒకసారి అంకె ముందు, ఒకసారి రోజువారీ సందర్భం ముందు (topic పేరు మాత్రం వాక్యం 1 లోనే).
-- ❌ Mystery buildup, delayed reveal, topic పేరు లేకుండా లక్షణాలు మాత్రమే: `ఈ మూడు లక్షణాలు కనిపిస్తే...`, `మనం ఇప్పుడు తెలుసుకోబోయే...`.
-- **Opening Paragraph (LONG video, user, 2026-12-04 — మొదటి పేరాకు మాత్రమే):**
-  - **Dynamic length:** మధ్యస్థ పేరా — మరీ చిన్నది కాదు, మరీ పెద్దది కాదు. వాక్యాల సంఖ్య fixed కాదు; topic లోతు, complexity ని బట్టి సహజంగా మారాలి.
-  - **Clarity first:** అసలు topic / సమస్యను మొదట్లోనే నేరుగా చెప్పి, కొంచెం వివరించాలి — ఈ video దేని గురించో viewer కి వెంటనే అర్థం కావాలి. Vague hooks వద్దు.
-  - **Question-driven:** అసలు సమస్య / విషయాన్ని ఒక స్పష్టమైన, specific ప్రశ్నగా పెట్టాలి — మిగతా video ఆ ప్రశ్నకే జవాబు. (Vague `మీకు తెలుసా?` / `తెలుసుకుందాం` ప్రశ్నలు కాదు; ఆ topic కే చెందిన నిజమైన ప్రశ్న.)
-  - **Credible anchor:** Science Authority Line (దశ 2 శైలి: W-H-O, A-C-S-M లాంటి అధికారిక fitness / medical source) ఈ పేరాలోనే సహజంగా రావాలి.
-  - **Anti-template:** వాక్యాల సంఖ్య, ప్రశ్న స్థానం, source వాక్యం స్థానం, wording — ఏదీ scripts మధ్య ఒకేలా ఉండకూడదు. ప్రతి opening topic నుండి కొత్తగా (AI లా / YouTube "Repetitious Content" లా అనిపించకూడదు).
-  - **Format:** సహజమైన spoken Telugu, Telugu లిపిలో; English terms English లిపిలోనే; అంకెలు రాయకూడదు — 04 numbers నియమం ప్రకారం అక్షరాల్లో.
-  - Mechanism వివరణ ఈ పేరా తర్వాతే. `X మన లోపల ఎలా పనిచేస్తుందో చూద్దాం` లాంటి filler / documentary మాటలు వద్దు.
-- **Short:** మొదట్లోనే topic + అసలు issue highlight, తర్వాత వెంటనే mechanism (04 Short Opening).
-- Topic పేరు వాక్యం 1 లో ఉంచుతూ, వాక్యం 1 wording ప్రతి script కి మారాలి; 05 log లోని తాజా scripts లో వాడిన approach వరుసగా రిపీట్ కాకూడదు. కింది approaches ఉదాహరణలు మాత్రమే, fixed templates కాదు:
-- **Category frame:** *"DOMS అనే కండరాల నొప్పి వస్తే, కొత్తగా Zumba చేసిన తర్వాతి రోజు కాళ్ళు బిగుసుకుని మెట్లు దిగడం కష్టమవుతుంది."*
-- **Direct explanation:** *"EPOC వల్ల Zumba ఆపిన తర్వాత కూడా కొంతసేపు ఊపిరి వేగంగా, ఒళ్ళు వేడిగానే ఉంటాయి."*
-- **Misconception:** *"Calorie burn నడిచిన సమయం మీద కాదు, కదలికల వేగం, తీవ్రత మీద ఎక్కువగా ఆధారపడుతుంది."*
-- **Consequence:** *"Dehydration వస్తే Workout మధ్యలోనే తల తిరగడం, త్వరగా అలసిపోవడం మొదలవుతాయి."*
-- **Specific observation:** *"Runner's High వల్ల Zumba అయిపోయాక ఒళ్ళు అలసినా మనసు తేలికగా అనిపిస్తుంది."*
-- **Cause / Comparison / Contrast** కూడా topic కి సరిపోతే వాడొచ్చు — topic పేరు వాక్యం 1 లోనే.
-- ఒకే topic ని చాలా రకాలుగా మొదలుపెట్టొచ్చు (ఉదా: Migraine → topic పేరుతోనే direct explanation / కళ్ళ ముందు కనిపించే మార్పు / Brain mechanism / రోజువారీ అనుభవం). పై ఉదాహరణలను copy చేయకూడదు — variation అర్థం చేసుకుని కొత్త opening రాయాలి.
-- ❌ *"X ఎలా వస్తుందో మీకు తెలుసా? అసలు దీని వెనుక ఏం జరుగుతుందో తెలుసుకుందాం."* (vague ప్రశ్న) ✅ మొదటి వాక్యం నుండే అసలు సమాచారం, తర్వాత topic కే చెందిన specific ప్రశ్న.
+**5.0a Opening (Short + LONG):**
+- **వాక్యం 1 లోనే** topic పేరు + ముఖ్య ప్రభావం (user, 2026-12-02). వరుస scripts లో topic పేరు మొదటి పదం కాకూడదు. Surya opening రకాలు (వరుసగా మారాలి):
+  - (a) రోజువారీ సీన్ — *"Zumba ఆపేసి పది నిమిషాలు అయినా... EPOC వల్ల ఊపిరి ఇంకా వేగంగానే ఉంటుంది."*
+  - (b) అంకె — *"పది మంది ఆడవాళ్ళలో ఒకరికి ఉండే PCOS తో ఒక member Zumba మొదలుపెడితే..."*
+  - (c) మనకు తెలిసిన అనుభవం → ఆశ్చర్యపరిచే నిజం, తర్వాత `అవును మీరు కరెక్ట్ గానే విన్నారు,` + అదే నిజం సింపుల్ గా.
+  - (d) Misconception — *"Calorie burn నడిచిన సమయం మీద కాదు, కదలికల వేగం, తీవ్రత మీద ఎక్కువగా ఆధారపడుతుంది."*
+- ❌ Mystery buildup, topic పేరు లేని లక్షణాలు, vague `మీకు తెలుసా?` / `తెలుసుకుందాం`.
+- **Opening Paragraph (LONG):** మధ్యస్థ పేరా; topic నేరుగా చెప్పి కొంచెం వివరించాలి → **Authority Line** (W-H-O, A-C-S-M; ప్రతిసారీ వేరే వాక్య నిర్మాణం) → **2-3 specific ప్రశ్నల stack** → ఒక చిన్న intro close line (wording ప్రతిసారీ కొత్తగా). పొడవైన roadmap వద్దు. అంకెలు అక్షరాల్లో.
+- **Short:** మొదటి 1-2 వాక్యాల్లో topic + issue, వెంటనే mechanism (04).
 
-**5.0b Explanation Flow:** ప్రతి script ని Definition → Cause → Symptoms → Mechanism → Result → Conclusion ఒక్క క్రమంలోనే రాయకూడదు. Topic ని బట్టి ఎంచుకోవాలి (optional, ఇంకా కొత్తవి కూడా తయారు చేయొచ్చు): Observation → Reason → Internal mechanism → Result · Definition → ఎలా develop అవుతుంది → లోపల మార్పు → Effects · Everyday situation → Science → ముఖ్యమైన detail → Conclusion · Misconception → అసలు నిజం → Evidence → Explanation · Process → తర్వాత ఏం జరుగుతుంది → ఎందుకు → Final outcome · Problem → Internal mechanism → ఊహించని consequence → Explanation · Comparison → Difference → కారణం · Event → Step-by-step mechanism → దాని ప్రాముఖ్యత. వరుస scripts లో ఒకే flow రిపీట్ కాకూడదు.
+**5.0b Body Flow (Surya order, topic కి అవసరమైన దశలే):**
+1. **Context:** `ముందు మీకు ... చెప్పాలి` — topic కణాల స్థాయిలో ఏంటి (Module 1.2 Hard Word Rule).
+2. **Mechanism step by step (`A -> B -> C`):** Music beat, మొదటి step → Brain నుండి Muscles కి signals → ఏ కణాల్లో మార్పు (Muscle fibers, Mitochondria, Fat cells; ATP → Glucose, Glycogen → Oxygen → Fat) → Heart rate, ఊపిరి, Adrenaline / Endorphins (Micro-to-Macro Anchor) → చెమట, ఆయాసం, నొప్పి, హాయి ఎందుకు తెలుస్తాయి (Feeling Science). కష్టమైన step కి మాత్రమే పోలిక.
+3. **Viewer ప్రశ్న:** ఒక చోట `ఇక్కడ మీకు ఒక ప్రశ్న రావచ్చు, ... అని.` → జవాబు.
+4. **ఆశ్చర్యపరిచే fact:** source తో, ఒక్కసారి.
+5. **Open loop payoff (LONG, పెట్టి ఉంటే).**
+6. **Ending (5.0c).**
 
-**కింది 7 దశలు = cover చేయాల్సిన content checklist, fixed క్రమం కాదు.** Topic కి సంబంధించిన దశలే, 5.0b లో ఎంచుకున్న క్రమంలో రాయాలి. మారనివి: Authority Line మొదటి పేరాలోనే (5.0a Opening Paragraph), దశ 7 (ending + CTA) ఎప్పుడూ చివరే. మధ్యలో headings ఉండకూడదు. (**Zero Verbatim Template Rule:** కింద డబుల్ కోట్స్‌లో ఇచ్చిన వాక్యాలు కేవలం భావం కోసం ఉదాహరణలు మాత్రమే — copy-paste చేయకూడదు.)
+**5.0c Ending (Surya recap, opinion లేకుండా):**
+- **LONG:** `ఇప్పుడు మొత్తం కథ ఒకసారి చూద్దాం` భావం (wording మారుస్తూ) + 2-3 చిన్న lines లో chain → ఒక `అంటే ...` science summary line (fact మాత్రమే) → డాక్టర్ / trainer సంప్రదింపు సూచన → Module 6 Closing CTA (Follow + Comment). Subscribe / Bell / Like-Share / mid-video CTA వద్దు.
+- **Short:** `అంటే ...` one-line summary → (అవసరమైతే) డాక్టర్ సలహా line → Closing CTA (04).
 
-5.0, 5.0a, 5.0b Shorts కి కూడా వర్తిస్తాయి (04 లోని length, ending నియమాలు మారవు).
-
-1. **దశ 1 — Opening & Fresh Topic Reveal:**
-   - 5.0a లో topic కి సరిపోయే approach తో మొదలుపెట్టాలి. Workout లో అనుభవం ఉన్న ఫీలింగ్ (చెమటలు, ఆయాసం, గుండె దడ, తర్వాతి రోజు కండరాల నొప్పి) నుండి మొదలుపెట్టడం ఒక option మాత్రమే. ఏ approach అయినా వాక్యం 1 లో topic పేరు తప్పనిసరి.
-   - **Intro Closing Variety Rule:** మొదటి పేరా చివర్లో ప్రతిసారీ *"ఈ వీడియోలో... తెలుసుకుందాం"* అనే ఒకే వాక్యం రిపీట్ కాకుండా, ప్రతి వీడియోకు కొత్తగా, సహజంగా టాపిక్‌లోకి అడుగుపెట్టాలి.
-
-2. **దశ 2 — Definition & Science Authority Line:**
-   - ఆ టాపిక్ అంటే కణాల స్థాయిలో ఏంటి అనేది Module 1.2 Term-Introduction Rule శైలిలో రెండు చిన్న వాక్యాల్లో వివరించాలి.
-   - వెంటనే వ్యూయర్స్‌కు నమ్మకం పెరిగేలా ఒక Science Authority Line చెప్పాలి (ఉదాహరణ భావం: *"W-H-O మరియు A-C-S-M వంటి అంతర్జాతీయ పరిశోధనల ఆధారంగా, మనం కదిలేటప్పుడు కణాల లోపల జరిగే అసలు సైన్స్‌ను మాత్రమే Zumba Fitness లో మనం స్పష్టంగా తెలుసుకుంటాం"* — ప్రతి వీడియోకు వాక్య నిర్మాణాన్ని కొంచెం మారుస్తూ రాయాలి; వీడియో మొదట్లో నమ్మకం తగ్గించే డిస్క్లైమర్ అస్సలు చెప్పకూడదు).
-
-3. **దశ 3 — Trigger (మొదటి కదలిక):**
-   - Music beat మొదలై, మొదటి step వేసినప్పుడు Brain నుండి Muscles కి signals ఎలా వెళ్తాయి, Body లో మొదటి మార్పు ఎలా మొదలవుతుందో స్పష్టంగా వివరించాలి.
-
-4. **దశ 4 — Cellular Chain Inside Muscles (`A -> B -> C` Order):**
-   - ఆ కదలిక వల్ల ఏ ప్రత్యేక కణాల్లో (Muscle fibers, Mitochondria, Fat cells, Red Blood Cells మొదలైనవి) మార్పు వస్తుందో చెప్పాలి (ఉదా: ATP ఖర్చు → Glucose, Glycogen వాడకం → Oxygen అవసరం → Fat cells నుండి energy).
-   - **No Step-Skipping:** మధ్యలో ఏ చిన్న స్టెప్ వదిలేయకుండా `A -> B -> C` క్రమంలో కణం లోపల జరిగే మార్పును వివరించాలి. కష్టమైన కీలక కణ మార్పుల పక్కన మాత్రమే ఒక కొత్త రోజువారీ పోలిక (Analogy) ఇవ్వాలి — ప్రతి step కి బలవంతంగా వద్దు.
-
-5. **దశ 5 — Heart, Lungs & Hormone Response + Organ Impact:**
-   - ఆ మార్పుకు Heart rate, ఊపిరి, Blood vessels ఎలా స్పందిస్తాయి? Adrenaline, Endorphins, Dopamine లాంటి chemical signals ఎలా పుడతాయి?
-   - **Micro-to-Macro Anchor:** కణాల స్థాయిలో జరిగే ఈ మార్పు వల్ల Heart, Lungs, Brain, Joints పనితీరుపై ఎలాంటి ప్రభావం పడుతుందో నేరుగా లింక్ చేయాలి.
-
-6. **దశ 6 — Feeling Science (మనకు తెలిసే మార్పుల అసలు సైన్స్):**
-   - లోపల జరిగే ఈ మార్పుల వల్ల చెమట, ఆయాసం, కండరాల నొప్పి, అలసట, లేదా workout తర్వాత హాయిగా అనిపించడం లాంటివి అసలు ఎందుకు తెలుస్తాయో పూర్తి బయోలాజికల్ చైన్ వివరించాలి.
-
-7. **దశ 7 — Direct Science Recap, Mid-Video Rule & Single End CTA:**
-   - **Ending Rule:** 2 వాక్యాల్లో సైన్స్ సారాంశం + డాక్టర్ / trainer సంప్రదింపు సూచన, ఆ తర్వాత Module 6 Closing CTA (Follow + Comment) మాత్రమే. Subscribe / Bell icon / mid-video CTA వద్దు.
-
-### 5.1 Retention & Visual-Anchor Rules (ఆడియో & వీడియో సింక్ కోసం)
-- **60-Second Open-Loop Bridge:** ప్రతి 60 నుండి 90 సెకన్లకు ఒక దశ నుండి తర్వాతి దశకు వెళ్లే ముందు ఆసక్తిని నిలబెట్టే ఒక చిన్న ప్రశ్న లేదా ట్రాన్సిషన్ (*"మరి దీనికి మన Body ఎలా స్పందిస్తుంది?"*) పెట్టాలి. ప్రతిసారీ ప్రశ్న కాదు — ఎక్కువసార్లు సమాచారంతోనే సహజంగా కలిపే వాక్యం; కృత్రిమ suspense వద్దు.
-- **Visual-Anchor Narration:** కణాల మార్పులను వివరించేటప్పుడు వాటి రంగు, ఆకారం, కదలికను (ఉదా: *సాగుతున్న రబ్బరు దారాలు*, *కరిగిపోతున్న పసుపు కొవ్వు బిందువులు*, *వేగంగా తిరుగుతున్న చిన్న energy coins*) స్పష్టంగా వర్ణిస్తే, ఆడియో నుండి వీడియో విజువల్స్ చాలా కచ్చితంగా జనరేట్ అవుతాయి.
+### 5.1 Retention & Visual-Anchor Rules
+- **Bridge:** దశల మధ్య సమాచారంతోనే కలిపే చిన్న వాక్యం; ప్రశ్న అప్పుడప్పుడు మాత్రమే.
+- **Visual-Anchor Narration:** కణాల మార్పుల రంగు, ఆకారం, కదలిక (*సాగుతున్న రబ్బరు దారాలు*, *కరిగిపోతున్న పసుపు కొవ్వు బిందువులు*) వర్ణించాలి.

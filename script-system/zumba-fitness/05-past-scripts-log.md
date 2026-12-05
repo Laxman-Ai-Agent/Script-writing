@@ -107,3 +107,9 @@ Only for Zumba Fitness. Other channels never use these files.
 - **Hook Style Used:** Invite + what one class does (మొదటి class లోనే మార్పులు) + Acute effects -> Short-lived -> Regular -> Invite | Ending: free demo class line (user) + Workout science Comment + Studio updates Follow
 - **Analogies Used:** none
 - **Key Cellular Chain:** Post exercise hypotension (Blood vessels వెడల్పు) -> Muscles Glucose uptake -> Endorphins; A-C-S-M acute effects గంటలు/ఒక రోజే, Regular తో నిలుస్తాయి
+
+### S001 (Short, rewrite 2026-12-05, Surya style)
+- **Topic:** Belly Fat - Crunches తో పొట్ట కొవ్వు ఎందుకు కరగదు
+- **Hook Style Used:** Misconception (వంద Crunches చేసినా అక్కడి నుంచే కరగదు) + Myth -> Two fat types -> Adrenaline mechanism -> Viewer ప్రశ్న -> Evidence | Ending: Fitness నమ్మకం Comment + Zumba Fitness Follow
+- **Analogies Used:** none (చేతికి దొరికే vs దొరకని కొవ్వు; colony morning walk local detail)
+- **Key Cellular Chain:** Music beat -> Muscles energy -> Adrenaline -> అన్ని Fat cells కొవ్వు విడుదల -> Blood -> Muscles Mitochondria కాల్చడం; Spot reduction లేదు; Aerobic బరువు మారకపోయినా Visceral fat తగ్గుదల; W-H-O నూట యాభై నిమిషాలు

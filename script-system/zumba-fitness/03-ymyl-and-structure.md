@@ -47,7 +47,7 @@ Only for Zumba Fitness. Other channels never use these files.
 **5.0 Topic Understanding (రాసే ముందు):** (1) Topic అసలు ఏంటి? (2) Audience కి తెలియాల్సిన అతి ముఖ్యమైన విషయం ఏంటి? (3) దీనికి కారణం ఏంటి? (4) Body / కండరాల లోపల ఏం జరుగుతుంది? (5) ఈ topic ఎందుకు ఆసక్తికరం / ముఖ్యం? (6) చివరికి viewer కి ఏం అర్థం కావాలి? — ఈ జవాబుల నుండే opening, flow ఎంచుకోవాలి.
 
 **5.0a Topic-First Opening (user, 2026-12-02 — ప్రతి script, long + short; delayed hooks వద్దు):**
-- **వాక్యం 1 లోనే** అసలు topic పేరు (workout / body response / core topic) + దాని ముఖ్యమైన కనిపించే లక్షణం / ప్రభావం ఉండాలి. Viewer కి మొదటి 3 సెకన్లలోనే topic తెలియాలి. Fixed frame లేదు — వాక్యం 1 నిర్మాణం topic ని బట్టే.
+- **వాక్యం 1 లోనే** అసలు topic పేరు (workout / body response / core topic) + దాని ముఖ్యమైన కనిపించే లక్షణం / ప్రభావం ఉండాలి. Viewer కి మొదటి 3 సెకన్లలోనే topic తెలియాలి. Fixed frame లేదు — వాక్యం 1 నిర్మాణం topic ని బట్టే. **Opening Variety (2026-12-05):** వరుస scripts లో topic పేరు వాక్యంలో మొదటి పదం కాకూడదు: ఒకసారి లక్షణం / సమస్య ముందు, ఒకసారి అంకె ముందు, ఒకసారి రోజువారీ సందర్భం ముందు (topic పేరు మాత్రం వాక్యం 1 లోనే).
 - ❌ Mystery buildup, delayed reveal, topic పేరు లేకుండా లక్షణాలు మాత్రమే: `ఈ మూడు లక్షణాలు కనిపిస్తే...`, `మనం ఇప్పుడు తెలుసుకోబోయే...`.
 - **Opening Paragraph (LONG video, user, 2026-12-04 — మొదటి పేరాకు మాత్రమే):**
   - **Dynamic length:** మధ్యస్థ పేరా — మరీ చిన్నది కాదు, మరీ పెద్దది కాదు. వాక్యాల సంఖ్య fixed కాదు; topic లోతు, complexity ని బట్టి సహజంగా మారాలి.

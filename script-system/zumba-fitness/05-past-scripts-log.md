@@ -18,12 +18,6 @@ Only for Zumba Fitness. Other channels never use these files.
 
 ## PAST_SCRIPTS_LOG (ప్రతి వీడియో తర్వాత కింద 4-లైన్ల లాగ్ జత చేయండి — Max 15 Latest Entries)
 
-### S006 (Short, 2026-12-03)
-- **Topic:** Happy Hormones - Zumba తో Stress ఎలా తగ్గుతుంది
-- **Hook Style Used:** Specific observation (Happy Hormones వల్ల ఒక్క class తోనే Stress తేలిక) + Observation -> Reason -> Mechanism -> Result | Ending: Brain science topic Comment + Follow
-- **Analogies Used:** none (Reward signal = "ఈ పని బాగుంది, మళ్ళీ చేద్దాం")
-- **Key Cellular Chain:** Beat -> Brain లో Endorphins + Dopamine reward -> group synchrony Endorphins ఎక్కువ (Oxford) -> steps మారడం = కొత్తదనం -> adherence; W-H-O Stress/Anxiety
-
 ### S007 (Short, 2026-12-03)
 - **Topic:** Diet vs Workout - Zumba చేసినా బరువు ఎందుకు తగ్గట్లేదు
 - **Hook Style Used:** Misconception ("అసలు కారణం Workout కాదు...") + Misconception -> Truth -> Evidence -> Explanation | Ending: Workout topic Comment + Follow
@@ -101,6 +95,12 @@ Only for Zumba Fitness. Other channels never use these files.
 - **Hook Style Used:** Comparison (Group vs ఇంట్లో ఒంటరిగా) + Effect -> Evidence -> Commitment | Ending: Group/Brain science Comment + "Zumba family" Follow
 - **Analogies Used:** none (Team లో వెనకబడకూడదు feeling)
 - **Key Cellular Chain:** Kohler effect -> music + group energy -> UNE పన్నెండు వారాల Stress study -> ఒకరికొకరు మాట -> A-C-S-M fitness trends
+
+### S020 (Short, 2026-12-04)
+- **Topic:** Client Transformation - Studio member ప్రయాణం (PCOS / బరువు / Stamina)
+- **Hook Style Used:** Misconception-lite ("Transformation అంటే కాంటా బరువు ఒక్కటే కాదు") + conditional member example + Problem -> Mechanism -> Result | Ending: Doctor సలహా + Body మార్పు science Comment + "ఇలాంటి ప్రయాణాల" Follow
+- **Analogies Used:** Insulin మాట వినని Cells; GLUT Four = Muscle cells లో పైకి వచ్చే తలుపులు
+- **Key Cellular Chain:** PCOS Insulin resistance -> అదనపు Insulin -> Ovaries Male hormones -> Periods/బరువు; Muscle contraction -> GLUT Four (Insulin లేకుండా Glucose, A-C-S-M) -> Insulin sensitivity; ఐదు శాతం బరువు
 
 ### S021 (Short, 2026-12-03)
 - **Topic:** Free Trial - Transformation ఇక్కడే మొదలు (studio invite)

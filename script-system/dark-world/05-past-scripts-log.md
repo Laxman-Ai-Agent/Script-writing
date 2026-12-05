@@ -59,50 +59,50 @@ Only for The Dark World. Other channels never use these files.
 - **Opinion Line:** నా ఉద్దేశంలో ఇందులో అసలు తెలివి ఇక్కడే ఉంది... (లోపాన్నే బలంగా మార్చడం)
 - **CTA + Comment Question:** recap "మొత్తం ఆలోచనను కలిపి చూస్తే..."; కంటికి కనిపించని వెలుగు వెనుక Physics CTA + Solar Panels లో ముందా, Camera Sensors లో ముందా?
 
-- **Topic:** Super Ice — Concrete కంటే బలమైన మంచు (BioPykrete + Elastic ice fibers) — new long + short, sheet row 39 (2026-12-03, scripts/042_dec_03_Super_Ice/)
-- **Opening + Flow + Intro Closing:** Misconception (మంచు = పెళుసు, కారణం నీళ్లు కాదు అమరిక) + Misconception → Mechanism (Brittleness) → History (Pykrete, Habakkuk) → New method → Evidence → Uses/limits; closing: ...Hebrew University పరిశోధకులు సరిగ్గా ఇదే చేసి చూపించారు.
-- **Scenarios / Analogies:** గాజు గ్లాసు పగలడం; Protein కి రెండు చేతులు; Concrete లో ఇనుప చువ్వలు; Short: ఇనుప చువ్వలు
-- **Opinion Line:** ఇది చదివినప్పుడు నన్ను బాగా ఆకట్టుకున్నది ఒకటే... (చేపల Antifreeze Protein తో మంచుకు బలం)
-- **CTA + Comment Question:** recap "అంటే మొత్తం logic ఇదే..."; పదార్థాల లోపల దాగిన Engineering CTA + మంచు ఇంట్లో ఒక్క రాత్రి గడుపుతారా?
+- **Topic:** Super Ice (BioPykrete + మంచు దారాలు) — S38 rewrite 2026-12-05 (Surya style), long + short (scripts/042_dec_03_Super_Ice/)
+- **Opening + Flow + Intro Closing:** c (ఐస్ గోలా బండి మంచు గడ్డ ఒక్క దెబ్బకు పగలడం) + confirm; flow context → Brittleness → Pykrete/Habakkuk timeline → doubt (Protein ఎందుకు) → ఇంట్రెస్టింగ్: చేప Antifreeze Protein → BioPykrete ఫలితాలు → Zhejiang మంచు దారాలు → uses/limits; close "ఒక్కొక్కటి ఈ వీడియోలో చెప్తాను"
+- **Scenarios / Analogies:** Protein రెండు చేతులు; Concrete లో ఇనుప చువ్వలు; గాజు గ్లాసు; మీటర్ కడ్డీ మూడు మిల్లీమీటర్లు; Short: ఇనుప చువ్వలు
+- **Opinion Line:** lesson: చేపను చలి నుండి కాపాడే ఉపాయం గోడలకు బలం; debate: మంచు భవనాలకు సరిపోతుందా / వేడికి కుంగుతుందా
+- **CTA + Comment Question:** recap "ఇప్పుడు ఈ మంచు ప్రయాణాన్ని మొదటి నుండి చూద్దాం"; CTA పదార్థాల Engineering నచ్చితే Like/Share/Subscribe; Short: ఇళ్ళా లేక Runway నా? + Follow
 
-- **Topic:** సజీవ Brain Cells తో కంప్యూటర్ (Biocomputing: DishBrain, Brainoware, FinalSpark, CL One) — new long + short, sheet row 40 (2026-12-03, scripts/043_dec_03_Brain_Cell_Computers/)
-- **Opening + Flow + Intro Closing:** Comparison (ఫోన్ Chip vs మెదడు) + Comparison → Basics (Neurons, Organoid) → Difference (Memory/Processor, energy) → Evidence (Pong, Speech) → Status → Limits; closing: ...వాటితో కంప్యూటర్ పనులు చేయిస్తున్నారు.
-- **Scenarios / Analogies:** కొత్త ఊరిలో దారులు నేర్చుకోవడం; మెదడు = చిన్న Bulb శక్తి; Short: Pong Game
-- **Opinion Line:** నాకు ఇందులో విచిత్రంగా అనిపించే విషయం ఒకటుంది... (కంప్యూటర్ ని మెదడులా కాదు, మెదడునే కంప్యూటర్ లోకి)
-- **CTA + Comment Question:** recap "అంటే ఈ కథ సారం ఇదే..."; కంప్యూటర్ల భవిష్యత్తు CTA + మెదడు కణాల కంప్యూటర్ వాడతారా వద్దంటారా?
+- **Topic:** సజీవ Brain Cells తో కంప్యూటర్ (Biocomputing) — S39 rewrite 2026-12-05 (Surya style), long + short (scripts/043_dec_03_Brain_Cell_Computers/)
+- **Opening + Flow + Intro Closing:** b (చేతిలో ఫోన్ Chip → లెక్కలు వేసేది బతికున్న మెదడు కణాలు), no confirm; flow context (Neurons, Stem Cells, Organoid) → Chip తో కలయిక → Memory/Processor తేడా → doubt (Chips ఉండగా ఎందుకు: ఇరవై Watts) → DishBrain → Brainoware → ఇంట్రెస్టింగ్: అద్దెకు Organoids, CL One → limits + Bioethics; close "ఈ మూడింటికీ జవాబు ఈ కణాల కథలోనే ఉంది"
+- **Scenarios / Analogies:** కొత్త ఊరిలో దారులు; ఊరి గుడి ముందు Bulb (ఇరవై Watts); Short: Pong Paddle
+- **Opinion Line:** lesson: Silicon వేగం + కణాల పొదుపు కలిసి నడిచే దారి; debate: కరెంట్ ఆదా దారా / బతికున్న కణాల దగ్గర ఆగాలా
+- **CTA + Comment Question:** recap "ఈ కథను ఒకసారి వెనక్కి తిరిగి చూస్తే"; CTA explanation నచ్చితే Like/Share + Science కొత్త మలుపులు Subscribe; Short: ఇంకో Game నా లేక లెక్కలా? + Follow
 
-- **Topic:** చెక్కతో తయారైన ఉపగ్రహం (LignoSat, Kyoto University) — new long + short, sheet row 41 (2026-12-03, scripts/044_dec_03_Wooden_Satellite/)
-- **Opening + Flow + Intro Closing:** చరిత్రలో ఒక క్షణం / Event (December రెండు వేల ఇరవై నాలుగు, Space Station నుండి చెక్క ఉపగ్రహం) + Event → build → doubt (కాలదా, కుళ్ళదా) → test → why wood → mission → status; closing: ...మొదటి చెక్క ఉపగ్రహం ఇదే.
-- **Scenarios / Analogies:** పాత కాలపు వడ్రంగి పద్ధతి (Screw, Glue లేకుండా); Short: Oxygen లేక మంట లేదు
-- **Opinion Line:** నిజం చెప్పాలంటే నాకు ఇందులో బాగా నచ్చేది... (వడ్రంగి పద్ధతి + Space Technology ఒకే పెట్టెలో)
-- **CTA + Comment Question:** recap "అంటే మొత్తం కథ ఇదే..."; వింత Engineering ఆలోచనల CTA + ఇంకే వస్తువు చెక్కతో అంతరిక్షంలోకి?
+- **Topic:** చెక్కతో తయారైన ఉపగ్రహం (LignoSat) — S40 rewrite 2026-12-05 (Surya style), long + short (scripts/044_dec_03_Wooden_Satellite/)
+- **Opening + Flow + Intro Closing:** a (రెండు వేల ఇరవై నాలుగు December, Space Station నుండి చెక్క ఉపగ్రహం) + confirm + open loop (ప్రయాణం ఎలా సాగిందో చివర్లో); flow context → doubt (కాలదా, కుళ్ళదా) → అంతరిక్ష పరీక్షలు → పది నెలల test → ఎందుకు చెక్క (Aluminium Oxide ధూళి) → ఇంట్రెస్టింగ్: Radio చెక్క గుండా → mission → payoff; close "ఈ మూడు ప్రశ్నల చుట్టూనే ఈ వీడియో"
+- **Scenarios / Analogies:** వడ్రంగి మంచం కోళ్ళు గాడుల్లో; Short: Oxygen లేక మంట లేదు
+- **Opinion Line:** lesson: పాత చెక్కను కొత్త కళ్ళతో చూశాడు; debate: ధూళి సమస్యకు నిజమైన జవాబా / చిన్న ప్రయోగమా
+- **CTA + Comment Question:** recap "ఇక మొత్తం స్టోరీని కలిపి చూద్దాం"; CTA Like + Space ఇష్టమున్న ఫ్రెండ్ కి Share + Subscribe; Short: ఉపగ్రహాలన్నీ చెక్కతోనే చేయాలా? + Follow
 
-- **Topic:** మన Galaxy నక్షత్రాల మ్యాప్ (Gaia, E-S-A) — new long + short, sheet row 42 (2026-12-03, scripts/045_dec_03_Gaia_Galaxy_Map/)
-- **Opening + Flow + Intro Closing:** Contrast (బయట నుండి ఒక్క ఫోటో లేదు, అయినా మ్యాప్ ఉంది) + Process → method (Parallax) → numbers → discoveries → status; closing: ...ఆకాశాన్ని మళ్ళీ మళ్ళీ స్కాన్ చేసింది.
-- **Scenarios / Analogies:** అడవి మధ్యలో నిలబడి మ్యాప్ గీయడం; వేలు ముక్కు ముందు, ఒక కన్ను మూయడం (Parallax); చంద్రుడి మీద నాణెం; Short: Gaia-Enceladus కలిసిపోయిన Galaxy
-- **Opinion Line:** నా ఉద్దేశంలో ఈ Mission లో అసలు అద్భుతం Camera కాదు... ఓపిక.
-- **CTA + Comment Question:** recap "ఒక్క లైన్‌లో అంటే..."; ఆకాశం వెనుక దాగిన లెక్కల CTA + Galaxy కలిసే రోజు వీడియో కావాలా?
+- **Topic:** మన Galaxy నక్షత్రాల మ్యాప్ (Gaia) — S41 rewrite 2026-12-05 (Surya style), long + short (scripts/045_dec_03_Gaia_Galaxy_Map/)
+- **Opening + Flow + Intro Closing:** e (బయట నుండి ఒక్క ఫోటో లేదు, అయినా మ్యాప్ ఉంది), no confirm; flow context (డాబా మీద నుండి పాలపుంత పట్టీ, అడవి మ్యాప్) → Gaia timeline (L Two) → doubt (దూరం ఎలా: Parallax) → నాణెం కచ్చితత్వం → సంఖ్యలు → ట్విస్ట్: Gaia-Enceladus → వంగిన అంచులు, Gaia BH Three → Off; close "ఈ జవాబులన్నీ వరుసగా చూద్దాం"
+- **Scenarios / Analogies:** అడవి మధ్యలో మ్యాప్; వేలు, ఒక కన్ను (Parallax); చంద్రుడి మీద నాణెం; Short: కలిసిపోయిన Galaxy
+- **Opinion Line:** lesson: ఓపికగా చూస్తే నాణెం జరుగుదల కోట్ల ఏళ్ళ చరిత్ర చెప్పింది; debate: ఇంకో పాత Galaxy గుర్తులా / దాగిన Black Hole ఆ
+- **CTA + Comment Question:** recap "ఇప్పుడు Gaia స్టోరీ మొత్తం ఒక్క చూపులో చూద్దాం"; CTA Like + రాత్రి ఆకాశం ఇష్టమున్నవాళ్ళకు Share + Subscribe; Short: Galaxy గతం గురించి ఇంకేం తెలియాలి? + Follow
 
-- **Topic:** మనిషి చర్మంలా స్పర్శను గుర్తించే రోబోట్లు (Electronic Skin) — new long + short, sheet row 43 (2026-12-03, scripts/046_dec_03_Robot_Electronic_Skin/)
-- **Opening + Flow + Intro Closing:** "అనుకుందాం" scenario (Robot చేతికి కోడిగుడ్డు, ఇంతకుముందు సుత్తి) + Problem → human skin → how sensors work → new research → uses → limits; closing: ...దీన్నే Electronic Skin అంటారు.
-- **Scenarios / Analogies:** గుడ్డు vs సుత్తి; గ్రాఫ్ పేపర్ గడులు (Sensor grid); Short: గుడ్డు పగలడం
-- **Opinion Line:** ఇది తెలిసినప్పుడు నాకు అనిపించింది... (గుడ్డు పట్టుకోవడాన్ని నైపుణ్యంగా అనుకోం)
-- **CTA + Comment Question:** recap "అసలు logic ఇదే..."; యంత్రాలకు మనిషి నైపుణ్యాలు CTA + Robot కి స్పర్శ వస్తే ముందు ఏ పనిలో సాయం?
+- **Topic:** మనిషి చర్మంలా స్పర్శను గుర్తించే రోబోట్లు (Electronic Skin) — S42 rewrite 2026-12-05 (Surya style), long + short (scripts/046_dec_03_Robot_Electronic_Skin/)
+- **Opening + Flow + Intro Closing:** c (కరెంట్ పోయిన రాత్రి జేబులో తాళం చెవిని తడిమి పట్టడం) + confirm; flow context (గుడ్డు vs సుత్తి, మన చర్మం) → Robots సమస్య → doubt (Plastic పొరకి స్పర్శ ఎలా) → రెండు పద్ధతులు → గ్రాఫ్ పేపర్ grid → Stanford → ఇంట్రెస్టింగ్: Cambridge జెల్ చర్మం → uses → limits; close "మొదటి ప్రశ్నతోనే మొదలుపెడదాం"
+- **Scenarios / Analogies:** గుడ్డు vs సుత్తి; పిల్లల లెక్కల పుస్తకం గ్రాఫ్ పేపర్; Short: సుత్తి బలంతో గుడ్డు
+- **Opinion Line:** lesson: మనం పట్టించుకోని నైపుణ్యాలే యంత్రాలకు కష్టం; debate: Care Robot గా ఇంట్లోనా / Factory లోనా
+- **CTA + Comment Question:** recap "ఇక్కడి వరకు చూసిందంతా గుర్తు చేసుకుంటే"; CTA అర్థమైతే Like, Share, Subscribe; Short: వంట గదిలోనా Hospital లోనా? + Follow
 
-- **Topic:** సూర్యకాంతి నుంచి వృథా అయ్యే శక్తి - Tandem (Perovskite + Silicon) Solar Cells — new long + short, sheet row 44 (2026-12-03, scripts/047_dec_03_Tandem_Solar_Wasted_Sunlight/); 041 Graphene Infrared నుండి వేరు angle (నీలి వెలుగు వేడిగా వృథా)
-- **Opening + Flow + Intro Closing:** Comparison (నీలి vs ఎరుపు వెలుగు, ఒకే లెక్క కరెంట్) + Comparison → Photon basics → why loss (గోడ ఎత్తు) → limit → Tandem solution → Perovskite → record → limits; closing: ...ఇంకో పొరను పేర్చే కొత్త పద్ధతిని పరీక్షిస్తున్నారు.
-- **Scenarios / Analogies:** గోడ ఎత్తు (Bandgap), Photon = శక్తి పొట్లం, Printer Ink లా పూయడం; Short: గోడ దాటి జారిపోయే Electron
-- **Opinion Line:** నా దృష్టిలో ఈ ఆలోచనలో ఉన్న తెలివి... (Silicon బలహీనతకు భాగస్వామి)
-- **CTA + Comment Question:** recap "క్లుప్తంగా..."; శక్తి వెనుక Physics CTA + Solar ఎక్కువ కరెంట్ ఇస్తే ఇంట్లో ముందు ఏది మారుస్తారు?
+- **Topic:** సూర్యకాంతి నుంచి వృథా అయ్యే శక్తి - Tandem Solar Cells — S43 rewrite 2026-12-05 (Surya style), long + short (scripts/047_dec_03_Tandem_Solar_Wasted_Sunlight/)
+- **Opening + Flow + Intro Closing:** b (డాబా మీది Panel: నీలి vs ఎరుపు వెలుగు, ఒకే కరెంట్), no confirm; flow context (ఇంద్రధనుస్సు, Photons) → Silicon గోడ ఎత్తు → doubt (నీలి Photon ఎక్కువ కరెంట్ ఇవ్వదా) → ఇరవై తొమ్మిది శాతం హద్దు → Tandem పొరలు → ఇంట్రెస్టింగ్: Perovskite పేరు చరిత్ర → LONGi record → limits; close "ఈ మూడింటి వెనుక ఉన్న Physics ని సింపుల్ గా చెప్తాను"
+- **Scenarios / Analogies:** గోడ ఎత్తు (Bandgap); Photon = శక్తి పొట్లం; Printer Ink; వేసవి మధ్యాహ్నం వేడెక్కిన Panel; Short: గోడ దాటి జారే Electron
+- **Opinion Line:** lesson: పెద్ద ముందడుగు సరైన జోడీ నుండి; debate: Tandem Panel కొంటారా / Silicon నే నమ్ముతారా
+- **CTA + Comment Question:** recap "ఇప్పటి దాకా చూసిన దాన్ని ఒక చోట పెడితే"; CTA Solar ఆలోచిస్తున్న ఇంటివాళ్ళకు Share + Like + Subscribe; Short: ఇప్పుడే పెడతారా / రెండు పొరల Panel కోసం ఆగుతారా? + Follow
 
-- **Topic:** Quantum Computer ప్రపంచాన్ని మార్చబోతోందా? — new long + short, sheet row 45 (2026-12-03, scripts/048_dec_03_Quantum_Computer/)
-- **Opening + Flow + Intro Closing:** Misconception (Super Laptop కాదు) + Misconception → Bit vs Qubit → Superposition, Entanglement → interference truth → fragility/cooling → Willow evidence → uses, encryption; closing: ...దీన్నే Quantum Physics అంటారు.
-- **Scenarios / Analogies:** Switch (Bit); గాలిలో తిరిగే నాణెం (Superposition); చెరువులో రెండు రాళ్ళ అలలు (interference); Chandelier లాంటి Fridge; Short: నాణెం + చెరువు అలలు
-- **Opinion Line:** నాకు ఇందులో ఆశ్చర్యం అనిపించేది ఇదే... (అనిశ్చితినే లెక్కల సాధనంగా)
-- **CTA + Comment Question:** recap "ఇంతకీ Quantum Computer అంటే..."; Science లో పెద్ద మార్పుల CTA + Quantum Computer తో ముందు ఏ సమస్య?
+- **Topic:** Quantum Computer ప్రపంచాన్ని మార్చబోతోందా? — S44 rewrite 2026-12-05 (Surya style), long + short (scripts/048_dec_03_Quantum_Computer/)
+- **Opening + Flow + Intro Closing:** e (Super Laptop కాదు) + confirm; flow context (Bit = Switch) → Qubit (గల్లీ క్రికెట్ Toss) → Entanglement → doubt (అన్ని జవాబులు ఒకేసారి?) → చెరువు అలలు → సున్నితత్వం, Absolute Zero → ఇంట్రెస్టింగ్: Chandelier = Fridge → Willow → uses → two sides (Data Codes, N-I-S-T); close "ఈ వీడియో అయ్యేసరికి ఈ మూడింటికీ జవాబు మీకే అర్థమవుతుంది"
+- **Scenarios / Analogies:** Switch (Bit); క్రికెట్ Toss నాణెం; చెరువులో రెండు రాళ్ళ అలలు; పెళ్ళి మండపం గాజు దీపాల గుత్తి (Chandelier); Short: Toss + అలలు
+- **Opinion Line:** lesson: ప్రకృతి అనిశ్చితినే లెక్కల సాధనంగా; debate: మందులు, Batteries కి సాయమా / Data Codes కి సవాలా
+- **CTA + Comment Question:** recap "చివరికి మనం చూసిన దాన్ని కలిపితే"; CTA నచ్చితే Like/Share + Science పెద్ద మార్పులు Subscribe; Short: Laptop లను మారుస్తుందా / Labs కే పరిమితమా? + Follow
 
-- **Topic:** సూర్యుడు లేని గ్రహాలపై జీవం ఉండే అవకాశం (Rogue Planets habitability) — new long + short, sheet row 46 (2026-12-03, scripts/049_dec_03_Rogue_Planets_Life/); 023 Rogue Planets నుండి వేరు angle (జీవం, లోపలి వేడి)
-- **Opening + Flow + Intro Closing:** Question + ఎందుకంటే (ఒంటరి గ్రహం మీద జీవం? వేడి నక్షత్రం నుండే రాదు) + Question → problem (చలి) → heat sources → Hydrogen atmosphere idea → ice-shell ocean → Solar System evidence → Earth vents → no evidence yet; closing: ...చీకటిలో కూడా నీళ్ళు ద్రవంగా ఉండొచ్చు.
-- **Scenarios / Analogies:** Inverter Battery (లోపలి వేడి); Flask లో టీ (మంచు పొర); Alvin, సముద్రం అడుగున పురుగులు; Short: Flask
-- **Opinion Line:** నాకు ఈ ఆలోచనలో అందంగా అనిపించేది... (జీవం వెలుగు కోసం కాదు వేడి కోసం)
-- **CTA + Comment Question:** recap opener లేకుండా సూటి వాక్యం ("లోపలి వేడి, దాన్ని కాపాడే..."); విశ్వంలో జీవం CTA + చీకటి మంచు సముద్రంలో జీవం ఎలా కనిపిస్తుంది?
+- **Topic:** సూర్యుడు లేని గ్రహాలపై జీవం (Rogue Planets habitability) — S45 rewrite 2026-12-05 (Surya style), long + short (scripts/049_dec_03_Rogue_Planets_Life/)
+- **Opening + Flow + Intro Closing:** c (కరెంట్ పోయిన రాత్రి Inverter ఇంట్లో Fan తిరగడం = లోపలి వేడి), no confirm; flow context (చలి) → కారణం నెంబర్ వన్/టూ (లోపలి వేడి) → doubt (తక్కువ వేడితో నీళ్ళు ఎలా): Stevenson Hydrogen, మంచు కింద సముద్రం → Europa, Enceladus → ఇంట్రెస్టింగ్: Alvin, చీకటి సముద్రంలో జీవం → no evidence yet, Roman Telescope; close "ఒక్కో అడుగు వేసుకుంటూ ఈ ప్రశ్నల దగ్గరికి వెళ్దాం"
+- **Scenarios / Analogies:** Inverter Battery (లోపలి వేడి); Flask లో టీ (మంచు పొర); Short: Flask
+- **Opinion Line:** lesson: జీవం వెతికేది వెలుగును కాదు, వేడిని; debate: పురుగుల లాంటి చిన్న జీవులా / ఊహించని రూపమా
+- **CTA + Comment Question:** recap "ఈ ఒంటరి గ్రహాల కథ మొత్తం ఇలా సాగుతుంది"; Roman Telescope అప్డేట్స్ మళ్ళీ చెప్తాను + Like/Share/Subscribe; Short: చీకటి సముద్రంలో జీవం ఉంటుందని నమ్ముతారా? + Follow

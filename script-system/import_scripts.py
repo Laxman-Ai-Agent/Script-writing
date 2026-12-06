@@ -64,6 +64,7 @@ def plan(ch, with_old=False):
     pool = [r.get(c[k], "") for r in existing for k in ("long", "short", "long_user", "short_user") if c[k]]
     pool = [t for t in pool if t.strip()]
     titles = " ".join(r.get("B", "").lower() for r in existing)
+    ids = {int(d) for r in existing if (d := re.sub(r"\D", "", r.get("A", "")))}  # folder NNN = sheet ID SNNN
     items = []
     for name, d in folders(ch):
         m = re.match(r"(\d{3})_([a-z]{3})_(\d{2})_(.+)$", name.split("/")[0])
@@ -75,7 +76,7 @@ def plan(ch, with_old=False):
         sub = "" if "/" not in name else name.split("/")[1] + " "
         items.append({"n": m[1], "mon": m[2], "day": m[3], "topic": (m[4].replace("_", " ") + " " + sub.strip()).strip(), "key": m[4] + sub,
                       "long": long_, "short": short,
-                      "have": any(norm(t) in seen for t in (long_, short) if t),
+                      "have": int(m[1]) in ids or any(norm(t) in seen for t in (long_, short) if t),
                       "related": m[4].replace("_", " ").lower() in titles or any(
                           difflib.SequenceMatcher(None, t[:300], u[:300]).ratio() >= 0.45
                           for t in (long_, short) if t for u in pool),

@@ -2,6 +2,7 @@
 so a word added there is enforced at once (no second list to keep in sync).
 
 Usage:  python script-system/check.py <health|zumba|dark> <script.txt> [...]   exit 1 on any problem
+        python script-system/check.py facts <facts.md>     health/zumba: every claim with a number needs 2 sources
         python script-system/check.py selftest
 """
 import re, sys
@@ -11,6 +12,12 @@ RULES = Path(__file__).parent  # each channel folder sits next to this file
 FOLDER = {"health": "health-decode", "zumba": "zumba-fitness", "dark": "dark-world"}
 CITE = {"health": r"W-H-O|I-C-M-R|C-D-C|N-I-H", "zumba": r"W-H-O|I-C-M-R|C-D-C|N-I-H|A-C-S-M"}
 RAW_ACRONYMS = r"\b(WHO|ICMR|CDC|NIH|ACSM|NASA|ISRO|ESA|CERN|NOAA|IMD)\b"
+MAX_WORDS = 22       # one sentence = one TTS breath; existing scripts: p99 = 20 words (2026-12-06)
+WORDS_PER_MIN = 150  # estimate; recalibrate from a real recording
+
+
+def sentences(text):
+    return [x.strip() for x in re.split(r"(?<=[.!?…])\s+|\n+", text) if x.strip()]
 
 
 def banned(ch):
@@ -58,6 +65,22 @@ def check(ch, text):
         bad.append("no voice citation")
     if re.search(r"[\[\]#*•]|[\U0001F300-\U0001FAFF☀-➿]", text):
         bad.append("markdown/emoji")
+    s = sentences(text)
+    bad += [f"long sentence ({len(x.split())} words, max {MAX_WORDS}): {x[:40]}..." for x in s if len(x.split()) > MAX_WORDS]
+    first = [x.split()[0] for x in s]
+    bad += [f"3 sentences in a row start with: {first[i]}" for i in range(len(first) - 2)
+            if first[i] == first[i + 1] == first[i + 2]]
+    return bad
+
+
+def facts(text):
+    """Table rows of facts.md whose claim has a number but fewer than 2 sources (sources split by ';')."""
+    bad = []
+    for line in text.splitlines():
+        cells = [c.strip() for c in line.strip().strip("|").split("|")]
+        if len(cells) >= 2 and re.search(r"\d", cells[0]):
+            if len([x for x in cells[1].split(";") if x.strip()]) < 2:
+                bad.append(f"1 source for a number: {cells[0][:60]}")
     return bad
 
 
@@ -72,6 +95,12 @@ def selftest():
     lim = check("health", "ఇప్పుడు తెలుసుకుందాం. ఇప్పుడు తెలుసుకుందాం. W-H-O")
     assert any("limited" in b for b in lim) and not any("banned" in b for b in lim), lim
     assert not check("dark", "సింపుల్‌గా చెప్పాలంటే ఇదే.")  # Limited Frame once = OK
+    long = " ".join(["పదం"] * 23) + ". W-H-O"
+    assert any("long sentence" in b for b in check("health", long))
+    rep = check("health", "అది ఒకటి. అది రెండు. అది మూడు. W-H-O")
+    assert any("in a row" in b for b in rep), rep
+    assert facts("| Claim | Source |\n|---|---|\n| 24% slower | Lancet |\n| 30% less | A ; B |\n| no number | X |") == \
+        ["1 source for a number: 24% slower"]
     print("selftest OK", {ch: len(banned(ch)[0]) for ch in FOLDER})
 
 
@@ -79,11 +108,17 @@ if __name__ == "__main__":
     a = sys.argv[1:]
     if a == ["selftest"]:
         selftest(); sys.exit(0)
-    if len(a) < 2 or a[0] not in FOLDER:
+    if len(a) < 2 or a[0] not in (*FOLDER, "facts"):
         sys.exit(__doc__)
+    if a[0] == "facts":
+        b = facts(Path(a[1]).read_text(encoding="utf-8"))
+        print(a[1], "OK" if not b else b)
+        sys.exit(bool(b))
     rc = 0
     for f in a[1:]:
-        b = check(a[0], Path(f).read_text(encoding="utf-8"))
-        print(f, "OK" if not b else b)
+        text = Path(f).read_text(encoding="utf-8")
+        b = check(a[0], text)
+        words = len(text.split())
+        print(f, f"({words} words, ~{words / WORDS_PER_MIN:.1f} min)", "OK" if not b else b)
         rc |= bool(b)
     sys.exit(rc)

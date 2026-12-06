@@ -44,7 +44,8 @@ def prompt_for(ch):
     return (f"/script run {ch}  (unattended run from watcher.py: do every pending row of the {ch} tab only, "
             "then stop. Every shell call = the Bash tool (not PowerShell) with ONE plain command like "
             "`python -X utf8 script-system/sheet.py ...` or `... check.py ...`: no loops, echo, cd or && chains, "
-            "those are denied here)")
+            "those are denied here). Before you stop, run `sheet.py " + ch + " stuck` once: every row you were "
+            "given that still shows START or RUNNING must be finished now (or set to ERROR with the reason)")
 
 
 def log(msg):
@@ -66,6 +67,13 @@ def pending():
         if rows:
             found[ch] = rows
     return found
+
+
+def busy(ch):
+    """Rows of ch with RUN or CHECK = START / RUNNING ([] if the sheet can't be read)."""
+    r = subprocess.run([sys.executable, "-X", "utf8", str(HERE / "sheet.py"), ch, "stuck"], cwd=ROOT,
+                       capture_output=True, text=True, encoding="utf-8", creationflags=NOWIN)
+    return [] if r.returncode else json.loads(r.stdout or "[]")
 
 
 def sheet(*args):
@@ -108,13 +116,15 @@ def once():
         if any(limits.values()):  # usage limit hit: do NOT mark ERROR, loop() waits and retries later
             log("usage limit -> rows kept, retry later")
             return "LIMIT"
-        after = pending() or {}  # run ended but row still START: mark ERROR, else it re-runs every minute
         for ch, rows in found.items():
-            stuck = set(rows) & set(after.get(ch, []))
-            for row, col in stuck:
-                sheet(ch, "status", row, "run" if col == "run" else "check", "ERROR")
+            # run ended but a row it was given is still START or RUNNING (fix rows are set RUNNING first):
+            # mark ERROR, else START re-runs every minute and RUNNING stays yellow forever
+            mine = {row for row, _ in rows}
+            stuck = [x for x in busy(ch) if x["row"] in mine]
+            for x in stuck:
+                sheet(ch, "status", x["row"], "run" if x["run"] else "check", "ERROR")
             if stuck:
-                log(f"[{ch}] still START after run -> set ERROR {sorted(stuck)}")
+                log(f"[{ch}] still START/RUNNING after run -> set ERROR {[x['row'] for x in stuck]}")
     return found
 
 

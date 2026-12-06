@@ -15,11 +15,15 @@ Usage:  python sheet.py <health|dark|zumba> <command> ...
   write <row> <short.txt>                 zumba: short, RUN=DONE
   write <row> <long.txt> <short.txt>      health: long + short, RUN=DONE
   texts                                   final text per row (user edit if present, else AI) as JSON
-  skeleton <row>                          token-saving view for the template check: target row in full, every other row
-                                          reduced to hook/intro, questions, authority line, ending (user edit wins)
+  skeleton <row> [row...]                 token-saving view for the template check: target row in full, every other row
+                                          reduced to hook/intro, questions, authority line, ending (user edit wins);
+                                          several rows = one call for a whole CHECK batch (all listed rows in full)
   overlap <row>                           shared 4-word phrases with other rows
   check-result <row> <result.txt>         TEMPLATES CHECK=result, CHECK=DONE
-  fix <row> <long|short> <fixed.txt> <result.txt>   CHECK=FIX / FIX ALL: fixed text -> *-UPDATED, result, CHECK=DONE
+  fix <row> <long|short> <fixed.txt> <result.txt>   CHECK=FIX / FIX ALL: fixed text -> *-UPDATED, result, CHECK=DONE,
+                                          and the same text into the row's local script.txt / short.txt
+  sync                                    copy every row's final text (user edit wins) into its local script folder
+  stuck                                   rows with RUN or CHECK = START / RUNNING (JSON), for the watcher after a run
   dropdown                                add "FIX ALL" to the CHECK dropdown (run once per channel)
   (CHECK=FIX ALL in any row: pending lists every row whose TEMPLATES CHECK starts with REPEATED as fix=true)
 python sheet.py selftest
@@ -39,6 +43,8 @@ CHANNELS = {
     "epic": {"tab": "Epic-Mythology", "last": "J", "long": "D", "short": "E", "run": "F",
              "long_user": "G", "short_user": "H", "result": "I", "check": "J"},
 }
+FOLDERS = {"health": "health-decode", "dark": "dark-world", "zumba": "zumba-fitness", "epic": "epic-mythology"}
+FILES = {"long": "script.txt", "short": "short.txt"}
 STATES = {"START", "RUNNING", "DONE", "ERROR", "FIX", "FIX ALL"}
 
 
@@ -119,6 +125,23 @@ def has_text(ch, r):
     return bool(t["long"] or t["short"]) and "(old " not in r.get("B", "")
 
 
+def local_dir(ch, sid):
+    """Script folder of sheet ID S032 / S37 -> scripts/032_*; None if missing or ambiguous."""
+    n = re.sub(r"\D", "", sid or "")
+    if not n:
+        return None
+    hits = [d for d in (Path(__file__).parent / FOLDERS[ch] / "scripts").glob(f"{int(n):03d}_*") if d.is_dir()]
+    return hits[0] if len(hits) == 1 else None
+
+
+def save_local(ch, sid, kind, text):
+    """Keep the local file equal to the sheet's final text (library.py / logs / later runs read the folders)."""
+    d = local_dir(ch, sid)
+    if d and text.strip():
+        (d / FILES[kind]).write_text(text.strip() + "\n", encoding="utf-8")
+        return d / FILES[kind]
+
+
 def add_fix_all(ch):
     c = CHANNELS[ch]
     col = ord(c["check"]) - ord("A")
@@ -162,6 +185,7 @@ def selftest():
     assert "ఈ వీడియోలో మనం అసలు" in overlap(a, [b])["S2"]
     sk = skel(" ".join(f"వాక్యం{i} ఇది." for i in range(20)) + " మరి ఎందుకు? అంతే.", head=2, tail=1)
     assert len(sk) == 4 and sk[-1] == "అంతే." and "మరి ఎందుకు?" in sk, sk
+    assert local_dir("health", "") is None and local_dir("health", "S999") is None
     print("selftest ok")
 
 
@@ -209,13 +233,13 @@ def main(a):
         others = [{"id": r["A"], **final_text(ch, r)} for r in all_r if r["row"] != row and has_text(ch, r)]
         return print(json.dumps(overlap({"id": me["A"], **final_text(ch, me)}, others), ensure_ascii=False, indent=1))
     if cmd == "skeleton":
-        row = int(a[2])
+        targets = {int(x) for x in a[2:]}
         out = []
         for r in rows(ch):
             if not has_text(ch, r):
                 continue
             t = final_text(ch, r)
-            full = r["row"] == row
+            full = r["row"] in targets
             out.append({"row": r["row"], "id": r["A"], "topic": r["B"], "full_text": full,
                         "long": t["long"] if full else skel(t["long"]),
                         "short": t["short"] if full else skel(t["short"], 1, 2)})
@@ -227,10 +251,23 @@ def main(a):
         row, kind = int(a[2]), a[3]
         col = c[f"{kind}_user"]
         assert kind in ("long", "short") and col, f"{ch} has no {kind}_user column"
+        fixed = Path(a[4]).read_text(encoding="utf-8").strip()
         data = [{"range": f"{c['tab']}!{k}{row}", "values": [[v]]} for k, v in
-                {col: Path(a[4]).read_text(encoding="utf-8").strip(),
-                 c["result"]: Path(a[5]).read_text(encoding="utf-8").strip(), c["check"]: "DONE"}.items()]
-        return api().values().batchUpdate(spreadsheetId=SID, body={"valueInputOption": "RAW", "data": data}).execute()
+                {col: fixed, c["result"]: Path(a[5]).read_text(encoding="utf-8").strip(), c["check"]: "DONE"}.items()]
+        api().values().batchUpdate(spreadsheetId=SID, body={"valueInputOption": "RAW", "data": data}).execute()
+        sid = api().values().get(spreadsheetId=SID, range=f"{c['tab']}!A{row}").execute().get("values", [[""]])[0][0]
+        return print("local:", save_local(ch, sid, kind, fixed) or "no folder for " + sid)
+    if cmd == "sync":
+        for r in rows(ch):
+            if has_text(ch, r):
+                t = final_text(ch, r)
+                done = [save_local(ch, r["A"], k, t[k]) for k in FILES if t[k]]
+                print(r["A"], "->", [x.name for x in done if x] or "no folder")
+        return
+    if cmd == "stuck":
+        busy = ("START", "RUNNING")
+        return print(json.dumps([{"row": r["row"], "run": r[c["run"]] in busy, "check": r[c["check"]] in busy}
+                                 for r in rows(ch) if r[c["run"]] in busy or r[c["check"]] in busy]))
     print(__doc__)
 
 

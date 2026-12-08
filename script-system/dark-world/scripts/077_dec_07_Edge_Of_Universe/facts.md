@@ -1,0 +1,22 @@
+# Facts: Does the Universe Have an Edge
+| # | Claim | Source URL(s) | Confidence |
+|---|---|---|---|
+| 1 | The universe is about 13.8 billion years old, from Planck data. | https://science.nasa.gov/universe/overview/; https://www.esa.int/Science_Exploration/Space_Science/Planck/Planck_reveals_an_almost_perfect_Universe | high |
+| 2 | The observable universe is the region whose light has had time to reach us. | https://en.wikipedia.org/wiki/Observable_universe; https://science.nasa.gov/universe/ | high |
+| 3 | Its radius is about 46.5 billion light-years. | https://en.wikipedia.org/wiki/Observable_universe; https://www.pbs.org/wgbh/nova/article/how-large-is-the-observable-universe | high |
+| 4 | A 2016 recalculation (Halpern, Tomasello) gave a slightly smaller radius of ~45.3 billion light-years, so exact value depends on assumptions. | https://www.weforum.org/stories/2016/08/the-visible-universe-might-be-smaller-than-we-thought/; https://en.wikipedia.org/wiki/Observable_universe | medium |
+| 5 | TWIST: The radius is bigger than 13.8 billion light-years because space itself kept expanding while the light travelled. | https://en.wikipedia.org/wiki/Observable_universe; https://www.pbs.org/wgbh/nova/article/how-large-is-the-observable-universe | high |
+| 6 | Expansion means space stretches between galaxies; galaxies are not flying into pre-existing empty space. | https://science.nasa.gov/universe/expansion-of-the-universe/; https://en.wikipedia.org/wiki/Expansion_of_the_universe | high |
+| 7 | Hubble's 1929 work showed distant galaxies recede faster the farther they are. | https://en.wikipedia.org/wiki/Hubble%27s_law; https://science.nasa.gov/mission/hubble/ | high |
+| 8 | The cosmic microwave background (CMB) is the oldest light, released about 380,000 years after the Big Bang. | https://science.nasa.gov/universe/cosmic-microwave-background/; https://en.wikipedia.org/wiki/Cosmic_microwave_background | high |
+| 9 | The CMB is a nearly uniform 2.725 K glow in every direction. | https://en.wikipedia.org/wiki/Cosmic_microwave_background; https://science.nasa.gov/universe/cosmic-microwave-background/ | high |
+| 10 | The CMB shows no sign of a boundary or centre; the sky looks the same in all directions apart from tiny ripples. | https://www.esa.int/Science_Exploration/Space_Science/Planck/Planck_reveals_an_almost_perfect_Universe; https://en.wikipedia.org/wiki/Cosmic_microwave_background | high |
+| 11 | Planck and other data show space is flat to within about 0.25 percent. | https://bigthink.com/starts-with-a-bang/universe-infinite/; https://en.wikipedia.org/wiki/Shape_of_the_universe | medium |
+| 12 | A flat universe is consistent with being infinite, but does not prove it. | https://en.wikipedia.org/wiki/Shape_of_the_universe; https://science.nasa.gov/universe/overview/ | high |
+| 13 | SIDE A: Many cosmologists say the whole universe is likely infinite or far larger than the observable part. SIDE B: Others say it could be finite, e.g. a tiny positive curvature or a 3-torus shape. | https://en.wikipedia.org/wiki/Shape_of_the_universe; https://bigthink.com/starts-with-a-bang/universe-infinite/ | medium |
+| 14 | Balloon analogy: dots drawn on a balloon move apart as it inflates; the surface has no edge and no centre. | https://science.nasa.gov/universe/expansion-of-the-universe/; https://en.wikipedia.org/wiki/Expansion_of_the_universe | high |
+| 15 | The balloon analogy fails if taken literally; the universe need not sit inside anything. | https://en.wikipedia.org/wiki/Expansion_of_the_universe; https://en.wikipedia.org/wiki/Shape_of_the_universe | medium |
+| 16 | UNPROVEN: Whether space is infinite or finite is unknown; we only see the observable part. | https://en.wikipedia.org/wiki/Shape_of_the_universe; https://science.nasa.gov/universe/overview/ | high |
+| 17 | The observable edge is not a wall; it is a horizon that moves outward as light keeps arriving. | https://en.wikipedia.org/wiki/Observable_universe; https://en.wikipedia.org/wiki/Cosmological_horizon | medium |
+| 18 | Because of accelerating expansion (dark energy), galaxies beyond a limit will never be reachable by us. | https://science.nasa.gov/universe/dark-energy/; https://en.wikipedia.org/wiki/Cosmological_horizon | high |
+| 19 | Visual: the CMB map is a mottled egg-shaped image of tiny hot and cold spots, a baby picture of the cosmos. | https://www.esa.int/Science_Exploration/Space_Science/Planck/Planck_reveals_an_almost_perfect_Universe; https://science.nasa.gov/universe/cosmic-microwave-background/ | medium |

@@ -1,21 +1,22 @@
-# Facts - Time Travel శాస్త్రీయంగా సాధ్యమేనా? (Dark World row 25)
-
-| Claim | Source | Confidence |
-|---|---|---|
-| Special relativity (1905): moving clocks run slower relative to a stationary observer (time dilation). At 99.5% of light speed the factor is ~10x. | https://en.wikipedia.org/wiki/Time_dilation | high |
-| General relativity (1915): clocks in stronger gravity run slower (gravitational time dilation). | https://en.wikipedia.org/wiki/Gravitational_time_dilation | high |
-| Hafele-Keating 1971: caesium atomic clocks flown around the world on commercial airliners; east-flying clocks lost ~59 ns, west-flying gained ~273 ns vs ground clocks, matching relativity. | https://en.wikipedia.org/wiki/Hafele%E2%80%93Keating_experiment | high |
-| GPS satellite clocks gain ~45 microseconds/day (weaker gravity) and lose ~7 microseconds/day (speed): net ~38 microseconds/day fast; uncorrected, position error would grow ~10 km/day. | Ashby, Living Reviews in Relativity 2003, https://link.springer.com/article/10.12942/lrr-2003-1 | high |
-| NIST 2010: optical atomic clocks showed time runs faster when one clock is raised only ~33 cm. | https://www.nist.gov/news-events/news/2010/09/nist-pair-aluminum-atomic-clocks-reveal-einsteins-relativity-personal-scale | high |
-| Cosmic-ray muons live ~2.2 microseconds yet reach the ground in large numbers because of time dilation. | https://en.wikipedia.org/wiki/Muon#Muon_decay ; https://www.scientificamerican.com (muon time dilation) | high |
-| NASA Twins Study: Scott Kelly spent 340 days on the ISS (2015-16); relativity makes ISS astronauts age very slightly less (milliseconds). | https://www.nasa.gov/humans-in-space/twins-study/ | medium (ms figure approximate) |
-| Travel to the past: GR allows closed timelike curves in theory; traversable wormholes (Morris & Thorne 1988) need "exotic matter" with negative energy, never found in usable amounts. | https://en.wikipedia.org/wiki/Wormhole ; https://en.wikipedia.org/wiki/Closed_timelike_curve | high |
-| Grandfather paradox: going back and preventing your own birth is a logical contradiction. | https://en.wikipedia.org/wiki/Grandfather_paradox | high |
-| Hawking chronology protection conjecture (1992): laws of physics likely prevent time travel to the past. | https://en.wikipedia.org/wiki/Chronology_protection_conjecture | high |
-| Hawking held a party for time travellers on 28 June 2009 at Cambridge, sent invitations only afterwards; nobody came. | https://www.cam.ac.uk/research/news/stephen-hawkings-time-travellers-party (Univ. of Cambridge) ; https://en.wikipedia.org/wiki/Stephen_Hawking | high |
-
-| GPS satellites orbit at ~20,200 km altitude. | https://www.gps.gov/systems/gps/space/ | high |
-| NASA Twins Study: Scott Kelly in space, identical twin Mark Kelly stayed on Earth. | https://www.nasa.gov/humans-in-space/twins-study/ | high |
-| Morris, Thorne & Yurtsever 1988 (Phys. Rev. Lett.): a traversable wormhole could in principle be turned into a time machine. | https://en.wikipedia.org/wiki/Wormhole#Time_travel | high |
-
-Status: going to the future = proven physics (tiny amounts). Going to the past = no evidence, unproven theory only.
+# Facts: Is time travel scientifically possible
+| # | Claim | Source URL(s) | Confidence |
+|---|---|---|---|
+| 1 | Special relativity says a fast-moving clock runs slow relative to a stationary one (time dilation), so forward time travel is real. | https://en.wikipedia.org/wiki/Time_travel; https://www.britannica.com/science/time-dilation | high |
+| 2 | Example: a ship at 99.995% of light speed for 500 years out and back would age its traveller ~10 years while Earth ages 1,000. | https://en.wikipedia.org/wiki/Time_travel; https://www.britannica.com/science/time-dilation | medium |
+| 3 | GPS satellite clocks are corrected by net ~38 microseconds per day: ~7 us slower from special relativity, ~45 us faster from general relativity. | https://www.astronomy.ohio-state.edu/pogge.1/Ast162/Unit5/gps.html; https://www.discovermagazine.com/the-sciences/like-gps-thank-relativity | high |
+| 4 | Without correction, GPS positions would drift by kilometres per day (38 us is 38,000 ns, while GPS needs nanosecond accuracy). | https://www.astronomy.ohio-state.edu/pogge.1/Ast162/Unit5/gps.html; https://www.discovermagazine.com/the-sciences/like-gps-thank-relativity | medium |
+| 5 | Hafele-Keating (1971) flew four caesium clocks around the world on airliners: clocks lost 59 ns eastward and gained 273 ns westward. | https://en.wikipedia.org/wiki/Hafele%E2%80%93Keating_experiment; https://www.cnmoc.usff.navy.mil/Portals/49/Hafele-Keating%20Anniversary.pdf | high |
+| 6 | The experiment cost only about $8,000 from the Office of Naval Research and was published in Science in 1972. | https://www.cnmoc.usff.navy.mil/Portals/49/Hafele-Keating%20Anniversary.pdf; https://en.wikipedia.org/wiki/Hafele%E2%80%93Keating_experiment | medium |
+| 7 | Cosmonaut Sergei Krikalev spent 803 days in space and ended up about 0.02 seconds "younger" than people on Earth. | https://en.wikipedia.org/wiki/Sergei_Krikalev; https://www.nasa.gov/people/sergei-krikalev/ | medium |
+| 8 | TWIST: The only real time travellers so far are astronauts, and they have jumped only fractions of a second into the future. | https://en.wikipedia.org/wiki/Sergei_Krikalev; https://en.wikipedia.org/wiki/Time_travel | medium |
+| 9 | Kip Thorne and colleagues showed a traversable wormhole could in theory act as a time machine if one end is moved fast or put deep in gravity. | https://en.wikipedia.org/wiki/Time_travel; https://en.wikipedia.org/wiki/Wormhole | high |
+| 10 | A wormhole time machine would need exotic matter with negative energy and could only go back to when the machine was built. | https://en.wikipedia.org/wiki/Time_travel; https://en.wikipedia.org/wiki/Wormhole | high |
+| 11 | UNPROVEN: No wormhole or exotic matter in usable quantity has ever been observed. | https://en.wikipedia.org/wiki/Wormhole; https://en.wikipedia.org/wiki/Exotic_matter | medium |
+| 12 | General relativity allows closed timelike curves in some solutions, e.g. Godel's rotating universe, which does not match our expanding universe. | https://en.wikipedia.org/wiki/Time_travel; https://en.wikipedia.org/wiki/G%C3%B6del_metric | high |
+| 13 | The grandfather paradox: going back and preventing your grandparents meeting makes a logical contradiction. | https://en.wikipedia.org/wiki/Time_travel; https://plato.stanford.edu/entries/time-travel-phys/ | high |
+| 14 | Novikov's self-consistency principle says past events can't be changed, only loop consistently. | https://en.wikipedia.org/wiki/Time_travel; https://plato.stanford.edu/entries/time-travel-phys/ | high |
+| 15 | SIDE A: Hawking's 1992 chronology protection conjecture says physics prevents time machines. SIDE B: Others say a full quantum gravity theory is needed, and it is unproven. | https://en.wikipedia.org/wiki/Chronology_protection_conjecture; https://plato.stanford.edu/entries/time-travel-phys/ | high |
+| 16 | UNPROVEN: Chronology protection has not been proven; observing a closed timelike curve would disprove it. | https://en.wikipedia.org/wiki/Chronology_protection_conjecture | high |
+| 17 | Hawking held a party for time travellers on 28 June 2009 at Gonville and Caius College, Cambridge, and sent invitations only afterwards; nobody came. | https://en.wikipedia.org/wiki/Hawking%27s_time_traveller_party; https://www.atlasobscura.com/articles/stephen-hawking-time-travelers-party | high |
+| 18 | Hawking called the empty party "experimental evidence that time travel is not possible." | https://en.wikipedia.org/wiki/Hawking%27s_time_traveller_party; https://www.discovermagazine.com/the-sciences/stephen-hawkings-time-travel-party-did-it-happen-how-would-we-know | medium |
+| 19 | Visual: balloons, champagne and nibbles waiting in an empty room, with an invitation giving exact coordinates in space and time. | https://en.wikipedia.org/wiki/Hawking%27s_time_traveller_party; https://www.atlasobscura.com/articles/stephen-hawking-time-travelers-party | medium |

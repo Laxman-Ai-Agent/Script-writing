@@ -1,0 +1,23 @@
+# Facts: Is reality created by our brain
+| # | Claim | Source URL(s) | Confidence |
+|---|---|---|---|
+| 1 | Predictive processing says the brain constantly builds a model and predicts incoming signals; predictions flow down, prediction errors flow up. | https://en.wikipedia.org/wiki/Predictive_coding; https://www.nature.com/articles/nrn2787 | high |
+| 2 | Helmholtz proposed "unconscious inference" in 1860: the brain fills in missing visual information. | https://en.wikipedia.org/wiki/Predictive_coding; https://plato.stanford.edu/entries/hermann-helmholtz/ | high |
+| 3 | Neuroscientist Anil Seth calls perception a "controlled hallucination" guided by sensory input. | https://en.wikipedia.org/wiki/Anil_Seth; https://www.ted.com/talks/anil_seth_your_brain_hallucinates_your_conscious_reality | medium |
+| 4 | The retina's blind spot (optic disc) has no photoreceptors, yet we never see a hole because the brain fills it in. | https://en.wikipedia.org/wiki/Blind_spot_(vision); https://www.britannica.com/science/blind-spot-vision | high |
+| 5 | The blind spot is about 7.5 degrees high and 5.5 degrees wide, roughly 12-15 degrees to the side of the gaze. | https://en.wikipedia.org/wiki/Blind_spot_(vision) | medium |
+| 6 | Change blindness: people often fail to notice large visual changes when attention is elsewhere. | https://en.wikipedia.org/wiki/Change_blindness; https://www.britannica.com/science/change-blindness | high |
+| 7 | Simons and Chabris (1999) "Gorillas in our midst" showed inattentional blindness for a person in a gorilla suit. | https://en.wikipedia.org/wiki/Change_blindness; https://en.wikipedia.org/wiki/The_Invisible_Gorilla | high |
+| 8 | In February 2015 "The Dress" went viral (~26-27 Feb 2015). | https://en.wikipedia.org/wiki/The_dress; https://www.wired.com/2015/02/science-of-the-dress/ | high |
+| 9 | A 1,400-person Current Biology study found 57% saw blue-black, 30% white-gold, 11% blue-brown. | https://en.wikipedia.org/wiki/The_dress; https://www.cell.com/current-biology/fulltext/S0960-9822(15)00540-3 | medium |
+| 10 | Explanation: brains guess the colour of the light and discount it (blue light vs yellow light), giving different answers. | https://en.wikipedia.org/wiki/The_dress; https://www.wired.com/2015/02/science-of-the-dress/ | high |
+| 11 | TWIST: Early risers were more likely to see white-gold, night owls blue-black (Wallisch, 2017). | https://en.wikipedia.org/wiki/The_dress; https://jov.arvojournals.org/article.aspx?articleid=2599036 | medium |
+| 12 | Colour is not a property of light itself: light has only wavelengths, and the brain builds colour from cone signals. | https://www.britannica.com/science/color-vision; https://en.wikipedia.org/wiki/Color_vision | medium |
+| 13 | Flash-lag illusion: a flash beside a moving object appears to lag behind it, suggesting neural delays. | https://en.wikipedia.org/wiki/Flash_lag_illusion; https://www.scholarpedia.org/article/Flash-lag_effect | high |
+| 14 | SIDE A: The brain predicts a moving object's position to cancel delay (motion extrapolation). SIDE B: Eagleman and Sejnowski (2000) argued for postdiction using the following ~80 ms. | https://en.wikipedia.org/wiki/Flash_lag_illusion | high |
+| 15 | UNPROVEN: There is no scientific consensus on the cause of the flash-lag illusion. | https://en.wikipedia.org/wiki/Flash_lag_illusion | high |
+| 16 | The ~80-100 ms visual delay is a commonly cited estimate, not a single measured constant; postdiction window is ~80 ms. | https://en.wikipedia.org/wiki/Flash_lag_illusion; https://www.scholarpedia.org/article/Flash-lag_effect | low |
+| 17 | Donald Hoffman's interface theory says evolution favours fitness payoffs, not truth, so perception is like desktop icons hiding the real code. | https://en.wikipedia.org/wiki/Donald_D._Hoffman; https://www.ted.com/talks/donald_hoffman_do_we_see_reality_as_it_is | high |
+| 18 | SIDE A: Hoffman (2019 book The Case Against Reality) argues we never see reality as it is. SIDE B: Many vision scientists argue perception is tuned to reality well enough to survive, so accurate representations are common. | https://en.wikipedia.org/wiki/Donald_D._Hoffman; https://plato.stanford.edu/entries/perception-problem/ | medium |
+| 19 | UNPROVEN: Hoffman's claim that spacetime is not fundamental is a theoretical proposal, not an experimentally confirmed result. | https://en.wikipedia.org/wiki/Donald_D._Hoffman | medium |
+| 20 | Visual: staring at a dress photo, half the room sees gold and the other half sees blue. | https://en.wikipedia.org/wiki/The_dress; https://www.wired.com/2015/02/science-of-the-dress/ | high |

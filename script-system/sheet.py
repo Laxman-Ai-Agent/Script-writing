@@ -10,8 +10,8 @@ The script only writes the AI columns (long/short), RUN, TEMPLATES CHECK and CHE
 User columns (*-UPDATED) are never written. Status values: START / RUNNING / DONE / ERROR.
 
 Usage:  python sheet.py <health|dark|zumba> <command> ...
-  pending                                 rows with RUN=START or CHECK=START (JSON)
-  status <row> run|check RUNNING|DONE|ERROR
+  pending                                 rows with RUN=START/RUNNING or CHECK=START (JSON)
+  status <row[,row...]> run|check RUNNING|DONE|ERROR   (several rows = one sheet write)
   write <row> <short.txt>                 zumba: short, RUN=DONE
   write <row> <long.txt> <short.txt>      health: long + short, RUN=DONE
   texts                                   final text per row (user edit if present, else AI) as JSON
@@ -205,16 +205,17 @@ def main(a):
             rep = r[c["result"]].startswith("REPEATED")
             e = {"row": r["row"], "id": r["A"], "topic": r["B"], "extra": r["C"],
                  "result": r[c["result"]],  # current TEMPLATES CHECK text: what a FIX / re-check must address
-                 "run": r[c["run"]] == "START", "check": r[c["check"]] == "START",
+                 "run": r[c["run"]] in ("START", "RUNNING"), "check": r[c["check"]] == "START",  # RUN RUNNING: set by watcher before the run
                  "fix": r[c["check"]] == "FIX" or (fix_all and rep and r[c["check"]] != "RUNNING"),
                  "trigger": r[c["check"]] == "FIX ALL"}  # trigger rows that are not REPEATED: just set CHECK=DONE
             if e["run"] or e["check"] or e["fix"] or e["trigger"]:
                 p.append(e)
         return print(json.dumps(p, ensure_ascii=False, indent=1))
     if cmd == "status":
-        row, kind, state = int(a[2]), a[3], a[4]
+        rows_, kind, state = [int(x) for x in a[2].split(",")], a[3], a[4]
         assert kind in ("run", "check") and state in STATES
-        return put(ch, row, {c[kind]: state})
+        return api().values().batchUpdate(spreadsheetId=SID, body={"valueInputOption": "RAW", "data": [
+            u for r in rows_ for u in updates(ch, r, {c[kind]: state})]}).execute()
     if cmd == "write":
         row, files = int(a[2]), [Path(f).read_text(encoding="utf-8").strip() for f in a[3:]]
         if c["long"]:

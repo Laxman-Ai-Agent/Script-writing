@@ -1,0 +1,29 @@
+# Facts: Strangest climate changes in Earth's history
+| # | Claim | Source URL(s) | Confidence |
+|---|---|---|---|
+| 1 | The Great Oxidation Event began roughly 2.46-2.43 billion years ago, when free oxygen first built up in the air and shallow seas. | https://en.wikipedia.org/wiki/Great_Oxidation_Event; https://pmc.ncbi.nlm.nih.gov/articles/PMC5677351 | high |
+| 2 | Cyanobacteria making oxygen by photosynthesis are inferred to be the cause. | https://en.wikipedia.org/wiki/Great_Oxidation_Event | high |
+| 3 | Before the event, atmospheric oxygen was only about 0.001% of the modern level. | https://en.wikipedia.org/wiki/Great_Oxidation_Event | medium |
+| 4 | Oxygen reacted with dissolved iron in the sea and settled as banded iron formations, the rust-red layered rock we mine today. | https://en.wikipedia.org/wiki/Great_Oxidation_Event | high |
+| 5 | TWIST: Oxygen likely destroyed atmospheric methane, a strong greenhouse gas, and this cooling is proposed to have triggered the Huronian glaciation (~2.45-2.22 billion years ago). | https://en.wikipedia.org/wiki/Great_Oxidation_Event; https://knowledge.uchicago.edu/record/10994/files/sciadv.1600983.pdf | medium |
+| 6 | Oxygen was toxic to most early anaerobic life, so it may have wiped out many organisms (hard to confirm from fossils). | https://en.wikipedia.org/wiki/Great_Oxidation_Event | medium |
+| 7 | The Cryogenian Snowball Earth glaciations ran roughly 720-635 million years ago: Sturtian (~717-660 Mya) and Marinoan (~650-635 Mya). | https://en.wikipedia.org/wiki/Snowball_Earth; https://pmc.ncbi.nlm.nih.gov/articles/PMC5677351 | high |
+| 8 | Evidence includes glacial deposits at tropical latitudes, paleomagnetic data, and cap carbonates over glacial layers. | https://en.wikipedia.org/wiki/Snowball_Earth | high |
+| 9 | Ice-albedo feedback (Budyko, 1960s) explains how Earth could freeze into a runaway cold state. | https://en.wikipedia.org/wiki/Snowball_Earth | high |
+| 10 | Kirschvink proposed volcanic CO2 built up over millions of years until the ultra-greenhouse melted the ice; he coined "snowball Earth" in 1992. | https://en.wikipedia.org/wiki/Snowball_Earth | high |
+| 11 | SIDE A: Hoffman and Kirschvink argue the oceans froze nearly completely (Hoffman's 1998 Science paper on Namibian rocks). SIDE B: "Slushball" critics argue an open or thin-ice equatorial belt kept the water cycle going. | https://en.wikipedia.org/wiki/Snowball_Earth | high |
+| 12 | The Permian-Triassic extinction ~251.9 million years ago killed about 81% of marine species and ~70% of land vertebrate species. | https://en.wikipedia.org/wiki/Permian%E2%80%93Triassic_extinction_event | high |
+| 13 | Siberian Traps flood basalt eruptions released CO2 and SO2, with warming of about 8 C and CO2 rising from ~400 ppm to ~2,500 ppm. | https://en.wikipedia.org/wiki/Permian%E2%80%93Triassic_extinction_event | medium |
+| 14 | The PETM, ~56 million years ago, warmed Earth about 5-8 C (some estimates 3-6 C) over a ~200,000-year event. | https://en.wikipedia.org/wiki/Paleocene%E2%80%93Eocene_Thermal_Maximum; https://pmc.ncbi.nlm.nih.gov/articles/PMC5677351 | high |
+| 15 | PETM carbon release is estimated at 2,000-7,000 gigatons; ocean pH fell about 0.46; the source (volcanic vs methane hydrates) is still debated. | https://en.wikipedia.org/wiki/Paleocene%E2%80%93Eocene_Thermal_Maximum | medium |
+| 16 | TWIST: PETM carbon entered at roughly 0.3-1.7 Gt per year, far slower than today's rate of over 10 Gt per year. | https://en.wikipedia.org/wiki/Paleocene%E2%80%93Eocene_Thermal_Maximum | medium |
+| 17 | The Younger Dryas was a sudden cold snap starting ~12,900 years ago, interrupting the warming after the last ice age. | https://en.wikipedia.org/wiki/Younger_Dryas; https://cp.copernicus.org/articles/14/969/2018/ | high |
+| 18 | SIDE A: Broecker and others say meltwater from Lake Agassiz disrupted Atlantic circulation. SIDE B: Firestone and others (2007) say a comet or asteroid impact caused it. | https://cp.copernicus.org/articles/14/969/2018/; https://en.wikipedia.org/wiki/Younger_Dryas_impact_hypothesis | high |
+| 19 | UNPROVEN: The Younger Dryas impact signatures (e.g. Greenland nanodiamonds) have not been independently corroborated; a Laacher See volcano trigger has also been proposed. | https://en.wikipedia.org/wiki/Younger_Dryas_impact_hypothesis; https://cp.copernicus.org/articles/14/969/2018/ | medium |
+| 20 | The Little Ice Age is dated roughly 1300-1850 (start dates debated), with Northern Hemisphere cooling of less than 1 C. | https://en.wikipedia.org/wiki/Little_Ice_Age; https://www.ipcc.ch/report/ar6/wg1/ | medium |
+| 21 | Proposed Little Ice Age causes include low solar output, volcanic eruptions, ocean circulation changes and population collapse; no single cause is agreed. | https://en.wikipedia.org/wiki/Little_Ice_Age | high |
+| 22 | The River Thames froze enough for frost fairs; the first was in 1608 and the last in 1814. | https://en.wikipedia.org/wiki/Little_Ice_Age; https://en.wikipedia.org/wiki/Frost_fair | high |
+| 23 | Mount Tambora erupted on 10 April 1815, a VEI-7 event, the most recent confirmed VEI-7. | https://en.wikipedia.org/wiki/Year_Without_a_Summer; https://volcano.si.edu/volcano.cfm?vn=264040 | high |
+| 24 | The 1816 "Year Without a Summer" cooled global average temperature by about 0.4-0.7 C. | https://en.wikipedia.org/wiki/Year_Without_a_Summer; https://www.britannica.com/event/year-without-a-summer | medium |
+| 25 | Snow fell in June 1816 in New York and Maine; Europe had its worst famine of the century. | https://en.wikipedia.org/wiki/Year_Without_a_Summer; https://www.britannica.com/event/year-without-a-summer | high |
+| 26 | Cold, wet weather kept Mary Shelley indoors in Switzerland in 1816, where she began writing Frankenstein. | https://en.wikipedia.org/wiki/Year_Without_a_Summer; https://www.britannica.com/event/year-without-a-summer | high |

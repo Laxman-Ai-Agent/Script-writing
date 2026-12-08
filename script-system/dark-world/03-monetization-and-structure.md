@@ -58,13 +58,13 @@ Only for The Dark World. Other channels never use these files.
 3. **Doubt device:** `ఇప్పుడు మీకు ఒక డౌట్ రావచ్చు, ... అని.` → `ఉంది, కానీ ఇక్కడే ...`.
 4. **Twist / Unknown fact:** source తో (`ఇక్కడ ఇంకొక ఇంట్రెస్టింగ్ విషయం ఏంటంటే` / `ఇక్కడే ఈ స్టోరీలో ఒక పెద్ద ట్విస్ట్ ఉంది` — `06` ప్రకారం ఒక్కసారి).
 5. **Numbered list (అవసరమైతే):** `కారణం నెంబర్ వన్ ...`, `థియరీ నెంబర్ టూ ...` — ముందు setup line, రుజువు కాని theory ని fact లాగా చెప్పకూడదు (3.2).
-6. **Two sides (వివాదం ఉంటే):** Module 1.2.
+6. **Two sides (వివాదం ఉంటే) + సొంత అభిప్రాయం:** Module 1.2.
 7. **Open loop payoff:** `మొదట్లో ... చెప్తాను అన్నాను గుర్తుందా?` భావం.
 8. **Ending (5.0c).**
 
 **5.0c Ending (LONG — Surya):**
 - **Mid-Video Subscribe Rule:** 2-5 నిమిషాల script లో మధ్యలో subscribe అడగకూడదు; 6-7 నిమిషాలు అయితే దశ 2 తర్వాత ఒక 3 సెకన్ల line మాత్రమే.
-- recap opener `ఇప్పుడు మనం మొత్తం స్టోరీ చూద్దాం` భావం (wording మారుస్తూ) + 2-3 `ఒకప్పుడు ..., ఇప్పుడు ...` / ముఖ్య మలుపుల lines → hook image కి callback (సరిపోతే) → 1 lesson line (1.2) → రెండు options తో debate ప్రశ్న + `కామెంట్ లో చెప్పండి` → ఒకే CTA వాక్యం: Like, Share, Subscribe (`నా explanation నచ్చితే ...` భావం). Ongoing news అయితే `కొత్త అప్డేట్స్ వస్తే మళ్ళీ చెప్తాను` భావం. CTA, ప్రశ్న wording ప్రతి video కి కొత్తగా; bell line, `థాంక్యూ` వద్దు.
+- recap opener `ఇప్పుడు మనం మొత్తం స్టోరీ చూద్దాం` భావం (wording మారుస్తూ) + 2-3 `ఒకప్పుడు ..., ఇప్పుడు ...` / ముఖ్య మలుపుల lines → hook image కి callback (సరిపోతే) → 1 lesson line (1.2) → సొంత అభిప్రాయం, తప్పనిసరి, పొడవు content బట్టి (1.2) → రెండు options తో debate ప్రశ్న + `కామెంట్ లో చెప్పండి` → ఒకే CTA వాక్యం: Like, Share, Subscribe (`నా explanation నచ్చితే ...` భావం). Ongoing news అయితే `కొత్త అప్డేట్స్ వస్తే మళ్ళీ చెప్తాను` భావం. CTA, ప్రశ్న wording ప్రతి video కి కొత్తగా; bell line, `థాంక్యూ` వద్దు.
 
 ### 5.1 Retention & Visual-Anchor Rules
 - **Bridge:** ప్రతి 60-90 సెకన్లకు తర్వాతి దశలోకి కలిపే చిన్న వాక్యం — ఎక్కువసార్లు సమాచారంతోనే; కృత్రిమ suspense వద్దు.

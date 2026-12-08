@@ -1,0 +1,25 @@
+# Facts: How the Easter Island Moai were moved
+| # | Claim | Source URL(s) | Confidence |
+|---|---|---|---|
+| 1 | More than 900 moai are known on Easter Island (Rapa Nui, Chile), carved by the Rapa Nui between about 1250 and 1500 CE. | https://en.wikipedia.org/wiki/Moai; https://www.smithsonianmag.com/smart-news/did-easter-islands-mysterious-moai-statues-waddle-to-their-final-locations-heres-what-that-may-have-looked-like-180987569/ | high |
+| 2 | Average moai is about 4 m tall and about 12.5 tonnes. | https://en.wikipedia.org/wiki/Moai | high |
+| 3 | The tallest erected moai, Paro, is almost 10 m and 82 tonnes; the heaviest erected, at Ahu Tongariki, is about 86 tonnes. | https://en.wikipedia.org/wiki/Moai | medium |
+| 4 | All but 53 of the 900+ moai were carved from tuff at the Rano Raraku quarry, where nearly half still stand. | https://en.wikipedia.org/wiki/Moai; https://en.wikipedia.org/wiki/Rano_Raraku | high |
+| 5 | Rano Raraku supplied stone for roughly 95 percent of the moai over about 500 years. | https://en.wikipedia.org/wiki/Rano_Raraku | medium |
+| 6 | The largest unfinished moai at the quarry is 21.6 m tall and about 270 tonnes. | https://en.wikipedia.org/wiki/Rano_Raraku | medium |
+| 7 | Some moai were abandoned after carvers hit hard rock inclusions. | https://en.wikipedia.org/wiki/Rano_Raraku | medium |
+| 8 | Red topknots (pukao) were carved from red scoria quarried at Puna Pau. | https://en.wikipedia.org/wiki/Moai | high |
+| 9 | Eye sockets held coral eyes with obsidian or red scoria pupils, discovered in 1979 by Sergio Rapu Haoa's team. | https://en.wikipedia.org/wiki/Moai | high |
+| 10 | Old theories: log rollers would need 50-150 people; dragging a prone moai on a sledge would need about 1,500 people for the largest. | https://en.wikipedia.org/wiki/Moai | medium |
+| 11 | In 1999 Jo Anne Van Tilburg's team used 60 people to move a 9-tonne replica on rollers. | https://en.wikipedia.org/wiki/Moai | medium |
+| 12 | SIDE A: Carl Lipo and Terry Hunt say the moai "walked": upright statues were rocked side to side with ropes. | https://en.wikipedia.org/wiki/Moai; https://www.scientificamerican.com/article/easter-island-statues-might-have-been-walked-out-of-quarry | high |
+| 13 | In the 2012 experiment 18 people with three hemp ropes walked a 4.4-tonne replica 100 m in under an hour. | https://www.scientificamerican.com/article/easter-island-statues-might-have-been-walked-out-of-quarry; https://www.nature.com/articles/nature.2012.11613 | high |
+| 14 | A November 2025 study in Journal of Archaeological Science (Lipo and Hunt) analysed 962 moai, including 62 road statues, with 3D modelling and trials; it found as few as 15 people could do it with 20-30 m ropes. | https://www.livescience.com/archaeology/easter-island-statues-may-have-walked-thanks-to-pendulum-dynamics-and-with-as-few-as-15-people-study-finds; https://www.yahoo.com/news/articles/easter-island-statues-may-160025873.html | medium |
+| 15 | The road statues have D-shaped bases and lean forward, which the walking theory says helped them tilt and step. | https://www.livescience.com/archaeology/easter-island-statues-may-have-walked-thanks-to-pendulum-dynamics-and-with-as-few-as-15-people-study-finds; https://www.smithsonianmag.com/smart-news/did-easter-islands-mysterious-moai-statues-waddle-to-their-final-locations-heres-what-that-may-have-looked-like-180987569/ | low |
+| 16 | In the 2025 study, 51.6 percent of the analysed statues lay within 2 km of the quarry, read by the authors as moai that fell or failed in transit. | https://www.yahoo.com/news/articles/easter-island-statues-may-160025873.html; https://www.livescience.com/archaeology/easter-island-statues-may-have-walked-thanks-to-pendulum-dynamics-and-with-as-few-as-15-people-study-finds | low |
+| 17 | SIDE B: Jo Anne Van Tilburg (UCLA) called the 2012 walking test "a stunt and not an experiment". | https://www.yahoo.com/news/articles/easter-island-statues-may-160025873.html | medium |
+| 18 | TWIST: Many moai at the quarry are buried to their shoulders by soil, so the famous "heads" actually have full bodies underground, some with carved markings. | https://en.wikipedia.org/wiki/Moai | high |
+| 19 | The island was logged between 800-1200 CE and again before 1700, but the role of deforestation in moai moving is debated. | https://en.wikipedia.org/wiki/Moai | medium |
+| 20 | Moai were toppled after Roggeveen's 1722 arrival; none were left standing by 1868 apart from buried ones at the quarry. | https://en.wikipedia.org/wiki/Moai | high |
+| 21 | UNPROVEN: No one has proven how the moai were moved; walking is the leading hypothesis but critics offer no complete alternative, and the experiments used replicas. | https://en.wikipedia.org/wiki/Moai; https://www.yahoo.com/news/articles/easter-island-statues-may-160025873.html | medium |
+| 22 | Visual: grey-brown tuff faces with deep eye sockets, long noses and heavy brows, topped by red scoria hats. | https://en.wikipedia.org/wiki/Moai | medium |

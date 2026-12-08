@@ -1,0 +1,22 @@
+# Facts: What is under the Antarctic ice
+| # | Claim | Source URL(s) | Confidence |
+|---|---|---|---|
+| 1 | The Antarctic ice sheet holds about 27 million cubic km of ice, enough to raise global sea level by about 58 m if it all melted. | https://eprints.whiterose.ac.uk/224358/1/s41597-025-04672-y.pdf; https://www.nasa.gov/ | high |
+| 2 | The ice is up to about 4.8 km thick at its thickest, with an average near 1.9 km. | https://en.wikipedia.org/wiki/Antarctica; https://www.britannica.com/place/Antarctica | medium |
+| 3 | Antarctica holds about 90 percent of the world's ice. | https://www.britannica.com/place/Antarctica; https://nsidc.org/learn/parts-cryosphere/ice-sheets | high |
+| 4 | BedMachine Antarctica is a map of the bed under the ice, built from radar, mass conservation and ice-flow data. | https://svs.gsfc.nasa.gov/4773; https://sites.ps.uci.edu/morlighem/?p=401 | high |
+| 5 | BedMachine (2019) shows bed locations well below sea level, and its authors warn it is model output with errors where data are sparse. | https://epic2-clone.awi.de/50703/1/Morlighem_etal_2019_NatGeosc_BedMachine_published_s41561-019-0510-8.pdf; https://sites.ps.uci.edu/morlighem/?p=401 | medium |
+| 6 | Hundreds of lakes lie under the ice; counts range from about 140 to 675 depending on date and definition. | https://en.wikipedia.org/wiki/Antarctic_lakes; https://en.wikipedia.org/wiki/Subglacial_lake | medium |
+| 7 | Lake Vostok is the largest, over 250 km long, buried under about 4 km of ice near the Russian Vostok Station. | https://en.wikipedia.org/wiki/Lake_Vostok; https://www.britannica.com/place/Lake-Vostok | high |
+| 8 | Russian drilling reached the lake surface in 2012, after the lake had been sealed for possibly millions of years. | https://en.wikipedia.org/wiki/Lake_Vostok; https://www.britannica.com/place/Lake-Vostok | medium |
+| 9 | Lake Mercer, drilled by the SALSA project in January 2019, held living microbes, including bacteria, and tiny animals were also found at Subglacial Lake Whillans. | https://en.wikipedia.org/wiki/Subglacial_Lake_Mercer; https://www.nature.com/articles/s41586-021-03379-1 | medium |
+| 10 | The Gamburtsev Mountains, about the size of the Alps, are buried under the ice of East Antarctica and discovered by radar in 2001. | https://en.wikipedia.org/wiki/Gamburtsev_Mountain_Range; https://www.britannica.com/place/Gamburtsev-Mountains | medium |
+| 11 | TWIST: The Gamburtsev range has Alpine-style peaks and valleys, kept intact because the ice froze to them and protected them from erosion. | https://en.wikipedia.org/wiki/Gamburtsev_Mountain_Range; https://www.nature.com/articles/nature03165 | medium |
+| 12 | Fossils show Antarctica was once green; about 250 million years ago it was part of Gondwana with forests and reptiles. | https://en.wikipedia.org/wiki/Antarctica; https://www.britannica.com/place/Antarctica | high |
+| 13 | Fossil forests and leaf fossils from the Cretaceous have been found in Antarctica, from a time when it was far warmer. | https://en.wikipedia.org/wiki/Paleontology_in_Antarctica; https://www.britannica.com/place/Antarctica | medium |
+| 14 | Blood Falls is a stream of iron-rich salty water that oxidizes to a red color as it leaks from Taylor Glacier into Lake Bonney. | https://en.wikipedia.org/wiki/Blood_Falls; https://www.nasa.gov/ | high |
+| 15 | The source of Blood Falls is a salty brine from an ancient buried lake that has been cut off for possibly more than a million years, hosting microbes that live without light. | https://en.wikipedia.org/wiki/Blood_Falls; https://www.science.org/doi/10.1126/science.1166-1 | medium |
+| 16 | West Antarctica's bed lies below sea level in many places, which makes its ice more prone to melting from warm ocean water. | https://svs.gsfc.nasa.gov/4773; https://nsidc.org/learn/parts-cryosphere/ice-sheets | medium |
+| 17 | SIDE A: Some scientists say Antarctica's ice sheet could shed ice quickly if parts like Thwaites collapse. SIDE B: Others note the timing is uncertain and model-dependent. | https://www.nasa.gov/; https://en.wikipedia.org/wiki/Thwaites_Glacier | medium |
+| 18 | UNPROVEN: Whether life in subglacial lakes forms a distinct long-isolated ecosystem is still being studied. | https://en.wikipedia.org/wiki/Subglacial_lake; https://www.nature.com/articles/s41586-021-03379-1 | medium |
+| 19 | VISUAL: Under kilometers of ice lie dark lakes and mountain ranges that no human has seen, mapped only by radar. | https://svs.gsfc.nasa.gov/4773; https://en.wikipedia.org/wiki/Gamburtsev_Mountain_Range | low |

@@ -1,13 +1,22 @@
-# Rogue Planets - facts
-
-| Claim | Source | Confidence |
-|---|---|---|
-| Rogue / free-floating planets orbit no star; drift through the galaxy alone | https://www.planetary.org/articles/the-nancy-grace-roman-space-telescope-launch-what-to-expect | high |
-| Sumi et al. 2023 (MOA microlensing): co-author David Bennett (NASA Goddard) - galaxy may hold ~20x more rogue planets than stars, "trillions" | https://www.nasa.gov/missions/roman-space-telescope/new-study-reveals-nasas-roman-could-find-400-earth-mass-rogue-planets/ | medium (estimate) |
-| Other studies find far fewer (e.g. <0.25 rogue Jupiter-mass planets per star) - number not settled | https://arxiv.org/pdf/2507.08968 | high |
-| Formation 1: ejected from young planetary systems by gravity of other planets | NASA Roman pages (above) | high |
-| Formation 2: some form alone from collapsing gas/dust cloud like stars | https://eso.org/public/news/eso2516/ | medium |
-| Cha 1107-7626: rogue planet ~620 light-years away, 5-10 Jupiter masses; ESO VLT saw it accreting ~6 billion tonnes/second (record for a planet), peak Aug 2025; star-like magnetic accretion; published Oct 2025 ApJL | https://eso.org/public/news/eso2516/ , https://news.st-andrews.ac.uk/archive/six-billion-tonnes-a-second-rogue-planet-found-growing-at-record-rate/ | high |
-| Detection: gravitational microlensing - planet passes in front of a distant star, its gravity bends/magnifies the light briefly | https://arxiv.org/pdf/2407.06689 | high |
-| Nancy Grace Roman Space Telescope launched 2026 (Falcon Heavy, to Sun-Earth L2); expected to find hundreds of rogue planets, some as small as Mars | https://www.jpl.nasa.gov/news/nasas-dark-universe-seeking-nancy-grace-roman-space-telescope-launches , https://www.planetary.org/articles/the-nancy-grace-roman-space-telescope-launch | high |
-| Idea (Stevenson, Caltech, Nature 1999): Earth-size rogue planet with thick hydrogen atmosphere + internal radioactive heat could keep liquid water on surface - hypothesis, no proof | general knowledge (Nature 400, 32) | medium |
+# Facts: Rogue planets, planets that move without a star
+| # | Claim | Source URL(s) | Confidence |
+|---|---|---|---|
+| 1 | A rogue or free-floating planet is a planetary-mass object that orbits no star and drifts through the galaxy alone. | https://science.nasa.gov/universe/exoplanets/; https://en.wikipedia.org/wiki/Rogue_planet | high |
+| 2 | Route one: a planet born in a young system is flung out when close gravitational encounters with other planets or a passing star give it escape speed. | https://science.nasa.gov/universe/exoplanets/; https://en.wikipedia.org/wiki/Rogue_planet | high |
+| 3 | Route two: some form alone like tiny stars, by gas clouds collapsing, without ever having a parent star. | https://en.wikipedia.org/wiki/Rogue_planet; https://www.eso.org/public/news/eso2516/ | medium |
+| 4 | Models of our own Solar System's early history (Nice-type models) suggest a giant planet may have been ejected long ago. | https://en.wikipedia.org/wiki/Nice_model; https://en.wikipedia.org/wiki/Rogue_planet | medium |
+| 5 | Rogue planets give off almost no light, so astronomers find them by microlensing, where their gravity briefly bends and brightens a background star's light. | https://science.nasa.gov/mission/roman-space-telescope/; https://en.wikipedia.org/wiki/Gravitational_microlensing | high |
+| 6 | A microlensing event from a rogue planet lasts only hours to a couple of days, so it is never seen again. | https://science.nasa.gov/mission/roman-space-telescope/; https://en.wikipedia.org/wiki/Gravitational_microlensing | medium |
+| 7 | In 2020 a team using the OGLE survey reported a possible Earth-mass free-floating planet from a very short microlensing event. | https://en.wikipedia.org/wiki/OGLE-2016-BLG-1928; https://arxiv.org/abs/2009.12377 | medium |
+| 8 | NASA's Nancy Grace Roman Space Telescope is built to find free-floating planets in a large microlensing survey of the galactic bulge, expected to detect hundreds. | https://science.nasa.gov/mission/roman-space-telescope/; https://roman.gsfc.nasa.gov/ | medium |
+| 9 | UNPROVEN: Estimates of how many rogue planets exist range from billions to trillions in the Milky Way, and the true number is unknown. | https://science.nasa.gov/mission/roman-space-telescope/; https://en.wikipedia.org/wiki/Rogue_planet | medium |
+| 10 | In 2023 JWST images of the Orion Nebula, about 1,350 light-years away, were reported to show roughly 540 free-floating planetary-mass objects. | https://en.wikipedia.org/wiki/Jupiter-mass_binary_objects; https://arxiv.org/abs/2310.01231 | medium |
+| 11 | The Orion team also claimed about 40 pairs of these objects, called JuMBOs, orbiting each other with no star. | https://en.wikipedia.org/wiki/Jupiter-mass_binary_objects; https://arxiv.org/abs/2310.01231 | medium |
+| 12 | SIDE A: Pearson and McCaughrean (2023) say JuMBOs are real planetary-mass pairs. SIDE B: Luhman (2024) and others argue many are background stars or galaxies, and the pairs are not real. | https://en.wikipedia.org/wiki/Jupiter-mass_binary_objects; https://arxiv.org/abs/2310.01231 | medium |
+| 13 | Planets thrown out together as pairs is hard to explain, because ejection should usually tear the pair apart. | https://en.wikipedia.org/wiki/Jupiter-mass_binary_objects | medium |
+| 14 | Cha 1107-7626 is a free-floating planetary-mass object of about 5 to 10 Jupiter masses, about 620 light-years away in the Chamaeleon constellation. | https://www.eso.org/public/news/eso2516/; https://arxiv.org/abs/2510.01747 | high |
+| 15 | In 2025 it was seen swallowing material from its disk, a growth burst that peaked at about 6 billion tonnes per second, around eight times faster than months earlier. | https://www.eso.org/public/news/eso2516/; https://arxiv.org/abs/2510.01747 | high |
+| 16 | TWIST: During the burst, water vapour emission was detected in the disk for the first time around a planet-mass object, a sign the object may be forming like a star. | https://www.eso.org/public/news/eso2516/; https://arxiv.org/abs/2510.01747 | high |
+| 17 | UNPROVEN: Whether free-floating objects like this form like stars or were ejected is still debated. | https://www.eso.org/public/news/eso2516/; https://en.wikipedia.org/wiki/Rogue_planet | medium |
+| 18 | Without starlight a rogue planet is dark, but heat from its core, a thick atmosphere, or radioactive decay could in theory keep it warm. | https://en.wikipedia.org/wiki/Rogue_planet | low |
+| 19 | VISUAL: A rogue planet is a lightless world drifting in endless dark, with a young star's glow only a faint dot far away. | https://en.wikipedia.org/wiki/Rogue_planet | low |

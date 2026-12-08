@@ -1,6 +1,6 @@
 # The Dark World - Style DNA (Surya Explainer Style, 2026-12-05)
 Only for The Dark World. Other channels never use these files.
-Base style = Surya explainer (user, 2026-12-05: పాత style rules, పాత `sample_content.txt` reference తీసేసి ఇదే final). ఈ channel లో LONG video లో మాత్రమే Surya-style observation (1.2).
+Base style = Surya explainer (user, 2026-12-05: పాత style rules, పాత `sample_content.txt` reference తీసేసి ఇదే final). ఈ channel లో ప్రతి script (LONG + Short) లో narrator సొంత అభిప్రాయం తప్పనిసరి (1.2, user 2026-12-07).
 
 ## SYSTEM EXECUTION DIRECTIVE
 - ఈ folder (`script-system/dark-world/`) లోని ఐదు files లో ఉన్న ప్రతి నియమం కచ్చితమైన rule.
@@ -20,10 +20,11 @@ Base style = Surya explainer (user, 2026-12-05: పాత style rules, పాత
 - పాఠ్యపుస్తకం tone, గ్రాంథిక పదాలు వద్దు (`06`).
 - **Helpful Detail (2026-12-04):** పొడి వాక్యాన్ని కొంచెం విస్తరించి *ఎందుకు, ఎప్పుడు, ఎలా* friendly గా చెప్పాలి. అర్థం 100% అలాగే; facts `facts.md` నుండే. Hard → easy: `06` §7c; ఉదాహరణలు: `02` PART E.
 
-### 1.2 Narrator Observation Rule (Surya style, LONG video లో మాత్రమే)
-- Narrator సొంత తీర్పు / verdict ఇవ్వడు. బదులు: (1) రెండు అభిప్రాయాలు ఉన్న topic లో `ఒకవైపు ... అంటున్నారు, ఇంకోవైపు ... అంటున్నారు` అని రెండు వైపులు source తో; (2) చివర్లో 1 lesson / observation line — మొత్తం కథ నుంచి వచ్చే పెద్ద అర్థం (భావం: *"ముందు తరం కట్టిన పునాది మీద తర్వాతి తరం కొత్త ఇల్లు కట్టింది"*); (3) నిర్ణయం viewer కి: రెండు options తో debate ప్రశ్న (`మీకు ఏమనిపిస్తుంది? ... లేక ...?`).
-- `నా ఉద్దేశంలో`, `నాకు నచ్చేది` లాంటి verdict lines వద్దు. **Shorts లో observation line, రెండు వైపుల వాదన వద్దు** — debate ప్రశ్న మాత్రం comment prompt గా వాడొచ్చు.
-- జరగని సొంత అనుభవాలు, ఆధారం లేని claims వద్దు. Fact ముందు, observation తర్వాత — observation ని fact లాగా చెప్పకూడదు.
+### 1.2 Narrator Opinion Rule (ప్రతి script లో తప్పనిసరి — LONG + Short, user 2026-12-07)
+- **సొంత అభిప్రాయం తప్పనిసరి:** ప్రతి script లో narrator తన సొంత అభిప్రాయం స్పష్టంగా చెప్పాలి — `నాకు అనిపించేది ...`, `నా దృష్టిలో ...`, `నా అభిప్రాయం ఏంటంటే ...` (wording ప్రతి script కి మారుస్తూ). ఒక పక్షం తీసుకుని, ఎందుకో script లోని facts తో ఒక్క కారణం చెప్పాలి; మళ్ళీ "రెండూ కావచ్చు" అని తప్పించుకోకూడదు.
+- **LONG:** (1) వివాదం ఉన్న topic లో ముందు `ఒకవైపు ... అంటున్నారు, ఇంకోవైపు ... అంటున్నారు` అని రెండు వైపులు source తో; (2) చివర్లో 1 lesson line (భావం: *"ముందు తరం కట్టిన పునాది మీద తర్వాతి తరం కొత్త ఇల్లు కట్టింది"*); (3) వెంటనే సొంత అభిప్రాయం (పొడవు content బట్టి: simple topic కి 1-2 వాక్యాలు, వివాదం / లోతైన topic కి ఒక చిన్న paragraph; writer నిర్ణయం, user 2026-12-08); (4) తర్వాత viewer కి రెండు options తో debate ప్రశ్న (`మీకు ఏమనిపిస్తుంది? ... లేక ...?`).
+- **Short:** comment prompt కి ముందు సొంత అభిప్రాయం (content బట్టి 1-3 వాక్యాలు, Short word limit లోపే). Shorts లో lesson line, రెండు వైపుల వాదన వద్దు.
+- జరగని సొంత అనుభవాలు, ఆధారం లేని claims వద్దు. Fact ముందు, అభిప్రాయం తర్వాత — అభిప్రాయాన్ని fact లాగా చెప్పకూడదు (`నాకు అనిపించేది` తో స్పష్టంగా గుర్తు పెట్టాలి).
 - వద్దు: ఆరోగ్య సలహా, రాజకీయ / మత పక్షం, ఒక వ్యక్తి / సంస్థ మీద తీర్పు, భయపెట్టే అంచనాలు.
 
 ### 1.3 Hard Word Rule — కష్టమైన పదం ఎప్పుడూ సింపుల్ గా (user: తప్పనిసరి)
@@ -49,6 +50,7 @@ Base style = Surya explainer (user, 2026-12-05: పాత style rules, పాత
 - అంకెలు అక్షరాల్లో, acronyms hyphens తో (04 Module 7).
 
 ### 1.6 Rhythm & Pacing
+- **Connecting words (user, 2026-12-08):** అవసరమైన చోట paragraphs మధ్య, sentences మధ్య కలిపే పదాలు వాడాలి (`అయితే`, `కానీ`, `అందుకే`, `దాంతో`, `అప్పుడు`, `ఇక`, `అంతేకాదు`, `అలాగే`), ముందు మాటతో తర్వాతి మాట తెగిపోకుండా. అవసరం లేని చోట బలవంతంగా వద్దు; repeat limit 1.7.
 - మనం మాట్లాడే తెలుగు వాక్య నిర్మాణం; English structure translate చేయకూడదు. ప్రతి వాక్యం మొదటిసారి విన్నప్పుడే అర్థం కావాలి.
 - **ఒక వాక్యం = ఒక fact.** మధ్యస్థ వాక్యాలు (పన్నెండు నుండి ఇరవై పదాలు) మధ్యలో చిన్న punch వాక్యాలు (మూడు నుండి ఆరు పదాలు). LONG లో ఒక paragraph = ఒక sub-topic.
 - ఒక వాక్యంలో గరిష్టం రెండు commas; ఎక్కువైతే full stop తో విడగొట్టాలి.

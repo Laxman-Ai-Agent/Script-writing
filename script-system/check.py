@@ -11,6 +11,7 @@ from pathlib import Path
 RULES = Path(__file__).parent  # each channel folder sits next to this file
 FOLDER = {"health": "health-decode", "zumba": "zumba-fitness", "dark": "dark-world"}
 CITE = {"health": r"W-H-O|I-C-M-R|C-D-C|N-I-H", "zumba": r"W-H-O|I-C-M-R|C-D-C|N-I-H|A-C-S-M"}
+OPINION = {"dark": r"నాకు అనిపి|నా దృష్టిలో|నా అభిప్రాయం"}  # 2026-12-07: own opinion mandatory
 RAW_ACRONYMS = r"\b(WHO|ICMR|CDC|NIH|ACSM|NASA|ISRO|ESA|CERN|NOAA|IMD)\b"
 MAX_WORDS = 22       # one sentence = one TTS breath; existing scripts: p99 = 20 words (2026-12-06)
 WORDS_PER_MIN = 150  # estimate; recalibrate from a real recording
@@ -63,6 +64,8 @@ def check(ch, text):
         bad.append("acronym without hyphens")
     if ch in CITE and not re.search(CITE[ch], text):
         bad.append("no voice citation")
+    if ch in OPINION and not re.search(OPINION[ch], text):
+        bad.append("no narrator opinion (01 §1.2)")
     if re.search(r"[\[\]#*•]|[\U0001F300-\U0001FAFF☀-➿]", text):
         bad.append("markdown/emoji")
     s = sentences(text)
@@ -91,10 +94,11 @@ def selftest():
     assert any("banned" in b for b in check("health", "ఛాతీ లో W-H-O")), "06 word not enforced"
     assert check("health", "Cellsలో 37 WHO") and not check("health", "Cells లో W-H-O ప్రకారం ముప్పై ఏడు.")
     assert any("హత్య" in b for b in check("dark", "అక్కడ హత్య జరిగింది."))
+    assert any("opinion" in b for b in check("dark", "అది జరిగింది.")) and not check("dark", "నా దృష్టిలో ఇది నిజం.")
     assert not any("banned" in b for b in check("dark", "అంటే దాని వల్ల ఇలా జరుగుతుంది."))
     lim = check("health", "ఇప్పుడు తెలుసుకుందాం. ఇప్పుడు తెలుసుకుందాం. W-H-O")
     assert any("limited" in b for b in lim) and not any("banned" in b for b in lim), lim
-    assert not check("dark", "సింపుల్‌గా చెప్పాలంటే ఇదే.")  # Limited Frame once = OK
+    assert not check("dark", "సింపుల్‌గా చెప్పాలంటే ఇదే. నాకు అనిపించేది అదే.")  # Limited Frame once = OK
     long = " ".join(["పదం"] * 23) + ". W-H-O"
     assert any("long sentence" in b for b in check("health", long))
     rep = check("health", "అది ఒకటి. అది రెండు. అది మూడు. W-H-O")

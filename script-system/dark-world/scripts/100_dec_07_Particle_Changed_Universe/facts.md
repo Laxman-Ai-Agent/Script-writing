@@ -1,0 +1,21 @@
+# Facts: How one tiny particle changed our understanding of the universe
+| # | Claim | Source URL(s) | Confidence |
+|---|---|---|---|
+| 1 | On 4 July 2012 the ATLAS and CMS teams at CERN announced a new particle with Higgs-like properties at about 125 GeV. | https://home.cern/news/news/physics/birth-higgs-boson; https://arxiv.org/abs/1207.7235 | high |
+| 2 | CMS reported a boson of 125.3 +/- 0.6 GeV at 4.9 sigma; the CERN press release called the 5-sigma signal preliminary. | https://arxiv.org/abs/1207.7235; https://cds.cern.ch/journal/CERNBulletin/2012/28/News%20Articles/1459454 | high |
+| 3 | By March 2013 more data let the experiments call it "a Higgs boson." | https://home.cern/news/news/physics/birth-higgs-boson; https://en.wikipedia.org/wiki/Higgs_boson | high |
+| 4 | Latest masses are about 125.11 GeV (ATLAS 2023) and 125.35 GeV (CMS 2022). | https://en.wikipedia.org/wiki/Higgs_boson; https://www.nature.com/articles/nature11475 | medium |
+| 5 | Peter Higgs and Francois Englert shared the 2013 Nobel Prize in Physics for predicting the mechanism. | https://www.nobelprize.org/prizes/physics/2013/summary/; https://en.wikipedia.org/wiki/Higgs_boson | high |
+| 6 | Six scientists were credited in the 1964 papers; Higgs and Englert attended the 2012 announcement. | https://en.wikipedia.org/wiki/Higgs_boson; https://home.cern/news/news/physics/birth-higgs-boson | medium |
+| 7 | The Higgs field gives mass to the W and Z bosons and to quarks and charged leptons (e.g. electrons). | https://en.wikipedia.org/wiki/Higgs_boson; https://home.cern/science/physics/higgs-boson | high |
+| 8 | TWIST: The Higgs field does not give most of your mass; about 99% of a proton's mass comes from the binding energy of the strong force. | https://en.wikipedia.org/wiki/Higgs_boson; https://home.cern/science/physics/origin-mass | medium |
+| 9 | Without the Higgs field, electrons would have no mass and atoms could not form as we know them. | https://home.cern/science/physics/higgs-boson; https://www.nobelprize.org/prizes/physics/2013/popular-information/ | medium |
+| 10 | The LHC is about 27 km (26.7 km) around, 50-175 m underground, beneath the France-Switzerland border near Geneva. | https://en.wikipedia.org/wiki/Large_Hadron_Collider; https://home.cern/science/accelerators/large-hadron-collider | high |
+| 11 | LHC magnets run at 1.9 K (-271.25 C), cooled by about 96 tonnes of superfluid helium. | https://en.wikipedia.org/wiki/Large_Hadron_Collider; https://home.cern/science/engineering/cryogenics-low-temperatures-high-performance | high |
+| 12 | First beam circulated 10 September 2008; Run 2 collisions reached 13 TeV, and Run 3 (from 2022) 13.6 TeV. | https://en.wikipedia.org/wiki/Large_Hadron_Collider; https://home.cern/science/accelerators/large-hadron-collider | high |
+| 13 | The Higgs boson is extremely short-lived, so it is spotted only through its decay products, e.g. two photons. | https://home.cern/science/physics/higgs-boson; https://cms-results.web.cern.ch/cms-results/public-results/publications/HIG-12-028/index.html | medium |
+| 14 | SIDE A: Some theorists say a 125 GeV Higgs puts our vacuum near the edge between stable and metastable. SIDE B: Result depends on the top quark mass measurement, so it is not settled. | https://en.wikipedia.org/wiki/Higgs_boson; https://en.wikipedia.org/wiki/Vacuum_metastability_event | medium |
+| 15 | UNPROVEN: Whether the vacuum could ever decay is unknown; any such event would be far beyond human timescales if it exists. | https://en.wikipedia.org/wiki/Vacuum_metastability_event | low |
+| 16 | The Higgs discovery completed the Standard Model's particle list, but dark matter and gravity remain unexplained. | https://en.wikipedia.org/wiki/Higgs_boson; https://home.cern/science/physics/standard-model | medium |
+| 17 | Second example: the 2015 Nobel Prize in Physics (Kajita and McDonald) honoured neutrino oscillations, showing neutrinos have mass. | https://www.nobelprize.org/prizes/physics/2015/summary/; https://en.wikipedia.org/wiki/Neutrino_oscillation | high |
+| 18 | Visual: the ATLAS/CMS event displays showed two photons in a detector shaped like a giant onion-layer ring. | https://home.cern/news/series/cern70/cern70-announcing-higgs-boson-discovery; https://cms-results.web.cern.ch/cms-results/public-results/publications/CMS-00-002/index.html | medium |

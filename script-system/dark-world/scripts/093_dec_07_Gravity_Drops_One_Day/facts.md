@@ -1,0 +1,22 @@
+# Facts: What if gravity on Earth decreased for one day (hypothetical)
+| # | Claim | Source URL(s) | Confidence |
+|---|---|---|---|
+| 1 | Standard gravity at Earth's surface is 9.80665 m/s2, meaning a falling object gains about 9.8 m/s of speed each second. | https://en.wikipedia.org/wiki/Standard_gravity; https://www.britannica.com/science/gravity-physics | high |
+| 2 | Gravity weakens with the square of the distance from Earth's center, which is why a different g exists on other worlds. | https://en.wikipedia.org/wiki/Newton%27s_law_of_universal_gravitation; https://www.britannica.com/science/gravity-physics | high |
+| 3 | Escape velocity from Earth's surface is about 11.2 km/s. | https://en.wikipedia.org/wiki/Escape_velocity; https://www.britannica.com/science/escape-velocity | high |
+| 4 | Earth's atmosphere is held by gravity; air pressure at sea level is about 101.3 kPa, from the weight of the air above. | https://en.wikipedia.org/wiki/Atmospheric_pressure; https://science.nasa.gov/earth/earths-atmosphere/ | high |
+| 5 | If gravity dropped, the air column would expand upward, because the scale height of the atmosphere is inversely proportional to g (physics inference). | https://en.wikipedia.org/wiki/Scale_height; https://en.wikipedia.org/wiki/Atmospheric_pressure | medium |
+| 6 | Sea-level pressure would fall in proportion to g, so a drop in gravity would mean thinner air at the surface (physics inference). | https://en.wikipedia.org/wiki/Atmospheric_pressure; https://en.wikipedia.org/wiki/Scale_height | medium |
+| 7 | Moon gravity is about 1.62 m/s2, roughly one sixth of Earth's. | https://science.nasa.gov/moon/facts/; https://en.wikipedia.org/wiki/Moon | high |
+| 8 | Apollo astronauts bounded across the Moon, and with one sixth gravity a person could jump several times higher than on Earth. | https://www.nasa.gov/mission/apollo/; https://en.wikipedia.org/wiki/Apollo_program | medium |
+| 9 | Your mass stays the same if gravity drops; only your weight changes. | https://www.britannica.com/science/weight-physics; https://en.wikipedia.org/wiki/Weight | high |
+| 10 | The ISS orbits about 400 km up, where gravity is still about 90 percent of surface gravity; astronauts float because they are in continuous free fall. | https://www.nasa.gov/missions/station/; https://www.nasa.gov/reference/what-is-microgravity/ | high |
+| 11 | TWIST: Earth's spin already cuts gravity slightly at the equator, where outward acceleration is about 0.03 m/s2, so if gravity fell below that, loose things there would start to fly off. | https://en.wikipedia.org/wiki/Gravity_of_Earth; https://en.wikipedia.org/wiki/Centrifugal_force | medium |
+| 12 | A satellite at the surface would need about 7.9 km/s to orbit, far more than anything on the ground moves. | https://en.wikipedia.org/wiki/Orbital_speed; https://en.wikipedia.org/wiki/Orbital_period | medium |
+| 13 | In microgravity body fluids shift toward the head, causing a puffy face and congestion. | https://www.nasa.gov/hrp/; https://www.nasa.gov/humans-in-space/ | high |
+| 14 | Astronauts can lose bone mass at roughly 1 percent per month in weight-bearing bones without exercise. | https://www.nasa.gov/humans-in-space/; https://en.wikipedia.org/wiki/Effect_of_spaceflight_on_the_human_body | medium |
+| 15 | Many astronauts suffer space motion sickness in the first days, because the inner ear loses its sense of up and down. | https://www.nasa.gov/humans-in-space/; https://en.wikipedia.org/wiki/Space_adaptation_syndrome | medium |
+| 16 | The Moon's tides come from its own gravity pulling on the ocean; with lower Earth gravity, water would also bulge more easily, so tides could grow (inference). | https://oceanservice.noaa.gov/facts/tides.html; https://en.wikipedia.org/wiki/Tide | low |
+| 17 | Buildings and bridges are designed to carry their own weight, so with lower gravity their internal stress would drop, not rise (inference). | https://en.wikipedia.org/wiki/Structural_load; https://en.wikipedia.org/wiki/Structural_engineering | low |
+| 18 | UNPROVEN: Gravity cannot be switched down in reality; no known technology or natural process can reduce it for a day. | https://www.britannica.com/science/gravity-physics; https://en.wikipedia.org/wiki/Gravity | high |
+| 19 | VISUAL: Water poured from a glass would drift as wobbling blobs, and cars and people would drift up with a small jump. | https://www.nasa.gov/reference/what-is-microgravity/; https://www.nasa.gov/humans-in-space/ | low |

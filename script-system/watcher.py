@@ -27,8 +27,9 @@ LOG = HERE / "watcher.log"
 LOCK = HERE / "watcher.lock"
 POLL_SECONDS = 60
 LIMIT_WAIT = 20 * 60  # after a usage-limit stop, wait before trying again
-RUN_TIMEOUT_MIN = 90
+RUN_TIMEOUT_MIN = 180  # 2026-12-07: 56 Dark rows in one run need more than 90
 CHANNELS = ("health", "zumba", "dark")
+BATCH = 5  # RUN rows per session (2026-12-07, user: 56 in one session = context fills, quality drops); rest next poll
 ALLOWED = ["Read", "Glob", "Grep", "WebSearch", "WebFetch", "Skill", "Agent",
            "Edit(script-system/*/scripts/**)", "Edit(**/05-past-scripts-log.md)",  # Edit rules also cover the Write tool
            "Edit(script-system/tmp/**)",  # check-result / fix text files (no write there = row left START -> ERROR)
@@ -40,8 +41,11 @@ ALLOWED = ["Read", "Glob", "Grep", "WebSearch", "WebFetch", "Skill", "Agent",
 NOWIN = getattr(subprocess, "CREATE_NO_WINDOW", 0)
 
 
-def prompt_for(ch):
-    return (f"/script run {ch}  (unattended run from watcher.py: do every pending row of the {ch} tab only, "
+def prompt_for(ch, rows):
+    mine = ", ".join(str(r) for r, _ in rows)
+    return (f"/script run {ch}  (unattended run from watcher.py: do ONLY sheet rows {mine} of the {ch} tab, even if "
+            "`pending` lists more (other START rows wait for the next run; never touch them). If a script folder for "
+            "a topic already has facts.md, reuse it instead of researching again. "
             "then stop. Every shell call = the Bash tool (not PowerShell) with ONE plain command like "
             "`python -X utf8 script-system/sheet.py ...` or `... check.py ...`: no loops, echo, cd or && chains, "
             "those are denied here). Before you stop, run `sheet.py " + ch + " stuck` once: every row you were "
@@ -81,10 +85,10 @@ def sheet(*args):
                    capture_output=True, creationflags=NOWIN)
 
 
-def run_claude(ch):
+def run_claude(ch, rows):
     """Run one channel's unattended session; -> True if it hit a usage limit (rows left as-is, retried later)."""
     exe = shutil.which("claude") or str(Path.home() / ".local/bin/claude.exe")
-    cmd = [exe, "-p", prompt_for(ch), "--output-format", "json", "--permission-mode", "dontAsk",
+    cmd = [exe, "-p", prompt_for(ch, rows), "--output-format", "json", "--permission-mode", "dontAsk",
            "--allowedTools", *ALLOWED]
     # PATH can carry "Program Files\WindowsApps\<package>" dirs: their python3.exe can't run outside the package,
     # so every hook calling python3 popped a blank App Installer window (2026-12-03). Drop those dirs.
@@ -99,7 +103,8 @@ def run_claude(ch):
                 f"{(d.get('result') or '').strip()[-300:]}")
             for x in d.get("permission_denials") or []:  # what the run wanted but was not allowed
                 log(f"[{ch}] DENIED {x.get('tool_name')}: {json.dumps(x.get('tool_input'), ensure_ascii=False)[:300]}")
-            return bool(r.returncode) and "hit your" in (d.get("result") or "")  # usage limit
+            res = d.get("result") or ""  # usage limit or billing stop (2026-12-07): keep rows START, retry later
+            return bool(r.returncode) and ("hit your" in res or "Claude subscription" in res)
         except ValueError:
             log(f"[{ch}] claude exit {r.returncode}: {(r.stdout or r.stderr).strip()[-300:]}")
     except subprocess.TimeoutExpired:
@@ -109,10 +114,17 @@ def run_claude(ch):
 
 def once():
     found = pending()
+    for ch, rows in (found or {}).items():  # only the first BATCH RUN rows; check/fix rows all go
+        runs = [x for x in rows if x[1] == "run"][:BATCH]
+        found[ch] = runs + [x for x in rows if x[1] != "run"]
     if found:
         log(f"START found {found} -> running {len(found)} channel(s) in parallel")
+        for ch, rows in found.items():  # RUN rows show RUNNING (yellow) at once, not only when the run reaches them
+            run_rows = [row for row, kind in rows if kind == "run"]
+            if run_rows:
+                sheet(ch, "status", ",".join(map(str, run_rows)), "run", "RUNNING")
         with ThreadPoolExecutor(max_workers=len(found)) as ex:
-            limits = dict(zip(found, ex.map(run_claude, found)))
+            limits = dict(zip(found, ex.map(run_claude, found, found.values())))
         if any(limits.values()):  # usage limit hit: do NOT mark ERROR, loop() waits and retries later
             log("usage limit -> rows kept, retry later")
             return "LIMIT"

@@ -1,22 +1,24 @@
 ---
 name: script
-description: Telugu narration script writer for Health Decode, Zumba Fitness and The Dark World. Each channel has its own independent rules folder script-system/<channel>/ (writingdna.md + 5 files each). Use when the user gives a topic or new writing rules.
+description: Telugu narration script writer for Health Decode, Zumba Fitness and The Dark World. All channels first read the Common DNA script-system/surya/surya_dna.md, then their own rules folder script-system/<channel>/ (writingdna.md + 5 files each). Use when the user gives a topic or new writing rules.
 ---
 
 # Telugu Narration Script Writer
 
 ## Status
-| Category | Rules folder (read ONLY this folder for that channel) |
+**Common DNA (all channels, read FIRST): `script-system/surya/surya_dna.md` Module 1-2** (single DNA, user 2026-12-10: shared style). Its Module S is only for a "surya" request. Channel file wins on conflict.
+
+| Category | Rules folder (channel-only rules; never read another channel's folder) |
 |---|---|
 | Health Decode | `script-system/health-decode/` (6 files: writingdna, 02-style-examples, 03-ymyl-and-structure, 04-shorts-tts-blacklist, 05-past-scripts-log, 06-banned-words) |
 | Zumba Fitness | `script-system/zumba-fitness/` (same 6 files, fitness version; run steps below with this folder) |
 | The Dark World | `script-system/dark-world/` (6 files: writingdna, 02-style-examples, 03-monetization-and-structure, 04-shorts-tts-blacklist, 05-past-scripts-log, 06-banned-words) |
 | Epic Mythology | `script-system/epic-mythology/` (writingdna.md EMPTY: no rules yet, ask the user; not wired into check.py/sheet.py yet) |
 - A channel whose folder has no rules: do NOT write scripts for it; ask the user for rules. Never reuse any old rule, old script style, `sample script/`, earlier scripts or anything from git history.
-- New rules go into that channel's folder only (channels never mix). A later rule replaces the line it contradicts in the same edit (no stacking, no duplicates).
+- A shared style rule (voice, hooks, transitions, sentence formation, repetition, word bank, ending shape) goes into the Common DNA; a channel-only rule (opinion, YMYL / monetization, TTS, CTA, banned words) goes into that channel's folder only (channel rules never mix). A later rule replaces the line it contradicts in the same edit (no stacking, no duplicates).
 
 ## Channel run - Health Decode / Zumba Fitness / The Dark World (use only that channel's folder)
-1. Read that channel's 01, 02, 03, 04, 06 fully and only the log entries of 05 (hooks, intro lines, analogies, CTAs already used). Never read another channel's folder.
+1. Read the Common DNA (`script-system/surya/surya_dna.md` Module 1-2), then that channel's 01, 02, 03, 04, 06 fully and only the log entries of 05 (hooks, intro lines, analogies, CTAs already used). Never read another channel's folder.
 2. Research -> `facts.md` in that script's own folder (`script-system/<channel>/scripts/NNN_mon_DD_<Title>/`). Health / Zumba: every claim with a number needs 2 sources (`;`-separated in the Source column): `python -X utf8 script-system/check.py facts <facts.md>` until OK.
 3. Write `script.txt` (main, Module 4-5) and `short.txt` (Module 6: ending exactly as that channel's 04 file says; Dark World = no extra Reels line).
 4. `python -X utf8 script-system/check.py <health|zumba|dark> <file>` until OK (reads that channel's 06 live: banned words, digits, suffix space, acronyms, citation, markdown; also sentences over 22 words (one TTS breath) and 3 sentences in a row with the same first word; prints word count + ~minutes). Then re-read once for rhythm (01 rhythm section) and repetition vs 05, and answer this final quality check (fix any "no"): topic clear in the first 1-2 sentences (Dark World: 2-3) and Surya flow followed (03 Module 5)? every hard word explained simply (01 Hard Word Rule)? sounds like a real person speaking? noticeable repeated words / phrases / openings replaced with simple familiar ones (no forced or difficult new words)? every sentence clear on first hearing, natural spoken Telugu order (not translated English)? paragraph transitions smooth and logical? no opinion in Health Decode / Zumba; Dark World: narrator's own opinion present in EVERY script, long and short (01 §1.2, mandatory)? all original facts kept (rewrites)? same sentence structure / paragraph opening repeating? topic-specific content and structure, not the previous script with the topic swapped? Fix only what really hurts quality; leave already-natural sentences alone.

@@ -17,7 +17,7 @@ Research a topic in English -> write a natural Telugu narration script in the us
 | `script-system/health-decode/` | ALL Health Decode rules, nothing else: writingdna (Directive, Module 1.1-1.6, 2), 02-style-examples (1.7 training pack), 03-ymyl-and-structure (3-5), 04-shorts-tts (6-7), 05-past-scripts-log (9 + log), 06-banned-words (8 + 10: every banned word of the channel, by section) |
 | `script-system/zumba-fitness/` | ALL Zumba Fitness rules: same 6-file layout, adapted to fitness science (independent copy made 2026-11-22; never sync with health-decode/) |
 | `script-system/dark-world/` | ALL Dark World rules: writingdna (Surya explainer voice; narrator's own opinion mandatory in every script, long + short, 2026-12-07), 02-style-examples, 03-monetization-and-structure (3-5, Surya flow), 04-shorts-tts (6-7), 05-past-scripts-log (9), 06-banned-words (8 + 10). Old sample_content.txt removed 2026-12-05 |
-| `script-system/surya/` | surya_dna.md: Surya explainer style profile (source of the 2026-12-05 style of all 3 channels; channels hold their own adapted copy) |
+| `script-system/surya/` | surya_dna.md: **Common DNA of all 3 channels** (2026-12-10: voice, hooks, transitions, hard word rule, sentence formation, repetition, word bank, ending shape; every channel reads it first, channel file wins on conflict). Module S = standalone Surya style, only on a "surya" request |
 | `script-system/epic-mythology/` | Ramayana + Mahabharata channel. writingdna.md is EMPTY: no rules yet, do not write scripts until the user gives them |
 | `script-system/check.py` | Script checker per channel; reads 06-banned-words.md live; also long sentences (>22 words), 3 same sentence openings in a row, word count/minutes. `facts <facts.md>`: numbers need 2 sources. `selftest` command |
 | `script-system/<health-decode or zumba-fitness>/visual-direction*.md` | Video visual/Remotion direction (not script rules; zumba split in 2 files for the 450-line rule) |
@@ -31,7 +31,7 @@ Research a topic in English -> write a natural Telugu narration script in the us
 
 ## Rules for future changes
 - **No file over 450 lines**: split code into modules.
-- **Three rule categories that never mix:** each has its own folder in `script-system/` (`health-decode/`, `zumba-fitness/`, `dark-world/`, `epic-mythology/`) with its own Writing DNA. A script for one channel reads only that folder. Nothing carries over between them.
+- **Single Common DNA + channel rules (user, 2026-12-10):** shared style lives once in `script-system/surya/surya_dna.md`; each channel folder (`health-decode/`, `zumba-fitness/`, `dark-world/`, `epic-mythology/`) keeps only its own rules (opinion, YMYL / monetization, TTS, CTA, 06 banned words). A script reads the Common DNA + its own folder, never another channel's folder. Channel rules never carry over between channels.
 - **No stacking:** a new rule goes into its section of the right file and the older line it replaces is deleted or rewritten in the same edit. Show corrections as a table (old | new | reason).
 - Words/min (~150) is an estimate; recalibrate when the user reports a real recorded duration.
 - Git: remote `origin` = https://github.com/Laxman-Ai-Agent/Script-writing.git (branch `main`). Author "Script-writing". Commit + push only when the user asks.
@@ -39,4 +39,5 @@ Research a topic in English -> write a natural Telugu narration script in the us
 ## Status
 - 2026-11-22: all old rules/outputs reset (old code only in git history, commit 7c8ea07 and earlier). Current rules written fresh per channel.
 - 2026-12-05: all 3 channels rewritten to Surya explainer style (01 + 03 Module 5 + 02 models); Health Decode / Zumba never use narrator opinion.
+- 2026-12-10: single Common DNA (`surya/surya_dna.md`) for all 3 channels; channel writingdna files trimmed to channel-only overrides.
 - 2026-11-22 restructure: every channel folder = 01 style DNA, 02 examples, 03 structure, 04 shorts + TTS, 05 log, 06 ALL banned words (Module 8 blacklist + word swaps + Module 10 lists). New banned words go only into that channel's 06. `script-system/check.py` enforces 06 automatically.

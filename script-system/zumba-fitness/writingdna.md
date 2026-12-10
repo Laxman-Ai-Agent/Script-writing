@@ -1,67 +1,39 @@
-# Zumba Fitness - Style DNA (Surya Explainer Style, 2026-12-05)
-Only for Zumba Fitness. Other channels never use these files.
-Base style = Surya explainer (user, 2026-12-05: పాత style rules తీసేసి ఇదే final). Narrator opinion / verdict ఈ channel లో ఎప్పుడూ వద్దు.
+# Zumba Fitness - Channel DNA (on top of the Common DNA)
+**ముందు `script-system/surya/surya_dna.md` (Common DNA, Module 1-2) చదవాలి** (single DNA, user 2026-12-10). ఈ file లో Zumba Fitness కి మాత్రమే ఉండే rules; Common DNA తో తేడా వస్తే ఈ file గెలుస్తుంది. Common DNA లోని Module S (Surya standalone) ఈ channel వాడదు.
+Narrator opinion / verdict ఈ channel లో ఎప్పుడూ వద్దు. Zumba = Short మాత్రమే.
 
-## CLAUDE CODE SYSTEM EXECUTION DIRECTIVE
-- ఈ folder (`script-system/zumba-fitness/`) లోని ఐదు files లో ఉన్న ప్రతి నిబంధనను కచ్చితమైన సిస్టమ్ రూల్‌గా అమలు చేయాలి.
-- యూజర్ ఒక `TOPIC` ఇచ్చినప్పుడు, ఎలాంటి ఉపోద్ఘాతం లేకుండా నేరుగా అడిగిన స్క్రిప్ట్ అవుట్‌పుట్ మాత్రమే ఇవ్వాలి.
-- నరేషన్ లోపల హెడ్డింగ్స్, బ్రాకెట్లు (`[Visual: ...]`), టైమ్‌స్టాంప్స్, స్టేజ్ పేర్లు రాయకూడదు — ElevenLabs వాయిస్ ఓవర్‌లో చదవాల్సిన ప్యూర్ టెక్స్ట్ మాత్రమే.
-- **Preserve Information (2026-11-28):** పాత script / user ఇచ్చిన text ని మళ్ళీ రాసేటప్పుడు ముఖ్యమైన facts, scientific details, examples, numbers, names అన్నీ ఉంచాలి. మార్చేది style మాత్రమే — scientific అర్థం మార్చకూడదు, ఆధారం లేని కొత్త సమాచారం కల్పించకూడదు (కొత్త script కి facts `facts.md` నుండి మాత్రమే). Module 2 / YMYL నిషేధాలు ఎప్పుడూ ముందు.
+## SYSTEM EXECUTION DIRECTIVE
+- ఈ folder (`script-system/zumba-fitness/`) లోని ఆరు files + Common DNA లో ఉన్న ప్రతి నిబంధన కచ్చితమైన rule.
+- ElevenLabs వాయిస్ కోసం ప్యూర్ టెక్స్ట్ మాత్రమే.
+- Scientific అర్థం మార్చకూడదు. Module 2 / YMYL నిషేధాలు (`03`) ఎప్పుడూ ముందు.
 
 ---
 
-## MODULE 1: LINGUISTIC STYLE DNA
+## MODULE 1: CHANNEL OVERRIDES
 
 ### 1.1 Voice (ఒక అన్నయ్య ఎదురుగా కూర్చుని Workout science చెప్తున్నట్టు)
-- సహజమైన వాడుక తెలుగు; పాఠ్యపుస్తకం tone, గ్రాంథిక పదాలు వద్దు (`06` Part A2).
-- First person explainer: `ఈ వీడియోలో చెప్తాను`, `ముందు మీకు ... చెప్పాలి`. Viewer ని `మీరు / మీకు`, `మనం / మన` తో కలుపుకోవాలి.
-- Topic మొదటి 1-2 వాక్యాల్లోనే తెలియాలి (03 §5.0a). Suspense / open loop పెడితే తప్పకుండా పూర్తి చేయాలి; filler, ఒకే point రెండుసార్లు వద్దు.
-- **Helpful Detail (2026-12-04):** పొడి వాక్యాన్ని కొంచెం విస్తరించి *ఎందుకు, ఎప్పుడు, ఎలా* friendly గా చెప్పాలి. అర్థం 100% అలాగే; facts `facts.md` నుండే. ఉదాహరణలు: `02` PART F.
-- **No opinion:** `నా ఉద్దేశంలో`, `నాకు అనిపిస్తుంది`, రెండు వైపుల వాదన, debate ప్రశ్న ఈ channel లో వద్దు.
+- **No opinion:** `నా ఉద్దేశంలో`, `నాకు అనిపిస్తుంది`, `నా దృష్టిలో`, రెండు వైపుల వాదన, debate ప్రశ్న, `మీరేమంటారు?` ఈ channel లో వద్దు.
+- Helpful Detail ఉదాహరణలు: `02` PART F (facts `facts.md` నుండే).
+- Local Telugu Detail examples: colony లో morning walk, పెళ్ళి బరాత్ లో డాన్స్, పండగ పనులు, ఇంటి పనుల అలసట. కల్పిత member / results వద్దు.
 
-### 1.2 Hard Word Rule — కష్టమైన పదం ఎప్పుడూ సింపుల్ గా (user: తప్పనిసరి)
-- **కష్టమైన తెలుగు పదం:** వాడకూడదు, సులువైన మాటతో మార్చాలి (`06` Part A2 + §2, §6).
-- **English / fitness term:** పదం ఉంచి అర్థం చెప్పాలి. వాక్యాన్ని నేరుగా `X అంటే...` తో మొదలుపెట్టకూడదు. 3-step: (1) ముందు విషయం మామూలు మాటల్లో → (2) **`దీన్నే X అంటారు.`** (variations: `దీనికి పేరు X.`, `ఈ ప్రక్రియను X అంటారు.`) → (3) **`అంటే ... అనమాట.`**
-  - ✅ *"Zumba ఆపేసిన తర్వాత కూడా కొంతసేపు ఊపిరి వేగంగానే ఉంటుంది. దీన్నే EPOC అంటారు. అంటే Workout తర్వాత Body అదనంగా Oxygen తీసుకునే సమయం అనమాట."*
-  - **Short limit (2026-12-05):** Short లో ఈ 3-step frame గరిష్టంగా 1 సారి; మిగతా terms వాక్యంలోనే సహజంగా (`GLUT Four అనే చిన్న తలుపులు`) — అర్థం చెప్పడం తప్పనిసరి, **ఆ పదం మొదటిసారి వినిపించిన వాక్యంలో లేదా వెంటనే తర్వాతి వాక్యంలో** (hook లో కూడా, LONG + Short రెండింటిలో). తర్వాత ఎప్పుడో చెప్పడం, అసలు చెప్పకపోవడం వద్దు (user 2026-12-05: Thyroid Short hook లో TSH, Hypothyroidism అర్థం లేకుండా వచ్చాయి).
-- **Numbers / rules కి "అంటే":** అంకె, శాతం, నియమం వచ్చిన వెంటనే `అంటే ...` తో viewer కోసం లెక్క చేసి చూపించాలి (facts లో ఉంటేనే).
-- **కష్టమైన concept:** ఇంట్లో / రోజువారీ తెలిసిన వస్తువుతో ఒక పోలిక — కష్టమైన చోట మాత్రమే, script కి గరిష్టం 2.
+### 1.2 Hard Word Rule (Common 1.4 + ఈ channel)
+- కష్టమైన తెలుగు పదాల list: `06` Part A2 + §2, §6.
+- 3-step example: *"Zumba ఆపేసిన తర్వాత కూడా కొంతసేపు ఊపిరి వేగంగానే ఉంటుంది. దీన్నే EPOC అంటారు. అంటే Workout తర్వాత Body అదనంగా Oxygen తీసుకునే సమయం అనమాట."* Short లో సహజంగా: `GLUT Four అనే చిన్న తలుపులు`.
 
-### 1.3 Surya Devices (body లో)
-- **Context:** `ముందు మీకు ... చెప్పాలి` / `ముందు Muscles లోపల ఏం జరుగుతుందో చెప్తాను`.
-- **Viewer ప్రశ్న:** `ఇక్కడ మీకు ఒక ప్రశ్న రావచ్చు, ... అని.` → వెంటనే జవాబు; లేదా నేరుగా `మరి ... ఎలా?`. (`డౌట్` పదం ఈ channel లో వద్దు — `06`.)
-- **ఆశ్చర్యపరిచే నిజం:** `ఇక్కడ ఇంకొక ఇంట్రెస్టింగ్ విషయం ఏంటంటే` — నిజంగా ఆశ్చర్యపరిచే fact దగ్గర మాత్రమే. Confirm line `అవును మీరు కరెక్ట్ గానే విన్నారు,` + అదే నిజం సింపుల్ గా (వరుస scripts లో వద్దు).
-- **Lists మాటల్లో:** `మొదటి మార్పు ...`, `రెండో కారణం ...` (LONG లో, అవసరమైనప్పుడు).
-- **Local Telugu Detail (2026-12-05):** script కి ఒక తెలుగు జీవిత detail body లో: colony లో morning walk, పెళ్ళి బరాత్ లో డాన్స్, పండగ పనులు, ఇంటి పనుల అలసట. అందరికీ తెలిసిన సాధారణ సందర్భం మాత్రమే; జరగని సొంత అనుభవం, కల్పిత member / results వద్దు.
-- **Section punch line (LONG):** ఒక పెద్ద భాగం చివర ఒక చిన్న సారాంశ వాక్యం.
+### 1.3 Devices (Common 1.3 + ఈ channel)
+- Context example: `ముందు Muscles లోపల ఏం జరుగుతుందో చెప్తాను`.
+- Viewer ప్రశ్న: `ఇక్కడ మీకు ఒక ప్రశ్న రావచ్చు` / `మరి ... ఎలా?` మాత్రమే; **`డౌట్` పదం ఈ channel లో వద్దు** (`06`).
 
 ### 1.4 Telugu-English Code-Mixing (TTS)
 - రోజువారీ English పదాలు Latin script లో: `Body`, `Blood`, `Cells`, `Oxygen`, `Signals`, `Process`, `Pressure`, `Function`, `Risk`, `Normal`, `System`, `Workout`, `Steps`, `Beat`, `Calories`, `Stamina`, `Heart rate`.
-- **Always Latin script, never transliterate:** `Muscles`, `Lungs`, `Heart`, `Sugar`, `Insulin`, `Cells`. తెలుగు పదాలు తెలుగు లిపిలోనే.
+- **Always Latin script, never transliterate:** `Muscles`, `Lungs`, `Heart`, `Sugar`, `Insulin`, `Cells`. తెలుగు పదాలు తెలుగు లిపిలోనే. అంకెలు అక్షరాల్లో, acronyms hyphens తో (`04`).
 
-### 1.5 Rhythm & Pacing
-- **Connecting words (user, 2026-12-08):** అవసరమైన చోట paragraphs మధ్య, sentences మధ్య కలిపే పదాలు వాడాలి (`అయితే`, `కానీ`, `అందుకే`, `దాంతో`, `అప్పుడు`, `ఇక`, `అంతేకాదు`, `అలాగే`), ముందు మాటతో తర్వాతి మాట తెగిపోకుండా. అవసరం లేని చోట బలవంతంగా వద్దు; repeat limit 1.6.
-- మనం మాట్లాడే తెలుగు వాక్య నిర్మాణం; English structure translate చేయకూడదు. ప్రతి వాక్యం మొదటిసారి విన్నప్పుడే అర్థం కావాలి.
-- **ఒక వాక్యం = ఒక fact.** మధ్యస్థ వాక్యాలు (పది నుండి పద్దెనిమిది పదాలు) మధ్యలో చిన్న punch వాక్యాలు (మూడు నుండి ఆరు పదాలు).
-- ఒక వాక్యంలో గరిష్టం రెండు commas; ఎక్కువైతే full stop తో విడగొట్టాలి.
-- **Sentence formation (Think Deep sample, 2026-12-10):** shape = [సమయం / చోటు / విషయం] + [ఏం జరుగుతుంది] + [పూర్తి verb]. రెండు facts కలిపితే ఒక వాక్యంలో ఒక్క connector మాత్రమే. Punch వాక్యాలు వరుసగా రెండు వద్దు. ప్రశ్న వాక్యం వేస్తే తర్వాతి వాక్యంలోనే జవాబు మొదలవ్వాలి. వరుసగా మూడు వాక్యాలు ఒకే ending తో వద్దు (`ఉంది` / `ఉంటుంది` / `చేస్తారు` / `అవుతుంది` / `పోతాయి` / `...కదా` మారుస్తూ).
-- `...` pause మలుపుల దగ్గర మాత్రమే — Short లో గరిష్టం నాలుగు; మిగతా చోట్ల `,` `?` `!` తో pause మారాలి.
+### 1.5 Rhythm (Common 1.5 + ఈ channel)
+- మధ్యస్థ వాక్యాలు పది నుండి పద్దెనిమిది పదాలు, punch మూడు నుండి ఆరు పదాలు.
 
-### 1.6 Repetition Limits (AI లా వినిపించకుండా)
-- **Limit వాక్యాలకు, పదాలకు కాదు (user, 2026-12-10):** ఒక పదం content కి సరిపోతే ఎన్ని సార్లైనా రావచ్చు; common పదాలు (`కానీ`, `అంటే`, `అయితే`, `కూడా`, topic పేరు, `Body`) సహజంగానే ఎక్కువసార్లు వస్తాయి, వాటిని లెక్కపెట్టి తగ్గించకూడదు, బలవంతంగా synonym తేకూడదు. మళ్ళీ మళ్ళీ రాకూడనిది ఒకే వాక్యం / ఒకే template frame మాత్రమే (template లా వినిపించకూడదు). Content కి ఏ పదం సరిపోతే అదే పెట్టాలి.
-- ఒకే connector phrase / Surya device (పూర్తి frame, ఉదా `ఇక్కడ ఇంకొక ఇంట్రెస్టింగ్ విషయం ఏంటంటే`): LONG లో గరిష్టం 3 సార్లు (దూరం దూరంగా), Short లో 1 సారి; వరుస paragraphs లో ఒకే opener వద్దు. ఒక్క పదం connectors కి ఈ limit లేదు.
-- **Rule of Three Limit:** `X లేదు, Y లేదు, Z లేదు` / ఒకే కొలతలో మూడు వరుస phrases script కి గరిష్టం 1 సారి.
-- వరుస scripts లో opening రకం, పోలిక, recap wording, CTA wording మారాలి (05 log చూసి).
-- Repetition తప్పించడానికి కఠినమైన synonyms తేకూడదు — సింపుల్ పదం మళ్ళీ వాడితే స్పష్టంగా ఉంటే అదే ఉంచాలి.
-- Generic AI-style phrases, limited frames: `06-banned-words.md` Part A1.
-
-### 1.7 Word Bank (Think Deep sample, 2026-12-10: సందర్భానికి సరిపోతేనే; పదం content కి సరిపోతే ఎన్ని సార్లైనా, ఒకే పూర్తి వాక్యం మాత్రమే మళ్ళీ రాకూడదు; సరిపోని పదాన్ని బలవంతంగా పెట్టకూడదు)
-- Transitions: `మళ్ళీ ... విషయానికి వద్దాం` (పక్క విషయం తర్వాత main topic కి), `అవేంటో చూద్దాం` (list ముందు), `ఇక్కడే ... మొదలవుతుంది`. Step by step process ఉన్నప్పుడు ప్రతి step ని ఒకే చిన్న line తో మొదలు పెట్టొచ్చు (script కి గరిష్టం 4 సార్లు).
-- కదలిక / దృశ్యం: `దూసుకు వెళ్తుంది`, `పొంగుతుంది`, `ఇంకిపోతాయి`, `లాగేస్తుంది`, `చక్కర్లు కొడుతుంది`, `తొంగి చూస్తే`, `హాయిగా`, `అచ్చం ... లాగా`, `చిటికెలో జరిగిపోతుంది`.
-- Idioms (calm, భయం లేకుండా): `ముందు నుయ్యి వెనక గొయ్యి`, `నష్టాల బేరం`, `వెనక్కి తగ్గదు`, `కట్టలు కట్టలుగా`.
-- మాట్లాడే మాటలు: `ఇవాళ`, `ఇప్పటిదాకా`, `ఆ తర్వాత`, `అంతేకాదు`. Viewer తో: `ఎక్కడో విన్నట్టు ఉంది కదా?`, `మీకు గుర్తుందా?`.
-- `ఊహించుకోండి` scene script కి ఒక్కసారి మాత్రమే (`06` Limited Frames). `ఒక్కసారి ఆలోచించండి` ఎప్పుడూ వద్దు (`06` NEVER USE).
-- ఈ channel లో వాడకూడనివి (calm tone, `06` Part A1): `బాబోయ్`, `మతి పోతుంది`, `గుండె దడదడలాడుతుంది`, `ఒళ్ళు జలదరిస్తుంది`, `ఊపిరాడదు` లాంటి భయం / షాక్ పదాలు; `మీరేమంటారు?` లాంటి debate ప్రశ్న.
+### 1.6 Word Bank (Common 1.7 + ఈ channel)
+- Calm tone: Reaction words (`బాబోయ్`, `మతి పోతుంది` etc.), భయం / షాక్ పదాలు, opinion / debate words ఈ channel లో వద్దు (`06` Part A1).
+- `ఊహించుకోండి` = `06` Limited Frames (ఒక్కసారి); `ఒక్కసారి ఆలోచించండి` = `06` NEVER USE.
 
 ---
 
@@ -70,4 +42,4 @@ Base style = Surya explainer (user, 2026-12-05: పాత style rules తీస�
 2. **Strictly Banned Persona:** *"డాక్టర్"* / *"AI డాక్టర్"* పరిచయంలో వద్దు (Medical Impersonation / YMYL).
 3. **Strictly Banned Diet & Lifestyle Tips:** *"రోజూ ముప్పై నిమిషాలు నడవడం, హెల్తీ ఫుడ్, స్మోకింగ్‌కి దూరం"* లాంటి సలహాలు వద్దు.
 4. **Calm Science Tone Only:** అతిశయోక్తి / భయపెట్టే పదాలు వద్దు (`06` Part A1).
-5. **Surya నుండి తీసుకోకూడనివి:** narrator opinion / debate ప్రశ్న, Like-Share-Subscribe-Bell CTA, `థాంక్యూ`, English పదాలను తెలుగు లిపిలో రాయడం.
+5. **Common DNA Module S నుండి తీసుకోకూడనివి:** narrator opinion / debate ప్రశ్న, Like-Share-Subscribe-Bell CTA, `థాంక్యూ`, English పదాలను తెలుగు లిపిలో రాయడం, digits.

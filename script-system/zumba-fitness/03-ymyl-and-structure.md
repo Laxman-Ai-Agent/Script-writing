@@ -52,6 +52,7 @@ Only for Zumba Fitness. Other channels never use these files.
   - (b) అంకె — *"పది మంది ఆడవాళ్ళలో ఒకరికి ఉండే PCOS తో ఒక member Zumba మొదలుపెడితే..."*
   - (c) మనకు తెలిసిన అనుభవం → ఆశ్చర్యపరిచే నిజం, తర్వాత `అవును మీరు కరెక్ట్ గానే విన్నారు,` + అదే నిజం సింపుల్ గా.
   - (d) Misconception — *"Calorie burn నడిచిన సమయం మీద కాదు, కదలికల వేగం, తీవ్రత మీద ఎక్కువగా ఆధారపడుతుంది."*
+  - (e) రోజూ వాడే వస్తువు → ప్రశ్న (Think Deep, 2026-12-10) — *"Workout తర్వాత మీరు తాగే ఆ Energy drink, నిజంగా కండరాలకు Energy ఇస్తుందా?"* (topic పేరు ఇదే వాక్యంలో).
 - ❌ Mystery buildup, topic పేరు లేని లక్షణాలు, vague `మీకు తెలుసా?` / `తెలుసుకుందాం`.
 - **Opening Paragraph (LONG):** మధ్యస్థ పేరా; topic నేరుగా చెప్పి కొంచెం వివరించాలి → **Authority Line** (W-H-O, A-C-S-M; ప్రతిసారీ వేరే వాక్య నిర్మాణం) → **2-3 specific ప్రశ్నల stack** → ఒక చిన్న intro close line (wording ప్రతిసారీ కొత్తగా). పొడవైన roadmap వద్దు. అంకెలు అక్షరాల్లో.
 - **Short:** మొదటి 1-2 వాక్యాల్లో topic + issue, వెంటనే mechanism (04).

@@ -1,5 +1,5 @@
 # Surya - Style DNA (Directive, Module 1, Module 2, Module 3 examples)
-Independent style profile built 2026-12-05 from `C:\Users\dprwe\OneDrive\Desktop\surya_prakash.txt` (8 long explainer videos of the "Arun Surya Teja" channel: Delimitation, Homi Bhabha crash, 5 companies' first business, Bisleri/FSSAI, Israel-Iran, US outage, Goa 1961, Satavahanas).
+Independent style profile built 2026-12-05 from `C:\Users\dprwe\OneDrive\Desktop\surya_prakash.txt` (8 long explainer videos of the "Arun Surya Teja" channel: Delimitation, Homi Bhabha crash, 5 companies' first business, Bisleri/FSSAI, Israel-Iran, US outage, Goa 1961, Satavahanas). 2026-12-10: words / phrases / hook + transition patterns added from `C:\Users\dprwe\OneDrive\Desktop\updated_script.txt` (10 "Think Deep" channel scripts: Mercury ice, Planet Hestia, Andrée balloon, China pollution, Mexico dinosaur, Bermuda, sunk cow, Pokhran 1998, dinosaur footprints, milk powder). User: ఆ పదాలన్నీ script లో వాడుకోవచ్చు.
 Used only when the user asks for "surya" style. Never mixes with health-decode/, zumba-fitness/, dark-world/ rules, and they never read this file.
 
 ## CLAUDE CODE SYSTEM EXECUTION DIRECTIVE
@@ -23,6 +23,8 @@ Used only when the user asks for "surya" style. Never mixes with health-decode/,
 2. **Familiar local sight → shock:** "మనం ... వెళ్తే ... కనిపిస్తాయి. కానీ ఇప్పుడు మీకు ఒక షాక్ ఇచ్చే విషయం చెప్పాలి."
 3. **Pop-culture / everyday link:** "2017 లో బాలకృష్ణ గారు హీరోగా నటించిన ... మూవీ వచ్చింది."
 4. **Breaking news + contradiction:** "... మళ్ళీ వస్తుంది. ఏడు నెలల క్రితం ఇదే బిల్ ఓడిపోయింది. అప్పుడు వ్యతిరేకించిన పార్టీ ఇప్పుడు సపోర్ట్ ఇస్తుంది."
+5. **"ఊహించుకోండి" immersive scene (Think Deep):** viewer నే scene లో పెట్టాలి: "ఊహించుకోండి, మీ రాజధానిలో గాలిలో ఆక్సిజన్ బదులు విషం కలిసిపోయింది." / "మీరు ఒక రాకెట్ లో ఆ గ్రహం మీద దిగారని ఊహించుకోండి."
+6. **Everyday object → doubt question (Think Deep):** "రోజూ ఉదయం టీ లోనో పిల్లల పాల గ్లాస్ లోనో మీరు కలిపే ఆ తెల్లటి పొడి, నిజంగా పాలేనా? లేక పాల పేరుతో అమ్ముతున్న ఏదో కెమికలా?"
 - Shock తర్వాత signature confirm line: **"అవును మీరు కరెక్ట్ గానే విన్నారు,"** + same fact మళ్ళీ simple గా.
 - Open loop: "... ఒక ప్రత్యేకమైన విషయం ఉంటుంది, అది వీడియో చివరిలో చెబుతాను." చివర్లో తప్పకుండా close: "మొదట్లో నేను ఒక చిన్న గుర్తు గురించి చెబుతాను అన్నాను గుర్తుందా?" / "ఈ వీడియో మొదట్లో మీకు ఏం చెప్పానంటే ...".
 - Hook చివర 3-5 question stack ("... ఎందుకు? ... ఎలా? ... ఏమవుతుంది?"), తర్వాత fixed close: **"ఈ విషయాలన్నిటి గురించి ఈ వీడియోలో చెప్పబోతున్నాను. ఇక స్టార్ట్ చేస్తాను."**
@@ -36,6 +38,8 @@ Used only when the user asks for "surya" style. Never mixes with health-decode/,
   - "ఇక్కడ ఇంకొక ఇంట్రెస్టింగ్ విషయం ఏంటంటే" (26 సార్లు) / "ఇక్కడ అసలు విషయం ఏంటంటే"
   - "ఇక్కడే ఈ స్టోరీలో ఒక పెద్ద ట్విస్ట్ ఉంది" / "1954 లో ఒక పెద్ద మలుపు వచ్చింది"
   - "ఇప్పుడు అసలు ప్రశ్న — ..." / "అప్పుడు నెహ్రూ గారు ఏం చేశారో తెలుసా?"
+  - (Think Deep) "అసలు కథ ఏంటంటే" / "ఇక్కడే X కథ మొదలవుతుంది" / "మళ్ళీ X విషయానికి వద్దాం" (side track తర్వాత main topic కి) / "అవేంటో చూద్దాం పదండి" (list ముందు) / "ఒక్కసారి ఆగి ఆలోచించండి" (పెద్ద fact ముందు pause)
+- Refrain line (Think Deep): ఒక్కో section ని ఒకే చిన్న line తో మొదలు పెట్టడం ("మెషిన్ మళ్ళీ మెరుస్తుంది" ప్రతి era ముందు). Era / step / stage లాంటి వరుస sections ఉన్నప్పుడు మాత్రమే, ఒక script లో గరిష్టంగా 4 సార్లు.
 - Numbered lists (bold label + full sentences): "పాయింట్ నెంబర్ 1:", "కారణం నెంబర్ వన్ — ఆఫ్రికా:", "థియరీ నెంబర్ 2:", "క్వశ్చన్ నెంబర్ 3:", "మొదటి కంపెనీ: ...", "ఇక చివరి కంపెనీ: ...". ముందు ఒక setup line: "ఇప్పుడు థియరిస్టులు చెప్పే మూడు థియరీస్ చూద్దాం."
 - Section close = one-line punch summary: "చర్చ లేదు, యుద్ధం లేదు, పరిష్కారం లేదు." / "ఈ విధంగా లిస్బన్ లో ఒక పెన్ తో రాసిన ఒక పదం గోవాని ఇండియా నుంచి దూరం చేసింది."
 
@@ -51,7 +55,23 @@ Used only when the user asks for "surya" style. Never mixes with health-decode/,
 - Code-mix level high, news-Telugish: "సెంట్రల్ గవర్నమెంట్ ఒక కొత్త బిల్ ని తీసుకొస్తుంది". Telugu case marker English noun కి విడిగా: "బిల్ ని", "సీట్స్ ని", "కంపెనీకి". అప్పుడప్పుడు పూర్తి English sentence మాట్లాడి వెంటనే తెలుగులో చెప్తాడు ("డీలిమిటేషన్ ఈస్ నథింగ్ బట్ రీడ్రాయింగ్ బౌండరీస్ ఆఫ్ కాన్స్టిట్యూన్సీస్").
 - Sentences medium (12-25 words), ఒక్కో sentence లో ఒక fact. ఒక్కో paragraph = ఒక sub-topic.
 - Numbered lists మాటల్లోనే: "పాయింట్ నెంబర్ వన్ ...", "థియరీ నెంబర్ టూ ...", "మొదటి కంపెనీ ...".
-- Fillers: "సో", "ఈవెన్", "నిజానికి", "అసలు", "ఇక" తక్కువగా, సహజంగా.
+- Fillers: "సో", "ఈవెన్", "నిజానికి", "అసలు", "ఇక", "అంతేకాదు", "ఒక్కసారి" తక్కువగా, సహజంగా.
+
+### 1.5a Sentence Formation (ఒక్కో sentence ఎలా కట్టాలి)
+- Source scripts (Surya + Think Deep) audio-to-text కాబట్టి full stops / "?" లేవు, clauses 30-80 పదాలు కలిసిపోయాయి. అది transcript tool లోపం, style కాదు. మన script లో: ఒక sentence = ఒక fact, 12-22 పదాలు, ప్రతి sentence పూర్తి verb తో ముగియాలి.
+- Shape: [time / place / subject] + [ఏం జరిగింది] + [verb ending]. ఉదా: "1930 ఆగస్టులో, ఆర్కటిక్ మహాసముద్రంలోని ఒక మారుమూల దీవిలో, కొంతమంది ఒక పాత క్యాంప్ ని చూశారు."
+- పొడవు మార్చాలి: 2-3 medium sentences తర్వాత ఒక 2-5 పదాల punch ("ఆట ముగిసింది." / "ఇది పూర్తిగా ఫేక్." / "అంతే."). Punch వరుసగా రెండు రాకూడదు.
+- Question sentence = viewer మనసులో ఉన్న doubt: "మరి మాడకుండా, పోషకాలు పోకుండా ద్రవాన్ని పొడిలా ఎలా మారుస్తారు?" వెంటనే తర్వాతి sentence లో answer మొదలు.
+- Joining: రెండు facts కలిపితే connector ఒక్కటే: కానీ (contrast), అంటే (explain), ఎందుకంటే (reason), అందుకే / కాబట్టి (result), ఆ తర్వాత (time), అయినా (despite), అలాగే / కూడా (add). ఒక sentence లో రెండు connectors వద్దు.
+- Verb endings మార్చుకోవాలి, వరుసగా 3 sentences ఒకే ending వద్దు: ఉంది / ఉంటుంది / ఉన్నాయి, చేస్తారు / అంటారు / చేశారు, పోయాయి / కొట్టాయి, లేదు, అవుతుంది, అన్నమాట, కదా. Viewer action: ఊహించుకోండి / ఆలోచించండి / చూడండి (script కి 2-3 సార్లు మాత్రమే).
+
+### 1.5c Word Bank (Think Deep, 2026-12-10: వాడుకోవచ్చు, సందర్భానికి సరిపోతేనే, ఒక్కో phrase script కి ఒక్కసారి)
+- Feeling / reaction: బాబోయ్, మతి పోతుంది, గుండె దడదడలాడుతుంది, ఒళ్ళు జలదరిస్తుంది, కలవర పెట్టే, నిశ్చేష్టులయ్యారు, అయోమయంలో పడ్డారు, చెవుల్లో మారుమోగుతాయి, ఊపిరాడదు.
+- Idioms: ముందు నుయ్యి వెనక గొయ్యి, ఆట ముగిసింది, నష్టాల బేరం, కట్టలు కట్టలు, విచ్చలవిడిగా, దావానలంలా (వ్యాపించింది), వెనక్కి తగ్గలేదు, గడియారం పరుగులు మొదలు పెట్టింది.
+- Motion / scene: దూసుకు వెళ్తుంది, చక్కర్లు కొట్టాయి, సరసరా కదులుతాయి, తొంగి చూస్తే, మోకరిల్లింది, లాగేస్తుంది, ఇంకిపోతాయి, పొంగుతుంది, హాయిగా, అచ్చం ... లాగా, చిటికెలో జరిగిపోతుంది.
+- Spoken time words: ఇవాళ, ఇప్పటిదాకా, ఆ తర్వాత, ఇప్పుడు ఇప్పుడే.
+- Viewer address: "ఎక్కడో విన్నట్టు ఉంది కదా?", "మీకు గుర్తుందా?", "మీరేమంటారు?", "పిక్నిక్ కి వెళ్తున్నట్టు ఉంది కదా?" (ఊహించిన దానికి వ్యతిరేకంగా జరిగే ముందు).
+- Opinion openers (1.1 లోని "నా దృష్టిలో" తో పాటు): "నిజం చెప్పాలంటే ... అని నేను నమ్ముతాను", "ఇక నా అభిప్రాయం కూడా అదే".
 
 ### 1.5b Connector Limit (repeat చేస్తే routine గా వినిపిస్తుంది)
 - ఒకే connector ("ఇక్కడ ఇంట్రెస్టింగ్ విషయం ఏంటంటే", "ఇప్పుడు మీకు ఒక డౌట్ రావచ్చు"): 10 నిమిషాల video లో గరిష్టంగా 3 సార్లు, ప్రతి దాని మధ్య 3+ నిమిషాలు. Short లో 1 సారి. వరుస paragraphs లో ఒకే connector రాకూడదు.
@@ -64,6 +84,7 @@ Used only when the user asks for "surya" style. Never mixes with health-decode/,
 2. ఒక bigger lesson line ("ముందు తరం కట్టిన పునాది మీద తర్వాతి తరం కొత్త ఇల్లు కట్టింది") / hook image కి callback ("నెక్స్ట్ టైం గచ్చిబౌలిలో ఆ విప్రో బోర్డ్ చూసినప్పుడు ...").
 3. Debate question, రెండు options తో: "మీకు ఏమనిపిస్తుంది? ... లేక ...? కామెంట్ సెక్షన్ లో చెప్పండి."
 4. Fixed CTA (almost word for word every video): "నెక్స్ట్ వీడియో ఏ టాపిక్ మీద చేయాలో కింద కామెంట్స్ లో పెట్టండి. నా ఎక్స్ప్లనేషన్ నచ్చితే వీడియోని లైక్ చేసి షేర్ చేయండి. ఇలాంటి ఇంట్రెస్టింగ్ వీడియోస్ కోసం ఛానల్ ని సబ్స్క్రైబ్ చేయండి. వీడియో పెట్టగానే నోటిఫికేషన్ రావాలంటే సబ్స్క్రైబ్ చేయగానే పక్కనే ఒక బెల్ ఐకాన్ కనబడుతుంది దాని మీద క్లిక్ చేయండి. థాంక్యూ."
+- CTA ముందు ఒక content close line (Think Deep): hook image కి punch ("ప్రపంచంలోనే అత్యంత శక్తివంతమైన కళ్ళు పైనుంచి చూస్తున్నా, పోఖ్రాన్ ఇసుక ఆరోజు ఒక్క రహస్యాన్ని కూడా బయట పెట్టలేదు.") లేదా practical advice ("మీ దగ్గరలో ఉండే రైతుల నుంచి పాలు కొనడమే మంచిది"). CTA మాత్రం పై fixed Surya CTA నే.
 - Ongoing news: "ఈ విషయంలో కొత్త అప్డేట్స్ వచ్చినప్పుడు మీకు మళ్ళీ చెప్తాను."
 
 ### 1.7 Short-form adaptation (మన adaptation మాత్రమే: Surya Shorts చేయడు, user confirmed 2026-12-05)
@@ -81,6 +102,7 @@ Used only when the user asks for "surya" style. Never mixes with health-decode/,
 | రెండు వైపుల వాదన, తర్వాత "నా దృష్టిలో" సొంత అభిప్రాయం | అభిప్రాయం లేకుండా ముగించడం; court / political నేరారోపణలో తీర్పు ఇవ్వడం |
 | Open loop పెడితే చివర్లో close | Loop పెట్టి మర్చిపోవడం |
 | Full spoken sentences, lists మాటల్లో ("పాయింట్ నెంబర్ వన్") | Fragment lines, ఒకే connector వరుసగా |
+| 12-22 పదాల sentence, మధ్యలో చిన్న punch | Source లాగా full stop లేని 30+ పదాల run-on; Word Bank phrases అన్నీ ఒకే script లో కుక్కడం |
 | Telugu local anchor (హైదరాబాద్, మన ఇళ్లల్లో) | Generic foreign-only framing |
 
 ---

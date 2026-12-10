@@ -29,7 +29,7 @@ POLL_SECONDS = 60
 LIMIT_WAIT = 20 * 60  # after a usage-limit stop, wait before trying again
 RUN_TIMEOUT_MIN = 180  # 2026-12-07: 56 Dark rows in one run need more than 90
 CHANNELS = ("health", "zumba", "dark")
-BATCH = 5  # RUN rows per session (2026-12-07, user: 56 in one session = context fills, quality drops); rest next poll
+BATCH = 5  # rows per session, run + check + fix (user, 2026-12-07 / 12-08); the rest go at the next poll
 ALLOWED = ["Read", "Glob", "Grep", "WebSearch", "WebFetch", "Skill", "Agent",
            "Edit(script-system/*/scripts/**)", "Edit(**/05-past-scripts-log.md)",  # Edit rules also cover the Write tool
            "Edit(script-system/tmp/**)",  # check-result / fix text files (no write there = row left START -> ERROR)
@@ -52,6 +52,12 @@ def prompt_for(ch, rows):
             "given that still shows START or RUNNING must be finished now (or set to ERROR with the reason)")
 
 
+def batch(rows):
+    """pending() rows -> the first BATCH. FIX ALL trigger rows go last: once their CHECK is cleared,
+    the REPEATED rows still waiting would no longer be listed."""
+    return sorted(rows, key=lambda x: bool(x.get("trigger")))[:BATCH]
+
+
 def log(msg):
     with open(LOG, "a", encoding="utf-8") as f:
         f.write(f"{datetime.datetime.now():%Y-%m-%d %H:%M:%S} {msg}\n")
@@ -67,7 +73,7 @@ def pending():
         if r.returncode:
             return None
         # "fix" kept apart from "check": a FIX ALL set while a check run ends must not look like a stuck check
-        rows = [(x["row"], "run" if x["run"] else "check" if x["check"] else "fix") for x in json.loads(r.stdout or "[]")]
+        rows = [(x["row"], "run" if x["run"] else "check" if x["check"] else "fix") for x in batch(json.loads(r.stdout or "[]"))]
         if rows:
             found[ch] = rows
     return found
@@ -114,9 +120,6 @@ def run_claude(ch, rows):
 
 def once():
     found = pending()
-    for ch, rows in (found or {}).items():  # only the first BATCH RUN rows; check/fix rows all go
-        runs = [x for x in rows if x[1] == "run"][:BATCH]
-        found[ch] = runs + [x for x in rows if x[1] != "run"]
     if found:
         log(f"START found {found} -> running {len(found)} channel(s) in parallel")
         for ch, rows in found.items():  # RUN rows show RUNNING (yellow) at once, not only when the run reaches them

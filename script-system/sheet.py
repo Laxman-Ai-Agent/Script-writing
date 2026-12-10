@@ -206,7 +206,7 @@ def main(a):
             e = {"row": r["row"], "id": r["A"], "topic": r["B"], "extra": r["C"],
                  "result": r[c["result"]],  # current TEMPLATES CHECK text: what a FIX / re-check must address
                  "run": r[c["run"]] in ("START", "RUNNING"), "check": r[c["check"]] == "START",  # RUN RUNNING: set by watcher before the run
-                 "fix": r[c["check"]] == "FIX" or (fix_all and rep and r[c["check"]] != "RUNNING"),
+                 "fix": r[c["check"]] == "FIX" or (fix_all and rep and r[c["check"]] not in ("RUNNING", "ERROR")),
                  "trigger": r[c["check"]] == "FIX ALL"}  # trigger rows that are not REPEATED: just set CHECK=DONE
             if e["run"] or e["check"] or e["fix"] or e["trigger"]:
                 p.append(e)

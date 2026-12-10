@@ -8,3 +8,5 @@ script-system/dark-world/scripts/_compare-*/
 script-system/dark-world/scripts/_revise/
 script-system/dark-world/scripts/_ideas/
 script-system/tmp/
+script-system/dashboard/backups/
+script-system/dashboard/server.log

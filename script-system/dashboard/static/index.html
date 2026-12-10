@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Script Studio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="dot"></span>Script Studio</div>
+  <nav id="tabs" class="tabs" role="tablist"></nav>
+  <button id="refresh" class="btn ghost" title="Reload from Google Sheet">↻ Refresh</button>
+</header>
+
+<main class="layout">
+  <section id="grid-view" class="panel">
+    <div class="panel-head">
+      <h2><span id="grid-title"></span> <span id="count" class="muted"></span></h2>
+      <div class="head-right">
+        <input id="search" type="search" placeholder="Search…" aria-label="Search rows">
+        <button id="add-row" class="btn primary">+ Add row</button>
+      </div>
+    </div>
+    <div class="grid-wrap"><table id="grid" class="grid"></table></div>
+  </section>
+
+  <section id="topics-view" hidden>
+    <div id="topic-cols" class="topic-cols"></div>
+  </section>
+</main>
+
+<dialog id="drawer" class="drawer">
+  <div class="drawer-head">
+    <div class="meta-fields">
+      <div id="d-id" class="muted"></div>
+      <h3 id="d-col"></h3>
+    </div>
+    <button class="btn ghost" data-close aria-label="Close">✕</button>
+  </div>
+  <div id="d-draft" class="draft" hidden>
+    Unsaved draft found for this cell.
+    <button id="d-draft-use" class="btn sm primary">Restore draft</button>
+    <button id="d-draft-drop" class="btn sm">Discard</button>
+  </div>
+  <div class="tools">
+    <input id="d-find" placeholder="Find" aria-label="Find">
+    <input id="d-repl" placeholder="Replace with" aria-label="Replace with">
+    <button id="d-repl-go" class="btn sm">Replace all</button>
+    <span class="grow"></span>
+    <button id="d-check" class="btn sm">Check rules</button>
+  </div>
+  <textarea id="d-text" lang="te" spellcheck="false"></textarea>
+  <ul id="d-problems" class="problems" hidden></ul>
+  <div class="drawer-foot">
+    <span id="d-meta" class="muted"></span>
+    <div class="foot-btns">
+      <button id="d-copy" class="btn">Copy</button>
+      <button id="d-save" class="btn primary" title="Ctrl+S">Save</button>
+    </div>
+  </div>
+</dialog>
+
+<div id="toast" class="toast" role="status"></div>
+
+<script src="api.js"></script>
+<script src="editor.js"></script>
+<script src="grid.js"></script>
+<script src="topics.js"></script>
+<script src="tabs.js"></script>
+</body>
+</html>

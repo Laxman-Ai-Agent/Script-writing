@@ -1,0 +1,12 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "dashboard",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["-X", "utf8", "script-system/dashboard/server.py"],
+      "port": 8765,
+      "autoPort": false
+    }
+  ]
+}

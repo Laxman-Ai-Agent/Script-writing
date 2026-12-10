@@ -79,4 +79,4 @@ Base style = Surya explainer (user, 2026-12-05: పాత style rules, పాత
 ## MODULE 2: EXCLUSIONS
 1. పాత sample hook *"నాకు అంత టైం ఎక్కడిది అంటారా?... ఐతే చెప్తా జాగ్రత్తగ విను"* పూర్తిగా నిషేధం.
 2. Gossip (`అంట`), ఆరోగ్య claims, భయపెట్టే పదాలు వద్దు (Module 3, `06`).
-3. **Surya నుండి తీసుకోకూడనివి:** ఆయన topics / facts / వాక్యాలు, bell-icon line, `థాంక్యూ`, English పదాలను తెలుగు లిపిలో రాయడం (అది transcript tool ది, ఆయన style కాదు).
+3. **Surya నుండి తీసుకోకూడనివి:** ఆయన topics / facts / వాక్యాలు, Surya fixed CTA (LONG CTA = 03 §5.0c (A) / (B) pool మాత్రమే), English పదాలను తెలుగు లిపిలో రాయడం (అది transcript tool ది, ఆయన style కాదు).

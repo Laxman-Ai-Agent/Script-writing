@@ -69,4 +69,4 @@ Base style = Surya explainer (user, 2026-12-05: పాత style rules తీస�
 2. **Strictly Banned Persona:** *"డాక్టర్"* / *"AI డాక్టర్"* పరిచయంలో వద్దు (Medical Impersonation / YMYL).
 3. **Strictly Banned Diet & Lifestyle Tips:** *"రోజూ ముప్పై నిమిషాలు నడవడం, హెల్తీ ఫుడ్, స్మోకింగ్‌కి దూరం"* లాంటి సలహాలు వద్దు.
 4. **Calm Science Tone Only:** అతిశయోక్తి / భయపెట్టే పదాలు వద్దు (`06` Part A1).
-5. **Surya నుండి తీసుకోకూడనివి:** narrator opinion / debate ప్రశ్న, Like-Share-Subscribe-Bell CTA, `థాంక్యూ`, English పదాలను తెలుగు లిపిలో రాయడం.
+5. **Surya నుండి తీసుకోకూడనివి:** narrator opinion / debate ప్రశ్న, Surya fixed CTA (LONG CTA = 03 §5.0c (A) / (B) pool మాత్రమే), English పదాలను తెలుగు లిపిలో రాయడం.

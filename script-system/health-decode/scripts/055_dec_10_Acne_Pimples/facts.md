@@ -1,0 +1,28 @@
+# Acne and Pimples - facts (S055, 2026-12-10)
+
+| Claim | Source | Confidence |
+|---|---|---|
+| Acne starts when a hair follicle gets blocked with excess oil (sebum) and dead skin cells, then bacteria grow inside and cause inflammation and pus | https://www.nhs.uk/conditions/acne/causes/ ; https://my.clevelandclinic.org/health/diseases/12233-acne | high |
+| Reviews describe four drivers: sebaceous gland overactivity, follicle blockage (hyperkeratinization), Cutibacterium acnes bacteria, and the resulting inflammation | https://pmc.ncbi.nlm.nih.gov/articles/PMC6678709/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC10283232 | medium |
+| Hormones, especially androgens like testosterone, drive sebum production, which is why acne peaks in teens and young adults | https://my.clevelandclinic.org/health/diseases/12233-acne ; https://pmc.ncbi.nlm.nih.gov/articles/PMC6678709/ | high |
+| Sebum plays a primary role in acne pathophysiology, and androgen-driven sebum feeds C. acnes growth and inflammation | https://pubmed.ncbi.nlm.nih.gov/38146664/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC6678709/ | medium |
+| C. acnes is a normal skin bacterium; total numbers are similar in acne patients and healthy people, and specific strains seem to matter more than overgrowth | https://pmc.ncbi.nlm.nih.gov/articles/PMC12735603/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC10283232 | medium |
+| Acne onset coincides with puberty, so prevalence is highest in adolescents and low in children before puberty | https://pmc.ncbi.nlm.nih.gov/articles/PMC6678709/ ; https://dermnetnz.org/topics/acne-vulgaris | medium |
+| An estimated 80 percent of people aged 11 to 30 have at least mild acne; DermNet says nearly everyone has acne at some time | https://my.clevelandclinic.org/health/diseases/12233-acne ; https://dermnetnz.org/topics/acne-vulgaris | medium |
+| Indian studies report acne in roughly 60 to 67 percent of adolescents in some regions (figures vary by study and region) | https://core.ac.uk/download/477852792.pdf ; https://pmc.ncbi.nlm.nih.gov/articles/PMC8971946/table/tbl4 | low |
+| Myth check: AAD does not say greasy food causes acne; any link with fries is probably not because of the grease but the high glycemic effect | https://www.aad.org/public/diseases/acne/causes/diet ; https://my.clevelandclinic.org/health/diseases/12233-acne | medium |
+| Small studies suggest high glycemic foods (white bread, fries, sugary drinks) may worsen acne, possibly through blood sugar spikes that raise inflammation and oil production; other studies found no link | https://www.aad.org/public/diseases/acne/causes/diet ; https://pmc.ncbi.nlm.nih.gov/articles/PMC10283232 | medium |
+| A Western diet high in glycemic load and dairy may aggravate acne by raising insulin and insulin-like growth factor 1 (IGF-1) | https://pmc.ncbi.nlm.nih.gov/articles/PMC10283232 ; https://pubmed.ncbi.nlm.nih.gov/27061046/ | medium |
+| Some studies link cow's milk, including skim milk, to more breakouts; no studies found yogurt or cheese increase breakouts | https://www.aad.org/public/diseases/acne/causes/diet ; https://my.clevelandclinic.org/health/diseases/12233-acne | medium |
+| Chocolate is not directly linked to acne, but high-sugar diets, skim milk and whey protein have been linked to breakouts in some studies | https://my.clevelandclinic.org/health/diseases/12233-acne | medium |
+| Stress raises cortisol, which can make breakouts worse | https://my.clevelandclinic.org/health/diseases/12233-acne | medium |
+| Hormone shifts during puberty, periods, pregnancy and menopause, and conditions like PCOS, contribute to acne | https://www.nhs.uk/conditions/acne/causes/ ; https://my.clevelandclinic.org/health/diseases/12233-acne | high |
+| Greasy skin or hair products and certain medicines can contribute to acne (so heavy oils on face or hairline are a possible trigger) | https://www.nhs.uk/conditions/acne/causes/ | medium |
+| Popping or picking pimples can cause scars; scarring happens when acne damages deeper skin layers, so let spots heal on their own | https://my.clevelandclinic.org/health/diseases/12233-acne ; https://www.nhs.uk/conditions/acne/causes/ | high |
+| In skin of colour (common in India), acne often leaves dark marks (post-inflammatory hyperpigmentation) that can last long after the pimple heals, and keloid scars are more common on the jawline, chest and back | https://dermnetnz.org/topics/acne-vulgaris | medium |
+| Individual pimples usually settle fast, but deeper nodules can persist for months and scar | https://dermnetnz.org/topics/acne-vulgaris | medium |
+| Benzoyl peroxide, sold over the counter, targets surface bacteria; lower strengths and washes are less irritating | https://my.clevelandclinic.org/health/diseases/12233-acne | medium |
+| Retinoids (vitamin A derivatives) unclog pores and must be applied to the whole affected area, not as spot treatment; results often take several months | https://my.clevelandclinic.org/health/diseases/12233-acne ; https://dermnetnz.org/topics/acne-vulgaris | medium |
+| Treatment steps with severity: mild uses topical products, moderate may need oral antibiotics or hormone-blocking pills, severe may need oral isotretinoin, all under a doctor | https://dermnetnz.org/topics/acne-vulgaris | high |
+| Wash gently twice a day with a mild cleanser and avoid scrubbing | https://www.nhs.uk/conditions/acne/causes/ | medium |
+| See a dermatologist early to avoid scarring, and if acne is stubborn, painful or deep, or a treatment causes irritation | https://my.clevelandclinic.org/health/diseases/12233-acne ; https://dermnetnz.org/topics/acne-vulgaris | high |

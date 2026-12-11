@@ -106,3 +106,13 @@ Only for The Dark World. Other channels never use these files.
 - **Scenarios / Analogies:** బస్ స్టాండ్ UPI payment చేస్తూ బస్ మిస్ = Change Blindness; Desktop Icons (Hoffman); local: గుడి కుంకుమ ఎరుపు; Short: none
 - **Opinion Line:** lesson: ప్రపంచం కిటికీ కాదు, మెదడు ప్రతి క్షణం గీసే బొమ్మ; opinion "నా దృష్టిలో మెదడు ఊహిస్తుంది, కానీ బయట ప్రపంచం లేదని కాదు (Signals తో సరిచూసుకుంటుంది)"; debate: నిజమైన ప్రపంచమా / Desktop Icons యేనా; Short: "నాకు అనిపించేది, రంగులు బయటి ప్రపంచం నుంచే"
 - **CTA + Comment Question:** recap "ఇంత సేపు చూసిన రుజువులను ఒక దగ్గర పేర్చి చూద్దాం"; కళ్ళను కొత్తగా చూపిస్తే Like + డ్రెస్ రంగు మీద వాదించిన ఫ్రెండ్ కి Share + మెదడు మాయల Subscribe; Short: నిజమా / మెదడు బొమ్మా మీ మాట Comment చేయండి + మెదడు ట్రిక్స్ Follow
+
+- **Topic:** S13-S21, S30-S33 Short only (2026-12-11, E column was empty; long D unchanged; written from each row's D text)
+- **Hooks:** S13 Mars జీవం ప్రశ్న; S14 ఆపే బటనే పగలగొట్టింది; S15 ఎవరూ చదవలేని పుస్తకం; S17 ఓడలో గ్రహణ యంత్రం; S18 మనకంటే ముందు Plastic; S19 చూసేది మెదడు అంచనా; S20 హద్దు ఆహారం; S21 Atlantis vs Helike; S30 మూడు కారణాలు ఒకే స్పందన; S31 రసం కాదు Gas; S32 దాచిన జవాబులు వెతకదు; S33 Phone వింటుంది (confirm line here)
+- **Analogies:** Brakes = Control Rods, Pencil = Graphite (S14); సైకిల్ చైన్ చక్రం = Gear (S17); రొయ్య = Amphipod (S18); Camera (S19); Phone Keyboard (S32)
+- **Opinion + CTA:** summary openers rotated (మొత్తానికి / అంటే / సింపుల్‌గా / ఇదే అసలు కథ / చివరికి లెక్క ఇదే / సో); each a two-option Comment question + Follow line in new words; "ఇలాంటి ... కోసం Follow" frame only in S15, S18, S31
+
+### 2026-12-11 CTA batch (S01-S101, D + E, all rows)
+- LONG: old "...-ాలంటే, The Dark World ని subscribe" / old pool lines removed; every row now ends with ONE 03 §5.0c pool line (space topics 82/85/90, history 83/86, rest rotated; same line never within 5 rows; comment-asking and next-video lines not used).
+- SHORT: trailing "Comment ... + The Dark World ని Follow" replaced by one very short line from the 6 in 04 Ending, rotated in row order.
+- Next scripts: pick a pool line not used in the last 5 rows; Short CTA = next of the 6.

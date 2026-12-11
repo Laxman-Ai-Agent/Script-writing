@@ -2,6 +2,7 @@
 so a word added there is enforced at once (no second list to keep in sync).
 
 Usage:  python script-system/check.py <health|zumba|dark> <script.txt> [...]   exit 1 on any problem
+        (a file whose name contains "short" is checked as a Short: Dark World Short must have NO opinion)
         python script-system/check.py facts <facts.md>     health/zumba: every claim with a number needs 2 sources
         python script-system/check.py selftest
 """
@@ -11,7 +12,7 @@ from pathlib import Path
 RULES = Path(__file__).parent  # each channel folder sits next to this file
 FOLDER = {"health": "health-decode", "zumba": "zumba-fitness", "dark": "dark-world"}
 CITE = {"health": r"W-H-O|I-C-M-R|C-D-C|N-I-H", "zumba": r"W-H-O|I-C-M-R|C-D-C|N-I-H|A-C-S-M"}
-OPINION = {"dark": r"నాకు అనిపి|నా దృష్టిలో|నా అభిప్రాయం"}  # 2026-12-07: own opinion mandatory
+OPINION = {"dark": r"నాకు అనిపి|నా దృష్టిలో|నా అభిప్రాయం|నా ఊహ"}  # long: own opinion mandatory (2026-12-07); short: none (2026-12-11)
 RAW_ACRONYMS = r"\b(WHO|ICMR|CDC|NIH|ACSM|NASA|ISRO|ESA|CERN|NOAA|IMD)\b"
 MAX_WORDS = 22       # one sentence = one TTS breath; existing scripts: p99 = 20 words (2026-12-06)
 WORDS_PER_MIN = 150  # estimate; recalibrate from a real recording
@@ -42,7 +43,7 @@ def banned(ch):
     return {t for t in hard if len(t) > 1}, limited
 
 
-def check(ch, text):
+def check(ch, text, short=False):
     hard, limited = banned(ch)
     bad = []
     if re.search(r"\d", text):
@@ -64,7 +65,9 @@ def check(ch, text):
         bad.append("acronym without hyphens")
     if ch in CITE and not re.search(CITE[ch], text):
         bad.append("no voice citation")
-    if ch in OPINION and not re.search(OPINION[ch], text):
+    if ch in OPINION and short and re.search(OPINION[ch], text):
+        bad.append("opinion in Short (01 §1.2: Shorts have no opinion)")
+    elif ch in OPINION and not short and not re.search(OPINION[ch], text):
         bad.append("no narrator opinion (01 §1.2)")
     if re.search(r"[\[\]#*•]|[\U0001F300-\U0001FAFF☀-➿]", text):
         bad.append("markdown/emoji")
@@ -95,6 +98,7 @@ def selftest():
     assert check("health", "Cellsలో 37 WHO") and not check("health", "Cells లో W-H-O ప్రకారం ముప్పై ఏడు.")
     assert any("హత్య" in b for b in check("dark", "అక్కడ హత్య జరిగింది."))
     assert any("opinion" in b for b in check("dark", "అది జరిగింది.")) and not check("dark", "నా దృష్టిలో ఇది నిజం.")
+    assert any("opinion" in b for b in check("dark", "నా దృష్టిలో ఇది నిజం.", short=True)) and not check("dark", "అది జరిగింది.", short=True)
     assert not any("banned" in b for b in check("dark", "అంటే దాని వల్ల ఇలా జరుగుతుంది."))
     lim = check("health", "ఇప్పుడు తెలుసుకుందాం. ఇప్పుడు తెలుసుకుందాం. W-H-O")
     assert any("limited" in b for b in lim) and not any("banned" in b for b in lim), lim
@@ -121,7 +125,7 @@ if __name__ == "__main__":
     rc = 0
     for f in a[1:]:
         text = Path(f).read_text(encoding="utf-8")
-        b = check(a[0], text)
+        b = check(a[0], text, short="short" in Path(f).name.lower())
         words = len(text.split())
         print(f, f"({words} words, ~{words / WORDS_PER_MIN:.1f} min)", "OK" if not b else b)
         rc |= bool(b)

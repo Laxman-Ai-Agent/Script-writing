@@ -1,8 +1,10 @@
 """Google Sheet connector for the channel tabs (one spreadsheet, one tab per channel).
 
-health  (tab "Health-Decode") and dark (tab "Dark-World"), same columns:
-          A ID | B Topic | C Extra | D LONG | E SHORT | F RUN
+health  (tab "Health-Decode"): A ID | B Topic | C Extra | D LONG | E SHORT | F RUN
           | G LONG-UPDATED (user) | H SHORT-UPDATED (user) | I TEMPLATES CHECK | J CHECK
+dark    (tab "Dark-World", 2026-12-11): A ID | B Topic | C Extra | D LONG | E SHORT | F RUN | G MONETIZATION CHECK
+          F is RUN and CHECK in one dropdown: START = generate, CHECK = monetization check (CHECKING while it runs),
+          G = issues + what to change; the user edits D / E by hand (no *-UPDATED columns, no FIX)
 zumba   (tab "Zumba-Fitness"): A ID | B Topic | C Extra | D SHORT | E RUN
                                | F SHORT-UPDATED (user) | G TEMPLATES CHECK | H CHECK      (short only, no long video)
 
@@ -36,8 +38,9 @@ KEY = Path(__file__).parent / "credentials" / "service-account.json"
 CHANNELS = {
     "health": {"tab": "Health-Decode", "last": "J", "long": "D", "short": "E", "run": "F",
                "long_user": "G", "short_user": "H", "result": "I", "check": "J"},
-    "dark": {"tab": "Dark-World", "last": "J", "long": "D", "short": "E", "run": "F",
-             "long_user": "G", "short_user": "H", "result": "I", "check": "J"},
+    "dark": {"tab": "Dark-World", "last": "G", "long": "D", "short": "E", "run": "F",
+             "long_user": None, "short_user": None, "result": "G", "check": "F",
+             "check_on": {"START": "CHECK", "RUNNING": "CHECKING"}},  # check shares F: own trigger values
     "zumba": {"tab": "Zumba-Fitness", "last": "H", "long": None, "short": "D", "run": "E",
               "long_user": None, "short_user": "F", "result": "G", "check": "H"},
     "epic": {"tab": "Epic-Mythology", "last": "J", "long": "D", "short": "E", "run": "F",
@@ -46,6 +49,11 @@ CHANNELS = {
 FOLDERS = {"health": "health-decode", "dark": "dark-world", "zumba": "zumba-fitness", "epic": "epic-mythology"}
 FILES = {"long": "script.txt", "short": "short.txt"}
 STATES = {"START", "RUNNING", "DONE", "ERROR", "FIX", "FIX ALL"}
+
+
+def cval(ch, state):
+    """Cell value of a CHECK state (dark: CHECK shares the RUN column, so START -> CHECK, RUNNING -> CHECKING)."""
+    return CHANNELS[ch].get("check_on", {}).get(state, state)
 
 
 def writable(ch):
@@ -171,7 +179,7 @@ def selftest():
     assert updates("health", 5, {"D": "x", "F": "DONE"})[0]["range"] == "Health-Decode!D5"
     assert updates("zumba", 5, {"D": "x", "E": "DONE"})[1]["range"] == "Zumba-Fitness!E5"
     assert updates("dark", 3, {"E": "x"})[0]["range"] == "Dark-World!E3"
-    for ch, locked in (("health", "ABCGH"), ("dark", "ABCGH"), ("zumba", "ABCFIJ")):
+    for ch, locked in (("health", "ABCGH"), ("dark", "ABCH"), ("zumba", "ABCFIJ")):
         for col in locked:
             try:
                 updates(ch, 5, {col: "x"}); raise AssertionError((ch, col))
@@ -185,6 +193,8 @@ def selftest():
     assert "ఈ వీడియోలో మనం అసలు" in overlap(a, [b])["S2"]
     sk = skel(" ".join(f"వాక్యం{i} ఇది." for i in range(20)) + " మరి ఎందుకు? అంతే.", head=2, tail=1)
     assert len(sk) == 4 and sk[-1] == "అంతే." and "మరి ఎందుకు?" in sk, sk
+    assert cval("dark", "START") == "CHECK" and cval("dark", "DONE") == "DONE" and cval("health", "START") == "START"
+    assert updates("dark", 4, {"G": "x"})[0]["range"] == "Dark-World!G4"
     assert local_dir("health", "") is None and local_dir("health", "S999") is None
     print("selftest ok")
 
@@ -205,7 +215,7 @@ def main(a):
             rep = r[c["result"]].startswith("REPEATED")
             e = {"row": r["row"], "id": r["A"], "topic": r["B"], "extra": r["C"],
                  "result": r[c["result"]],  # current TEMPLATES CHECK text: what a FIX / re-check must address
-                 "run": r[c["run"]] in ("START", "RUNNING"), "check": r[c["check"]] == "START",  # RUN RUNNING: set by watcher before the run
+                 "run": r[c["run"]] in ("START", "RUNNING"), "check": r[c["check"]] == cval(ch, "START"),  # RUN RUNNING: set by watcher before the run
                  "fix": r[c["check"]] == "FIX" or (fix_all and rep and r[c["check"]] not in ("RUNNING", "ERROR")),
                  "trigger": r[c["check"]] == "FIX ALL"}  # trigger rows that are not REPEATED: just set CHECK=DONE
             if e["run"] or e["check"] or e["fix"] or e["trigger"]:
@@ -215,7 +225,7 @@ def main(a):
         rows_, kind, state = [int(x) for x in a[2].split(",")], a[3], a[4]
         assert kind in ("run", "check") and state in STATES
         return api().values().batchUpdate(spreadsheetId=SID, body={"valueInputOption": "RAW", "data": [
-            u for r in rows_ for u in updates(ch, r, {c[kind]: state})]}).execute()
+            u for r in rows_ for u in updates(ch, r, {c[kind]: cval(ch, state) if kind == "check" else state})]}).execute()
     if cmd == "write":
         row, files = int(a[2]), [Path(f).read_text(encoding="utf-8").strip() for f in a[3:]]
         if c["long"]:
@@ -266,9 +276,9 @@ def main(a):
                 print(r["A"], "->", [x.name for x in done if x] or "no folder")
         return
     if cmd == "stuck":
-        busy = ("START", "RUNNING")
-        return print(json.dumps([{"row": r["row"], "run": r[c["run"]] in busy, "check": r[c["check"]] in busy}
-                                 for r in rows(ch) if r[c["run"]] in busy or r[c["check"]] in busy]))
+        busy, cbusy = ("START", "RUNNING"), (cval(ch, "START"), cval(ch, "RUNNING"))
+        return print(json.dumps([{"row": r["row"], "run": r[c["run"]] in busy, "check": r[c["check"]] in cbusy}
+                                 for r in rows(ch) if r[c["run"]] in busy or r[c["check"]] in cbusy]))
     print(__doc__)
 
 

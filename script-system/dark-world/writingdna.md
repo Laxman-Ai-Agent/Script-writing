@@ -1,6 +1,6 @@
 # The Dark World - Channel DNA (on top of the Common DNA)
 **ముందు `script-system/surya/surya_dna.md` (Common DNA, Module 1-2) చదవాలి** (single DNA, user 2026-12-10). ఈ file లో The Dark World కి మాత్రమే ఉండే rules; Common DNA తో తేడా వస్తే ఈ file గెలుస్తుంది. Common DNA లోని Module S (Surya standalone) ఈ channel వాడదు (కింది opinion rule ఈ channel దే).
-ఈ channel లో ప్రతి script (LONG + Short) లో narrator సొంత అభిప్రాయం తప్పనిసరి (1.2, user 2026-12-07).
+ఈ channel లో ప్రతి LONG script లో narrator సొంత అభిప్రాయం తప్పనిసరి; Short లో అభిప్రాయం అస్సలు వద్దు (1.2, user 2026-12-11).
 
 ## SYSTEM EXECUTION DIRECTIVE
 - ఈ folder (`script-system/dark-world/`) లోని ఆరు files + Common DNA లో ఉన్న ప్రతి నియమం కచ్చితమైన rule.
@@ -18,10 +18,10 @@
 - Local Telugu Detail examples: కరెంట్ పోయినప్పుడు ఇంట్లో, బస్ స్టాండ్ లో UPI payment, సినిమా హాల్, మన ఊరి గుడి / పొలం, హైదరాబాద్ లోని తెలిసిన చోట్లు.
 - **Visual anchor:** వస్తువుల రంగు, ఆకారం, కదలిక వర్ణించాలి (`03` §5.1); Common 1.7 కదలిక పదాలు ఇక్కడ.
 
-### 1.2 Narrator Opinion Rule (ప్రతి script లో తప్పనిసరి — LONG + Short, user 2026-12-07)
+### 1.2 Narrator Opinion Rule (LONG లో తప్పనిసరి, Short లో వద్దు — user 2026-12-07, Short 2026-12-11)
 - **సొంత అభిప్రాయం తప్పనిసరి:** `నాకు అనిపించేది ...`, `నా దృష్టిలో ...`, `నా అభిప్రాయం ఏంటంటే ...`, `నిజం చెప్పాలంటే ... అని నేను నమ్ముతాను`, `ఇక నా అభిప్రాయం కూడా అదే` (wording ప్రతి script కి మారుస్తూ). ఒక పక్షం తీసుకుని, script లోని facts తో ఒక్క కారణం చెప్పాలి; "రెండూ కావచ్చు" అని తప్పించుకోకూడదు.
 - **LONG:** (1) వివాదం ఉన్న topic లో `ఒకవైపు ... అంటున్నారు, ఇంకోవైపు ... అంటున్నారు` రెండు వైపులు source తో; (2) చివర్లో 1 lesson line (భావం: *"ముందు తరం కట్టిన పునాది మీద తర్వాతి తరం కొత్త ఇల్లు కట్టింది"*); (3) వెంటనే సొంత అభిప్రాయం (simple topic కి 1-2 వాక్యాలు, వివాదం / లోతైన topic కి చిన్న paragraph; user 2026-12-08); (4) viewer కి రెండు options తో debate ప్రశ్న (`మీకు ఏమనిపిస్తుంది? ... లేక ...?` / `మీరేమంటారు?`).
-- **Short:** comment prompt కి ముందు సొంత అభిప్రాయం (1-3 వాక్యాలు, Short word limit లోపే). Shorts లో lesson line, రెండు వైపుల వాదన వద్దు.
+- **Short (user, 2026-12-11):** సొంత అభిప్రాయం అస్సలు వద్దు (`నా దృష్టిలో`, `నాకు అనిపించేది`, `నా అభిప్రాయం`, `నా ఊహ` లాంటివి ఏవీ రాకూడదు). recap తర్వాత నేరుగా debate ప్రశ్న (comment prompt) + Follow. Shorts లో lesson line, రెండు వైపుల వాదన కూడా వద్దు.
 - జరగని సొంత అనుభవాలు, ఆధారం లేని claims వద్దు. Fact ముందు, అభిప్రాయం తర్వాత; అభిప్రాయాన్ని fact లాగా చెప్పకూడదు.
 - వద్దు: ఆరోగ్య సలహా, రాజకీయ / మత పక్షం, ఒక వ్యక్తి / సంస్థ మీద తీర్పు, భయపెట్టే అంచనాలు.
 

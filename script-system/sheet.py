@@ -2,9 +2,9 @@
 
 health  (tab "Health-Decode"): A ID | B Topic | C Extra | D LONG | E SHORT | F RUN
           | G LONG-UPDATED (user) | H SHORT-UPDATED (user) | I TEMPLATES CHECK | J CHECK
-dark    (tab "Dark-World", 2026-12-11): A ID | B Topic | C Extra | D LONG | E SHORT | F RUN | G MONETIZATION CHECK
+dark    (tab "Dark-World", 2026-12-11): A ID | B Topic | C Extra | D LONG | E SHORT | F RUN | G LONG CHECK | H SHORT CHECK
           F is RUN and CHECK in one dropdown: START = generate, CHECK = monetization check (CHECKING while it runs),
-          G = issues + what to change; the user edits D / E by hand (no *-UPDATED columns, no FIX)
+          G / H = long / short issues (old line -> new line); the user edits D / E by hand (no *-UPDATED columns, no FIX)
 zumba   (tab "Zumba-Fitness"): A ID | B Topic | C Extra | D SHORT | E RUN
                                | F SHORT-UPDATED (user) | G TEMPLATES CHECK | H CHECK      (short only, no long video)
 
@@ -21,7 +21,7 @@ Usage:  python sheet.py <health|dark|zumba> <command> ...
                                           reduced to hook/intro, questions, authority line, ending (user edit wins);
                                           several rows = one call for a whole CHECK batch (all listed rows in full)
   overlap <row>                           shared 4-word phrases with other rows
-  check-result <row> <result.txt>         TEMPLATES CHECK=result, CHECK=DONE
+  check-result <row> <result.txt> [short_result.txt]   TEMPLATES CHECK=result, CHECK=DONE (dark: long -> G, short -> H)
   fix <row> <long|short> <fixed.txt> <result.txt>   CHECK=FIX / FIX ALL: fixed text -> *-UPDATED, result, CHECK=DONE,
                                           and the same text into the row's local script.txt / short.txt
   sync                                    copy every row's final text (user edit wins) into its local script folder
@@ -38,8 +38,8 @@ KEY = Path(__file__).parent / "credentials" / "service-account.json"
 CHANNELS = {
     "health": {"tab": "Health-Decode", "last": "J", "long": "D", "short": "E", "run": "F",
                "long_user": "G", "short_user": "H", "result": "I", "check": "J"},
-    "dark": {"tab": "Dark-World", "last": "G", "long": "D", "short": "E", "run": "F",
-             "long_user": None, "short_user": None, "result": "G", "check": "F",
+    "dark": {"tab": "Dark-World", "last": "H", "long": "D", "short": "E", "run": "F",
+             "long_user": None, "short_user": None, "result": "G", "result_short": "H", "check": "F",
              "check_on": {"START": "CHECK", "RUNNING": "CHECKING"}},  # check shares F: own trigger values
     "zumba": {"tab": "Zumba-Fitness", "last": "H", "long": None, "short": "D", "run": "E",
               "long_user": None, "short_user": "F", "result": "G", "check": "H"},
@@ -58,7 +58,7 @@ def cval(ch, state):
 
 def writable(ch):
     c = CHANNELS[ch]
-    return {c[k] for k in ("long", "short", "run", "result", "check") if c[k]}
+    return {c[k] for k in ("long", "short", "run", "result", "result_short", "check") if c.get(k)}
 
 
 def api():
@@ -179,7 +179,7 @@ def selftest():
     assert updates("health", 5, {"D": "x", "F": "DONE"})[0]["range"] == "Health-Decode!D5"
     assert updates("zumba", 5, {"D": "x", "E": "DONE"})[1]["range"] == "Zumba-Fitness!E5"
     assert updates("dark", 3, {"E": "x"})[0]["range"] == "Dark-World!E3"
-    for ch, locked in (("health", "ABCGH"), ("dark", "ABCH"), ("zumba", "ABCFIJ")):
+    for ch, locked in (("health", "ABCGH"), ("dark", "ABCI"), ("zumba", "ABCFIJ")):
         for col in locked:
             try:
                 updates(ch, 5, {col: "x"}); raise AssertionError((ch, col))
@@ -194,7 +194,7 @@ def selftest():
     sk = skel(" ".join(f"వాక్యం{i} ఇది." for i in range(20)) + " మరి ఎందుకు? అంతే.", head=2, tail=1)
     assert len(sk) == 4 and sk[-1] == "అంతే." and "మరి ఎందుకు?" in sk, sk
     assert cval("dark", "START") == "CHECK" and cval("dark", "DONE") == "DONE" and cval("health", "START") == "START"
-    assert updates("dark", 4, {"G": "x"})[0]["range"] == "Dark-World!G4"
+    assert updates("dark", 4, {"G": "x", "H": "y"})[1]["range"] == "Dark-World!H4"
     assert local_dir("health", "") is None and local_dir("health", "S999") is None
     print("selftest ok")
 
@@ -257,7 +257,10 @@ def main(a):
         return print(json.dumps(out, ensure_ascii=False, indent=1))
     if cmd == "check-result":
         row = int(a[2])
-        return put(ch, row, {c["result"]: Path(a[3]).read_text(encoding="utf-8").strip(), c["check"]: "DONE"})
+        cells = {c["result"]: Path(a[3]).read_text(encoding="utf-8").strip(), c["check"]: "DONE"}
+        if c.get("result_short") and len(a) > 4:
+            cells[c["result_short"]] = Path(a[4]).read_text(encoding="utf-8").strip()
+        return put(ch, row, cells)
     if cmd == "fix":  # user chose CHECK=FIX: fixed text goes into the *-UPDATED column (only path allowed to write it)
         row, kind = int(a[2]), a[3]
         col = c[f"{kind}_user"]

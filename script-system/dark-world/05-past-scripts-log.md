@@ -112,7 +112,7 @@ Only for The Dark World. Other channels never use these files.
 - **Analogies:** Brakes = Control Rods, Pencil = Graphite (S14); సైకిల్ చైన్ చక్రం = Gear (S17); రొయ్య = Amphipod (S18); Camera (S19); Phone Keyboard (S32)
 - **Opinion + CTA:** summary openers rotated (మొత్తానికి / అంటే / సింపుల్‌గా / ఇదే అసలు కథ / చివరికి లెక్క ఇదే / సో); each a two-option Comment question + Follow line in new words; "ఇలాంటి ... కోసం Follow" frame only in S15, S18, S31
 
-### 2026-12-11 CTA batch (S01-S101, D + E, all rows)
-- LONG: old "...-ాలంటే, The Dark World ని subscribe" / old pool lines removed; every row now ends with ONE 03 §5.0c pool line (space topics 82/85/90, history 83/86, rest rotated; same line never within 5 rows; comment-asking and next-video lines not used).
-- SHORT: trailing "Comment ... + The Dark World ని Follow" replaced by one very short line from the 6 in 04 Ending, rotated in row order.
-- Next scripts: pick a pool line not used in the last 5 rows; Short CTA = next of the 6.
+### 2026-12-11 CTA batch (S01-S102, D + E, all rows)
+- LONG: debate question kept; everything after it (old "...-ాలంటే subscribe", pool lines, separate comment line) replaced by one mixed block = comment ask + subscribe/like/share ask with the topic phrase (10 frames rotated in row order: అంతరిక్ష రహస్యాల / చరిత్ర దాచిన నిజాల / సముద్రం లోతుల రహస్యాల / డబ్బు వెనుక లెక్కల / మన శరీర రహస్యాల / జీవుల వింతల / మన భూమి వింతల / Science, Tech వింతల).
+- SHORT: debate question kept + one short Comment + topic Follow line (6 frames rotated: Space కథల, చరిత్ర రహస్యాల, ...).
+- Next scripts: new CTA wording, not one of these frames used in the last 5 rows.

@@ -122,7 +122,7 @@ def skel(text, head=4, tail=3):
     """Only the lines the template check compares: opening, every question (bridges), authority line, ending."""
     s = [x.strip() for x in re.split(r"(?<=[.!?…])\s+|\n+", text) if x.strip()]
     keep = set(range(min(head, len(s)))) | set(range(max(len(s) - tail, 0), len(s)))
-    keep |= {i for i, x in enumerate(s) if x.endswith("?") or re.search(r"W-H-O|C-D-C|I-C-M-R|N-I-H", x)}
+    keep |= {i for i, x in enumerate(s) if x.endswith("?") or re.search(r"W-H-O|C-D-C|I-C-M-R|N-I-H|డబ్ల్యూ\. హెచ్\.|సి\. డి\. సి\.|ఐ\. సి\. ఎం\.|ఎన్\. ఐ\. హెచ్\.", x)}
     return [s[i] for i in sorted(keep)]
 
 

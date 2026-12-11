@@ -23,7 +23,7 @@ Only for Zumba Fitness. Other channels never use these files.
 - **Zero Weight-Loss Promises:** *"ఈ workout చేస్తే పది రోజుల్లో పది కిలోలు తగ్గుతారు"*, *"ఈ step తో పొట్ట కొవ్వు పూర్తిగా పోతుంది"* లాంటి హామీలు, ఫలితాల గ్యారంటీలు అస్సలు ఉండకూడదు.
 - **Zero Diagnosis & Zero Fear-Mongering:** ఏ ఆరోగ్య సమస్యనూ నిర్ధారించకూడదు, భయపెట్టే డ్రామా లేదా అతిశయోక్తి పదాలు (`నిప్పులా`, `భయంకరమైన`, `ప్రాణాంతకమైన`) వాడకూడదు.
 - **Neutral Third-Person Science Tone (No Viewer Blaming):** *"మీరు బద్ధకంగా ఉండటం వల్లే బరువు పెరిగారు"* అని వ్యూయర్‌ను నిందించే టోన్ వాడకూడదు. బదులుగా *"రోజంతా కదలిక తక్కువగా ఉన్నప్పుడు, Muscles వాడుకునే energy తగ్గి, మిగిలిన energy Fat cells లో నెమ్మదిగా జమ అవుతుంది"* అని న్యూట్రల్ టోన్‌లో రాయాలి.
-- **Mandatory Voice Citations:** స్క్రిప్ట్‌లోని ముఖ్యమైన శాస్త్రీయ వాస్తవాలకు వాయిస్ ఓవర్‌లోనే **W-H-O, A-C-S-M, C-D-C, లేదా N-I-H** సంస్థల పేర్లను ఆధారంగా ప్రస్తావించాలి.
+- **Mandatory Voice Citations:** స్క్రిప్ట్‌లోని ముఖ్యమైన శాస్త్రీయ వాస్తవాలకు వాయిస్ ఓవర్‌లోనే **డబ్ల్యూ. హెచ్. ఓ., ఏ. సి. ఎస్. ఎం., సి. డి. సి., లేదా ఎన్. ఐ. హెచ్.** (04 Module 7 రాత) సంస్థల పేర్లను ఆధారంగా ప్రస్తావించాలి.
 
 ---
 
@@ -54,7 +54,7 @@ Only for Zumba Fitness. Other channels never use these files.
   - (d) Misconception — *"Calorie burn నడిచిన సమయం మీద కాదు, కదలికల వేగం, తీవ్రత మీద ఎక్కువగా ఆధారపడుతుంది."*
   - (e) రోజూ వాడే వస్తువు → ప్రశ్న (Think Deep, 2026-12-10) — *"Workout తర్వాత మీరు తాగే ఆ Energy drink, నిజంగా కండరాలకు Energy ఇస్తుందా?"* (topic పేరు ఇదే వాక్యంలో).
 - ❌ Mystery buildup, topic పేరు లేని లక్షణాలు, vague `మీకు తెలుసా?` / `తెలుసుకుందాం`.
-- **Opening Paragraph (LONG):** మధ్యస్థ పేరా; topic నేరుగా చెప్పి కొంచెం వివరించాలి → **Authority Line** (W-H-O, A-C-S-M; ప్రతిసారీ వేరే వాక్య నిర్మాణం) → **2-3 specific ప్రశ్నల stack** → ఒక చిన్న intro close line (wording ప్రతిసారీ కొత్తగా). పొడవైన roadmap వద్దు. అంకెలు అక్షరాల్లో.
+- **Opening Paragraph (LONG):** మధ్యస్థ పేరా; topic నేరుగా చెప్పి కొంచెం వివరించాలి → **Authority Line** (డబ్ల్యూ. హెచ్. ఓ., ఏ. సి. ఎస్. ఎం.; ప్రతిసారీ వేరే వాక్య నిర్మాణం) → **2-3 specific ప్రశ్నల stack** → ఒక చిన్న intro close line (wording ప్రతిసారీ కొత్తగా). పొడవైన roadmap వద్దు. అంకెలు అక్షరాల్లో.
 - **Short:** మొదటి 1-2 వాక్యాల్లో topic + issue, వెంటనే mechanism (04).
 
 **5.0b Body Flow (Surya order, topic కి అవసరమైన దశలే):**

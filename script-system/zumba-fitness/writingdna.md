@@ -25,8 +25,7 @@ Narrator opinion / verdict ఈ channel లో ఎప్పుడూ వద్ద
 - Viewer ప్రశ్న: `ఇక్కడ మీకు ఒక ప్రశ్న రావచ్చు` / `మరి ... ఎలా?` మాత్రమే; **`డౌట్` పదం ఈ channel లో వద్దు** (`06`).
 
 ### 1.4 Telugu-English Code-Mixing (TTS)
-- రోజువారీ English పదాలు Latin script లో: `Body`, `Blood`, `Cells`, `Oxygen`, `Signals`, `Process`, `Pressure`, `Function`, `Risk`, `Normal`, `System`, `Workout`, `Steps`, `Beat`, `Calories`, `Stamina`, `Heart rate`.
-- **Always Latin script, never transliterate:** `Muscles`, `Lungs`, `Heart`, `Sugar`, `Insulin`, `Cells`. తెలుగు పదాలు తెలుగు లిపిలోనే. అంకెలు అక్షరాల్లో, acronyms hyphens తో (`04`).
+- English పదాలు, acronyms, అంకెలు: **అన్నీ తెలుగు లిపిలో** (`04` Module 7, user 2026-12-11). English letters, hyphen acronyms, suffix space నియమాలు రద్దు. రోజువారీ English పదాలు పలికినట్టే: `బాడీ`, `సెల్స్`, `ఆక్సిజన్`, `వర్కౌట్`, `స్టెప్స్`, `బీట్`, `కేలరీస్`, `స్టామినా`, `హార్ట్ రేట్`, `మజిల్స్`, `ఇన్సులిన్`.
 
 ### 1.5 Rhythm (Common 1.5 + ఈ channel)
 - మధ్యస్థ వాక్యాలు పది నుండి పద్దెనిమిది పదాలు, punch మూడు నుండి ఆరు పదాలు.

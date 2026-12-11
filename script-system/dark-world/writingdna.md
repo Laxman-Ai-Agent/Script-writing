@@ -36,9 +36,7 @@
 - Lists: `కారణం నెంబర్ వన్ ...`, `థియరీ నెంబర్ టూ ...`.
 
 ### 1.5 Telugu-English Mixing (TTS)
-- Tech / science పదాలు English letters లో, మొదటి అక్షరం Capital: `Steel`, `Wi-Fi`, `GPS`, `Turbine`, `Router`, `Signal`, `Pressure`, `AI`, `GPU`, `Server`, `Data`, `Rocket`, `Orbit`; తెలుగు పదాలు తెలుగు లిపిలోనే.
-- English పదం + తెలుగు ప్రత్యయం మధ్య **ఒక space** (ZWNJ వద్దు): ❌ `steelతో` → ✅ `Steel తో`.
-- అంకెలు అక్షరాల్లో, acronyms hyphens తో (`04` Module 7).
+- English పదాలు, acronyms, అంకెలు: **అన్నీ తెలుగు లిపిలో** (`04` Module 7, user 2026-12-11). English letters, hyphen acronyms, suffix space నియమాలు రద్దు. Tech / science పదాలు పలికినట్టే: `స్టీల్`, `వైఫై`, `జి. పి. ఎస్.`, `టర్బైన్`, `రౌటర్`, `సిగ్నల్`, `రాకెట్`, `ఆర్బిట్`.
 
 ### 1.6 Rhythm (Common 1.5 + ఈ channel)
 - మధ్యస్థ వాక్యాలు పన్నెండు నుండి ఇరవై పదాలు. సహజ ముగింపులు: `-తుంది / -తాయి`, `ఉంటుంది`, `అవుతుంది`, `...అనమాట`, `...కదా`.

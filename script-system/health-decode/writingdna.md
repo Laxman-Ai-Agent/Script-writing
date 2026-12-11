@@ -26,8 +26,7 @@ Narrator opinion / verdict ఈ channel లో ఎప్పుడూ వద్ద
 - Lists: `మొదటి కారణం ...`, `రెండో మార్పు ...`.
 
 ### 1.4 Telugu-English Code-Mixing (TTS)
-- రోజువారీ English పదాలు Latin script లో: `Body`, `Blood`, `Cells`, `Blood vessels`, `Oxygen`, `Signals`, `Control`, `Process`, `Pressure`, `Damage`, `Filter`, `Function`, `Risk`, `Normal`, `Alert`, `System`.
-- **Always Latin script, never transliterate:** `Lungs`, `Oxygen`, `BP`, `Sugar`, `Cells`, `Virus`, `Bacteria`, `Infection`, `Heart`, `Alveoli`. తెలుగు పదాలు తెలుగు లిపిలోనే. అంకెలు అక్షరాల్లో, acronyms hyphens తో (`04`).
+- English పదాలు, acronyms, అంకెలు: **అన్నీ తెలుగు లిపిలో** (`04` Module 7, user 2026-12-11). English letters, hyphen acronyms, suffix space నియమాలు రద్దు. రోజువారీ English పదాలు పలికినట్టే: `బాడీ`, `బ్లడ్`, `సెల్స్`, `ఆక్సిజన్`, `సిగ్నల్స్`, `ప్రెజర్`, `లంగ్స్`, `బి. పి.`, `షుగర్`, `వైరస్`, `బ్యాక్టీరియా`, `ఇన్ఫెక్షన్`, `హార్ట్`.
 
 ### 1.5 Rhythm (Common 1.5 + ఈ channel)
 - మధ్యస్థ వాక్యాలు పది నుండి పద్దెనిమిది పదాలు, punch మూడు నుండి ఆరు పదాలు.

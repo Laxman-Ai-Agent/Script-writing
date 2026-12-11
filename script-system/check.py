@@ -11,9 +11,9 @@ from pathlib import Path
 
 RULES = Path(__file__).parent  # each channel folder sits next to this file
 FOLDER = {"health": "health-decode", "zumba": "zumba-fitness", "dark": "dark-world"}
-CITE = {"health": r"W-H-O|I-C-M-R|C-D-C|N-I-H", "zumba": r"W-H-O|I-C-M-R|C-D-C|N-I-H|A-C-S-M"}
+WHO = r"డబ్ల్యూ\. హెచ్\. ఓ\.|ఐ\. సి\. ఎం\. ఆర్\.|సి\. డి\. సి\.|ఎన్\. ఐ\. హెచ్\."  # 04 Module 7: initialisms = Telugu letters + ". "
+CITE = {"health": WHO, "zumba": WHO + r"|ఏ\. సి\. ఎస్\. ఎం\."}
 OPINION = {"dark": r"నాకు అనిపి|నా దృష్టిలో|నా అభిప్రాయం|నా ఊహ"}  # long: own opinion mandatory (2026-12-07); short: none (2026-12-11)
-RAW_ACRONYMS = r"\b(WHO|ICMR|CDC|NIH|ACSM|NASA|ISRO|ESA|CERN|NOAA|IMD)\b"
 MAX_WORDS = 22       # one sentence = one TTS breath; existing scripts: p99 = 20 words (2026-12-06)
 WORDS_PER_MIN = 150  # estimate; recalibrate from a real recording
 
@@ -58,11 +58,13 @@ def check(ch, text, short=False):
         if hit:
             bad.append(f"banned: {t}")
     bad += [f"limited x{text.count(t.strip('.'))}: {t}" for t in limited if text.count(t.strip(".")) > 1]
-    glued = re.findall(r"[A-Za-z]+‌?[ఀ-౿]+", text)
-    if glued:
-        bad.append("no space after English: " + ", ".join(sorted(set(glued))[:6]))
-    if re.search(RAW_ACRONYMS, text):
-        bad.append("acronym without hyphens")
+    latin = re.findall(r"[A-Za-z][A-Za-z-]*", text)  # 04 Module 7 (2026-12-11): every English word in Telugu script
+    if latin:
+        bad.append("English letters (write in Telugu script): " + ", ".join(sorted(set(latin))[:6]))
+    if re.search(r"[ఀ-౿]\.?-[ఀ-౿]", text):
+        bad.append("hyphen in acronym/word (UNESCO -> యునెస్కో, WHO -> డబ్ల్యూ. హెచ్. ఓ.)")
+    if re.search(r"ఫాలో\s*[!.]", text):  # Common DNA 1.8.5: CTA needs a full verb
+        bad.append("CTA without verb: ఫాలో! -> ఫాలో అవ్వండి!")
     if ch in CITE and not re.search(CITE[ch], text):
         bad.append("no voice citation")
     if ch in OPINION and short and re.search(OPINION[ch], text):
@@ -94,18 +96,21 @@ def selftest():
     for ch in FOLDER:
         hard, _ = banned(ch)
         assert len(hard) > 30, (ch, len(hard))
-    assert any("banned" in b for b in check("health", "ఛాతీ లో W-H-O")), "06 word not enforced"
-    assert check("health", "Cellsలో 37 WHO") and not check("health", "Cells లో W-H-O ప్రకారం ముప్పై ఏడు.")
+    assert any("banned" in b for b in check("health", "ఛాతీ లో డబ్ల్యూ. హెచ్. ఓ.")), "06 word not enforced"
+    assert check("health", "Cells లో 37 W-H-O") and not check("health", "సెల్స్ లో డబ్ల్యూ. హెచ్. ఓ. ప్రకారం ముప్పై ఏడు.")
+    assert any("hyphen" in b for b in check("dark", "నా దృష్టిలో డబ్ల్యూ-హెచ్-ఓ నిజం."))
+    assert not check("dark", "నా దృష్టిలో నాసా, యునెస్కో... నిజం.")
+    assert any("CTA" in b for b in check("dark", "నా దృష్టిలో ఇది నిజం. కథల కోసం ఫాలో!"))
     assert any("హత్య" in b for b in check("dark", "అక్కడ హత్య జరిగింది."))
     assert any("opinion" in b for b in check("dark", "అది జరిగింది.")) and not check("dark", "నా దృష్టిలో ఇది నిజం.")
     assert any("opinion" in b for b in check("dark", "నా దృష్టిలో ఇది నిజం.", short=True)) and not check("dark", "అది జరిగింది.", short=True)
     assert not any("banned" in b for b in check("dark", "అంటే దాని వల్ల ఇలా జరుగుతుంది."))
-    lim = check("health", "ఇప్పుడు తెలుసుకుందాం. ఇప్పుడు తెలుసుకుందాం. W-H-O")
+    lim = check("health", "ఇప్పుడు తెలుసుకుందాం. ఇప్పుడు తెలుసుకుందాం. డబ్ల్యూ. హెచ్. ఓ.")
     assert any("limited" in b for b in lim) and not any("banned" in b for b in lim), lim
     assert not check("dark", "సింపుల్‌గా చెప్పాలంటే ఇదే. నాకు అనిపించేది అదే.")  # Limited Frame once = OK
-    long = " ".join(["పదం"] * 23) + ". W-H-O"
+    long = " ".join(["పదం"] * 23) + ". డబ్ల్యూ. హెచ్. ఓ."
     assert any("long sentence" in b for b in check("health", long))
-    rep = check("health", "అది ఒకటి. అది రెండు. అది మూడు. W-H-O")
+    rep = check("health", "అది ఒకటి. అది రెండు. అది మూడు. డబ్ల్యూ. హెచ్. ఓ.")
     assert any("in a row" in b for b in rep), rep
     assert facts("| Claim | Source |\n|---|---|\n| 24% slower | Lancet |\n| 30% less | A ; B |\n| no number | X |") == \
         ["1 source for a number: 24% slower"]

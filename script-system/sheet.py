@@ -1,12 +1,9 @@
 """Google Sheet connector for the channel tabs (one spreadsheet, one tab per channel).
 
-health  (tab "Health-Decode"): A ID | B Topic | C Extra | D LONG | E SHORT | F RUN
-          | G LONG-UPDATED (user) | H SHORT-UPDATED (user) | I TEMPLATES CHECK | J CHECK
-dark    (tab "Dark-World", 2026-12-11): A ID | B Topic | C Extra | D LONG | E SHORT | F RUN | G LONG CHECK | H SHORT CHECK
+health + dark (tabs "Health-Decode", "Dark-World", 2026-12-11): A ID | B Topic | C Extra | D LONG | E SHORT | F RUN | G LONG CHECK | H SHORT CHECK
           F is RUN and CHECK in one dropdown: START = generate, CHECK = monetization check (CHECKING while it runs),
           G / H = long / short issues (old line -> new line); the user edits D / E by hand (no *-UPDATED columns, no FIX)
-zumba   (tab "Zumba-Fitness"): A ID | B Topic | C Extra | D SHORT | E RUN
-                               | F SHORT-UPDATED (user) | G TEMPLATES CHECK | H CHECK      (short only, no long video)
+zumba   (tab "Zumba-Fitness", 2026-12-11): A ID | B Topic | C Extra | D SHORT | E RUN (+ CHECK) | F SHORT CHECK  (short only)
 
 The script only writes the AI columns (long/short), RUN, TEMPLATES CHECK and CHECK.
 User columns (*-UPDATED) are never written. Status values: START / RUNNING / DONE / ERROR.
@@ -36,13 +33,15 @@ from pathlib import Path
 SID = "141B4qwm4Un9dXPzULWClZaUrjhcugjhoczSGrjik040"
 KEY = Path(__file__).parent / "credentials" / "service-account.json"
 CHANNELS = {
-    "health": {"tab": "Health-Decode", "last": "J", "long": "D", "short": "E", "run": "F",
-               "long_user": "G", "short_user": "H", "result": "I", "check": "J"},
+    "health": {"tab": "Health-Decode", "last": "H", "long": "D", "short": "E", "run": "F",
+               "long_user": None, "short_user": None, "result": "G", "result_short": "H", "check": "F",
+               "check_on": {"START": "CHECK", "RUNNING": "CHECKING"}},  # 2026-12-11: same layout as dark
     "dark": {"tab": "Dark-World", "last": "H", "long": "D", "short": "E", "run": "F",
              "long_user": None, "short_user": None, "result": "G", "result_short": "H", "check": "F",
              "check_on": {"START": "CHECK", "RUNNING": "CHECKING"}},  # check shares F: own trigger values
-    "zumba": {"tab": "Zumba-Fitness", "last": "H", "long": None, "short": "D", "run": "E",
-              "long_user": None, "short_user": "F", "result": "G", "check": "H"},
+    "zumba": {"tab": "Zumba-Fitness", "last": "F", "long": None, "short": "D", "run": "E",
+              "long_user": None, "short_user": None, "result": "F", "check": "E",
+              "check_on": {"START": "CHECK", "RUNNING": "CHECKING"}},  # 2026-12-11: F = short check
     "epic": {"tab": "Epic-Mythology", "last": "J", "long": "D", "short": "E", "run": "F",
              "long_user": "G", "short_user": "H", "result": "I", "check": "J"},
 }
@@ -179,21 +178,21 @@ def selftest():
     assert updates("health", 5, {"D": "x", "F": "DONE"})[0]["range"] == "Health-Decode!D5"
     assert updates("zumba", 5, {"D": "x", "E": "DONE"})[1]["range"] == "Zumba-Fitness!E5"
     assert updates("dark", 3, {"E": "x"})[0]["range"] == "Dark-World!E3"
-    for ch, locked in (("health", "ABCGH"), ("dark", "ABCI"), ("zumba", "ABCFIJ")):
+    for ch, locked in (("health", "ABCI"), ("dark", "ABCI"), ("zumba", "ABCG")):
         for col in locked:
             try:
                 updates(ch, 5, {col: "x"}); raise AssertionError((ch, col))
             except ValueError:
                 pass
-    assert final_text("health", {"D": "ai long", "E": "ai short", "G": "user long", "H": ""}) == \
-        {"long": "user long", "short": "ai short", "edited": True}
-    assert final_text("zumba", {"D": "ai short", "F": "user short"}) == {"long": "", "short": "user short", "edited": True}
+    assert final_text("health", {"D": "ai long", "E": "ai short", "G": "check"}) == \
+        {"long": "ai long", "short": "ai short", "edited": False}
+    assert final_text("zumba", {"D": "ai short", "F": "check"}) == {"long": "", "short": "ai short", "edited": False}
     a = {"id": "S1", "long": "ఈ వీడియోలో మనం అసలు సైన్స్ తెలుసుకుందాం ok", "short": ""}
     b = {"id": "S2", "long": "మరి ఈ వీడియోలో మనం అసలు సైన్స్ తెలుసుకుందాం", "short": ""}
     assert "ఈ వీడియోలో మనం అసలు" in overlap(a, [b])["S2"]
     sk = skel(" ".join(f"వాక్యం{i} ఇది." for i in range(20)) + " మరి ఎందుకు? అంతే.", head=2, tail=1)
     assert len(sk) == 4 and sk[-1] == "అంతే." and "మరి ఎందుకు?" in sk, sk
-    assert cval("dark", "START") == "CHECK" and cval("dark", "DONE") == "DONE" and cval("health", "START") == "START"
+    assert cval("dark", "START") == "CHECK" and cval("dark", "DONE") == "DONE" and cval("health", "START") == "CHECK" and cval("zumba", "RUNNING") == "CHECKING"
     assert updates("dark", 4, {"G": "x", "H": "y"})[1]["range"] == "Dark-World!H4"
     assert local_dir("health", "") is None and local_dir("health", "S999") is None
     print("selftest ok")

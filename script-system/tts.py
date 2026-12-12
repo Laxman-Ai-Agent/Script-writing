@@ -1,7 +1,9 @@
-"""ElevenLabs TTS: script folder (or a .txt file) -> voice.mp3 (a single file x.txt -> x.mp3).
+"""ElevenLabs TTS (only when the user asks): every part x.txt in 16x9/11labs and 9x16/11labs -> x.mp3 beside it.
 
-Usage: python -X utf8 script-system/tts.py <script folder | file.txt> [--test]
-  --test = only the first 120 characters (cheap key/voice check), saved as <name>_test.mp3
+Usage: python -X utf8 script-system/tts.py <script folder | 16x9 | 9x16 | 11labs folder | part.txt> [--test] [--force]
+  a script folder = both 11labs folders; parts that already have an .mp3 are skipped unless --force
+  --test = only the first 120 characters of the first part (cheap key/voice check), saved as <name>_test.mp3
+  The user merges the parts and puts the merged mp3 in 16x9 / 9x16 (not in 11labs).
 Key: script-system/credentials/elevenlabs.key (gitignored). Stdlib only.
 """
 import json, re, sys, urllib.request, urllib.error
@@ -40,27 +42,38 @@ def speak(text, key):
         sys.exit(f"ElevenLabs {e.code}: {e.read().decode('utf-8', 'replace')[:300]}")
 
 
+def targets(src):
+    """Part files to convert: a part .txt, an 11labs folder, 16x9 / 9x16, or a whole script folder."""
+    if src.is_file():
+        return [src]
+    if src.name == "11labs":
+        return sorted(src.glob("*.txt"))
+    return sorted(src.glob("11labs/*.txt")) + sorted(src.glob("*/11labs/*.txt"))
+
+
 def main():
-    args = [a for a in sys.argv[1:] if a != "--test"]
-    test = "--test" in sys.argv
+    args = [a for a in sys.argv[1:] if not a.startswith("--")]
+    test, force = "--test" in sys.argv, "--force" in sys.argv
     if not args:
         sys.exit(__doc__)
-    src = Path(args[0])
-    one = src.is_file()  # a single file (e.g. 9x16/short_1.txt) -> short_1.mp3 beside it
-    if src.is_dir():
-        src = next((src / n for n in ("script.txt", "short.txt") if (src / n).exists()), None)
-        if src is None:
-            sys.exit("no script.txt / short.txt in that folder")
-    text = src.read_text(encoding="utf-8").strip()
+    files = targets(Path(args[0]))
+    if not files:
+        sys.exit("no part .txt files found (run parts.py first)")
     key = (HERE / "credentials" / "elevenlabs.key").read_text().strip()
-    out = src.with_suffix(".mp3") if one else src.with_name("voice.mp3")
-    if test:
-        out = out.with_name(out.stem + "_test.mp3")
-    if test:
-        text = text[:120]
-    audio = b"".join(speak(c, key) for c in chunks(text))
-    out.write_bytes(audio)
-    print(f"{out}  ({len(text)} chars, {len(audio)//1024} KB)")
+    for src in files:
+        out = src.with_suffix(".mp3")
+        if test:
+            out = out.with_name(out.stem + "_test.mp3")
+        elif out.exists() and not force:
+            print(f"skip {out.name} (exists)")
+            continue
+        text = src.read_text(encoding="utf-8").strip()
+        text = text[:120] if test else text
+        audio = b"".join(speak(c, key) for c in chunks(text))
+        out.write_bytes(audio)
+        print(f"{out}  ({len(text)} chars, {len(audio)//1024} KB)")
+        if test:
+            break
 
 
 if __name__ == "__main__":

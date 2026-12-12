@@ -4,4 +4,4 @@
 (Ramayana and Mahabharata Telugu narration). Rules go here (and in this folder only); nothing is copied from
 health-decode, zumba-fitness or dark-world.
 
-Scripts go in `scripts/YYYY-MM-DD-<slug>/` (facts.md, script.txt, short.txt).
+Scripts go in `scripts/YYYY-MM-DD-<slug>/` (facts.md, 16x9/script.txt, 9x16/short.txt).

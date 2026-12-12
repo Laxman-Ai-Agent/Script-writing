@@ -17,12 +17,6 @@ Only for The Dark World. Other channels never use these files.
 ---
 
 ## PAST_SCRIPTS_LOG (Max 15 Latest Entries)
-- **Topic:** Burj Khalifa గాలి, భూకంపాలను ఎలా తట్టుకుంటుంది (Y ఆకారం) — #049 rewrite 2026-12-07 (row text was a copy of #044), long + short (scripts/055_dec_07_Burj_Khalifa_Engineering/)
-- **Opening + Flow + Intro Closing:** c (ఊరి కొబ్బరి చెట్టు గాలికి ఊగడం), no confirm + open loop (Concrete లో ఊహించని పదార్థం); flow context (శత్రువు గాలి, Vortices) → Y ఆకారం, Spider Lily, Buttressed Core → మెలిక మెట్లు గాలిని గందరగోళంలో → RWDI Wind Tunnel, ఎత్తు తర్వాత ఖరారు → పునాది (పలక, నూట తొంభై రెండు స్తంభాలు), ఆరు వందల ఆరు మీటర్ల Pump → payoff: ఐస్, రాత్రి పోయడం → doubt (భూకంపం: వంగినా విరగని Core) → two sides (ఆకారం vs Taipei One-O-One Damper) + Jeddah unproven; close "నేల కింద పునాది నుంచి పైన కొన దాకా ఎక్కుతూ చూద్దాం"
-- **Scenarios / Analogies:** మూడు కాళ్ళ పీట; పెరుగు Fridge లో పెట్టినట్టు చల్లని Concrete; Short: none
-- **Opinion Line:** lesson: ఎదుటి శక్తి దారిని మార్చడమే కొన్నిసార్లు పెద్ద బలం; opinion "నా దృష్టిలో పేరు తెచ్చింది మెట్ల ఆలోచనే"; debate: తెలివైన ఆకారమా / Steel బంతా; Short: "నా దృష్టిలో మెట్ల ఆలోచనే గొప్పతనం"
-- **CTA + Comment Question:** recap "నేల కింద స్తంభాల నుంచి పైన మెరిసే కొన దాకా మళ్ళీ ఒకసారి ఎక్కి చూద్దాం"; కొత్తగా అనిపిస్తే Like + దుబాయ్ లో పనిచేసే మన వాళ్ళకు Share + Engineering కథల Subscribe; Short: మీ ఆలోచన Comment చేయండి + Engineering వింతల Follow
-
 - **Topic:** అంతరిక్షంలో అత్యంత విచిత్రమైన వస్తువులు — #082 new 2026-12-07, long + short (scripts/088_dec_07_Strangest_Space_Objects/)
 - **Opening + Flow + Intro Closing:** b (ఇంటి Fridge Freezer ఐస్ → అతి చల్లని చోటు ఒక మేఘం) + confirm + open loop (Hoag ఉంగరం ఖాళీలో ఏముంది); flow context (Light Year) → దూరం వరుసలో stops: Fifty Five Cancri E వజ్రాల గ్రహం vs Webb లావా → Przybylski's Star (Spectrum = ID కార్డు, Californium వాదన, Aliens ఆధారం లేదు) → Boomerang Nebula + doubt (వేగం, Spray బాటిల్) → Magnetar రెండు వేల నాలుగు Gamma Rays → TON Six One Eight Quasar → Hoag's Object two sides (ఢీ vs కడ్డీ) → ఇంట్రెస్టింగ్ + payoff ఉంగరం లోపల ఉంగరం; close "మనకు దగ్గరగా ఉన్న వింత నుంచి మొదలుపెట్టి, ఒక్కో వస్తువు దగ్గర ఆగుతూ ఆ ఉంగరం దాకా వెళ్దాం"
 - **Scenarios / Analogies:** Fridge Freezer; Spray బాటిల్ చల్లదనం; Spectrum = ID కార్డు; Short: Spray బాటిల్

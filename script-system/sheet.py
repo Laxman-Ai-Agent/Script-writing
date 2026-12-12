@@ -22,7 +22,7 @@ Usage:  python sheet.py <health|dark|zumba> <command> ...
   overlap <row>                           shared 4-word phrases with other rows
   check-result <row> <result.txt> [short_result.txt]   TEMPLATES CHECK=result, CHECK=DONE (dark: long -> G, short -> H)
   fix <row> <long|short> <fixed.txt> <result.txt>   CHECK=FIX / FIX ALL: fixed text -> *-UPDATED, result, CHECK=DONE,
-                                          and the same text into the row's local script.txt / short.txt
+                                          and the same text into the row's local 16x9/script.txt / 9x16/short.txt
   sync                                    sheet -> local folders (text, folder title, parts): see foldersync.py
   stuck                                   rows with RUN or CHECK = START / RUNNING (JSON), for the watcher after a run
   dropdown                                add "FIX ALL" to the CHECK dropdown (run once per channel)
@@ -49,7 +49,7 @@ CHANNELS = {
              "long_user": "G", "short_user": "H", "result": "I", "check": "J"},  # old layout (A ID), not used
 }
 FOLDERS = {"health": "health-decode", "dark": "dark-world", "zumba": "zumba-fitness", "epic": "epic-mythology"}
-FILES = {"long": "script.txt", "short": "short.txt"}
+FILES = {"long": "16x9/script.txt", "short": "9x16/short.txt"}  # nothing but facts.md sits in the script folder itself (user 2026-12-12)
 STATES = {"START", "RUNNING", "DONE", "ERROR", "FIX", "FIX ALL"}
 
 
@@ -176,8 +176,10 @@ def save_local(ch, sid, kind, text):
     """Keep the local file equal to the sheet's final text (logs / later runs read the folders)."""
     d = local_dir(ch, sid)
     if d and text.strip():
-        (d / FILES[kind]).write_text(text.strip() + "\n", encoding="utf-8")
-        return d / FILES[kind]
+        f = d / FILES[kind]
+        f.parent.mkdir(exist_ok=True)
+        f.write_text(text.strip() + "\n", encoding="utf-8")
+        return f
 
 
 def add_fix_all(ch):

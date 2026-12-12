@@ -1,14 +1,16 @@
 """Split a script folder into voice-ready parts (no API call).
 
 Usage: python -X utf8 script-system/parts.py <script folder>
-  script.txt -> 16x9/long_01.txt ...  whole paragraphs, each part 500-1500 chars
-  short.txt  -> 9x16/short_1.txt, short_2.txt  two parts, cut at the paragraph nearest the middle
-A channel without script.txt (Zumba = Short only) just gets 9x16/. Re-running replaces the old parts.
+  16x9/script.txt -> 16x9/11labs/long_01.txt ...  whole paragraphs, each part 500-1000 chars
+  9x16/short.txt  -> 9x16/11labs/short_1.txt, short_2.txt  two parts, cut at the paragraph nearest the middle
+A channel without a long script (Zumba = Short only) just gets 9x16/. Re-running replaces the old part .txt files
+(never the .mp3 files tts.py put beside them). The script folder itself holds only facts.md; the merged audio
+the user makes goes in 16x9 / 9x16 (not in 11labs).
 """
 import math, re, sys
 from pathlib import Path
 
-LO, HI = 500, 1500
+LO, HI = 500, 1000  # user 2026-12-12: parts of 500-1000 characters (applies to splits made from now on)
 
 
 def sentences(p):
@@ -59,7 +61,7 @@ def split_short(text):
 
 
 def write(d, names, parts):
-    d.mkdir(exist_ok=True)
+    d.mkdir(parents=True, exist_ok=True)
     for old in d.glob(names.format("*")):
         old.unlink()
     for i, p in enumerate(parts, 1):
@@ -71,9 +73,9 @@ def main(folder):
     folder = Path(folder)
     for fname, sub, names, fn in (("script.txt", "16x9", "long_{}.txt", split_long),
                                   ("short.txt", "9x16", "short_{}.txt", split_short)):
-        f = folder / fname
+        f = folder / sub / fname
         if f.exists():
-            print(f"{sub}: {write(folder / sub, names, fn(f.read_text(encoding='utf-8')))}")
+            print(f"{sub}/11labs: {write(folder / sub / '11labs', names, fn(f.read_text(encoding='utf-8')))}")
 
 
 if __name__ == "__main__":

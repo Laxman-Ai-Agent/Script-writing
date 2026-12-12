@@ -6,10 +6,10 @@
   watcher.py runs it every poll, so a change in the Google Sheet reaches the folder within about a minute.
 
 Per row (found by the number at the start of column A "NNN_<title>", folder NNN_*):
-  - text:   sheet long / short columns (user edit wins) -> script.txt / short.txt; the old file is copied to
+  - text:   sheet long / short columns (user edit wins) -> 16x9/script.txt / 9x16/short.txt; the old file is copied to
             dashboard/backups/foldersync/<time>/ first; a missing folder is created
   - title:  column A (Topic) = the folder name; folder is renamed to NNN_<title> (the sheet keeps ":" and "?", the folder drops them)
-  - parts:  16x9 / 9x16 are rebuilt (parts.py) when the text changed and they already exist
+  - parts:  16x9/11labs and 9x16/11labs are rebuilt (parts.py) whenever the text changed
 Never overwritten or deleted, only reported as CONFLICT: a local file edited by hand since the last sync (or
 with no earlier sync to compare), and a local text whose sheet cell is empty. Folders without a sheet row = orphan.
 """
@@ -77,7 +77,7 @@ def sync_channel(ch, state, dry=False, force=False):
                 d = d.rename(base / f"{n:03d}_{name}")
         changed = False
         for kind, fn in sheet.FILES.items():
-            f, key = d / fn, f"{ch}/{sid}/{fn}"
+            f, key = d / fn, f"{ch}/{sid}/{Path(fn).name}"  # state keys keep the bare file name (script.txt / short.txt)
             local = f.read_text(encoding="utf-8") if f.exists() else None
             act = decide(t[kind], local, state.get(key))
             if act == "same":
@@ -86,7 +86,7 @@ def sync_channel(ch, state, dry=False, force=False):
                 out["forced"].append(f"{sid} {fn} ({'deleted, sheet empty' if not norm(t[kind]) else 'overwritten'})")
                 if not dry:
                     (BAK / stamp).mkdir(parents=True, exist_ok=True)
-                    shutil.copy2(f, BAK / stamp / f"{ch}_{sid}_{fn}")
+                    shutil.copy2(f, BAK / stamp / f"{ch}_{sid}_{Path(fn).name}")
                     if norm(t[kind]):
                         f.write_text(t[kind].strip() + "\n", encoding="utf-8")
                         state[key] = digest(t[kind])
@@ -99,15 +99,16 @@ def sync_channel(ch, state, dry=False, force=False):
             elif act == "write" and not dry:
                 if local is not None:
                     (BAK / stamp).mkdir(parents=True, exist_ok=True)
-                    shutil.copy2(f, BAK / stamp / f"{ch}_{sid}_{fn}")
+                    shutil.copy2(f, BAK / stamp / f"{ch}_{sid}_{Path(fn).name}")
+                f.parent.mkdir(exist_ok=True)
                 f.write_text(t[kind].strip() + "\n", encoding="utf-8")
                 state[key] = digest(t[kind])
                 out["written"].append(f"{sid} {fn}")
                 changed = True
             elif act == "write":
                 out["written"].append(f"{sid} {fn}")
-        if changed and ((d / "16x9").exists() or (d / "9x16").exists()):
-            parts.main(d)
+        if changed:
+            parts.main(d)  # 16x9/11labs/long_NN.txt + 9x16/11labs/short_N.txt, automatic after every text change
     out["orphan"] = [p.name for p in sorted(base.iterdir()) if p.is_dir() and not (re.match(r"(\d{3})_", p.name) and int(p.name[:3]) in known)]
     return out
 

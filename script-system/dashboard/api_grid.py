@@ -69,9 +69,9 @@ def write_cell(b):
 def add_row(b):
     c = _conf(b["ch"])
     with LOCK:
-        sid = next_id([r["A"] for r in sheet.rows(b["ch"])])
+        sid = next_id([sheet.topic(b["ch"], r) for r in sheet.rows(b["ch"])])
         backup(c["tab"])
-        row = append(c["tab"], {"A": sid})
+        row = append(c["tab"], {"A": sid + "_"})  # topic column starts with the serial number; type the title after it
     return {"ok": True, "id": sid, "row": row}
 
 

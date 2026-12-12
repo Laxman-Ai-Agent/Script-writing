@@ -66,13 +66,9 @@ def append(tab, cells):
     return row
 
 
-def next_id(ids):
-    """['S98', 'S101'] -> 'S102'; keeps the tab's zero padding ('S069' -> 'S070')."""
-    nums = [(int(m.group(1)), len(m.group(1))) for i in ids if (m := re.fullmatch(r"S(\d+)", i.strip()))]
-    if not nums:
-        return "S01"
-    n, width = max(nums)
-    return f"S{n + 1:0{width}d}"
+def next_id(topics):
+    """Topic cells ['001_a', '007_b'] -> '008' (next 3-digit serial; there is no ID column, the number is the topic's prefix)."""
+    return f"{sheet.next_num(topics):03d}"
 
 
 def busy(ch):
@@ -83,9 +79,8 @@ def busy(ch):
 
 
 def selftest():
-    assert next_id(["S98", "S101", "x"]) == "S102"
-    assert next_id(["S068", "S069"]) == "S070"
-    assert next_id([]) == "S01"
+    assert next_id(["001_a", "007_b", "x"]) == "008"
+    assert next_id([]) == "001"
     print("store selftest OK")
 
 

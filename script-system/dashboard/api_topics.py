@@ -64,7 +64,7 @@ def delete_topic(b):
 
 
 def generate(b):
-    """Topic -> new channel-tab row (next Script ID, RUN=START). Marks the topic row Sent with that ID."""
+    """Topic -> new channel-tab row (topic cell NNN_<topic> with the next serial, RUN=START). Marks the topic row Sent with that ID."""
     ch = b["ch"]
     c = sheet.CHANNELS.get(ch) if ch in ("health", "dark", "zumba") else None
     if not c:
@@ -72,9 +72,9 @@ def generate(b):
     with LOCK:
         if cell(TAB, b["row"], "B").strip() != b["topic"].strip():
             raise Bad("Row changed in the sheet since the page loaded. Refresh and try again.")
-        sid = next_id([r["A"] for r in sheet.rows(ch)])
+        sid = next_id([sheet.topic(ch, r) for r in sheet.rows(ch)])
         backup(c["tab"])
-        append(c["tab"], {"A": sid, "B": b["topic"].strip(), "C": (b.get("notes") or "").strip(), c["run"]: "START"})
+        append(c["tab"], {c["topic"]: f"{sid}_{b['topic'].strip()}", c["extra"]: (b.get("notes") or "").strip(), c["run"]: "START"})
         write(TAB, b["row"], {"E": sid})
     return {"ok": True, "id": sid}
 

@@ -5,10 +5,10 @@
             is empty); the old file is always backed up first. One-off use after the user decided; watcher never forces.
   watcher.py runs it every poll, so a change in the Google Sheet reaches the folder within about a minute.
 
-Per row (found by its ID number, folder NNN_*):
-  - text:   sheet D / E (user edit wins) -> script.txt / short.txt; the old file is copied to
+Per row (found by the number at the start of column A "NNN_<title>", folder NNN_*):
+  - text:   sheet long / short columns (user edit wins) -> script.txt / short.txt; the old file is copied to
             dashboard/backups/foldersync/<time>/ first; a missing folder is created
-  - title:  column B = the folder title, folder is renamed to NNN_<B> (skipped if B > 100 chars)
+  - title:  column A (Topic) = the folder name; folder is renamed to NNN_<title> (the sheet keeps ":" and "?", the folder drops them)
   - parts:  16x9 / 9x16 are rebuilt (parts.py) when the text changed and they already exist
 Never overwritten or deleted, only reported as CONFLICT: a local file edited by hand since the last sync (or
 with no earlier sync to compare), and a local text whose sheet cell is empty. Folders without a sheet row = orphan.
@@ -56,14 +56,14 @@ def sync_channel(ch, state, dry=False, force=False):
     stamp = time.strftime("%Y%m%d-%H%M%S")
     known = set()
     for r in sheet.rows(ch):
-        n = re.sub(r"\D", "", r["A"])
-        if not n or "(old " in r.get("B", ""):
+        n = sheet.num(sheet.topic(ch, r))  # no ID column: the number is the prefix of column A "NNN_<title>"
+        if n is None or "(old " in sheet.topic(ch, r):
             continue
-        sid, n = r["A"], int(n)
+        sid = f"{n:03d}"
         known.add(n)
         t = sheet.final_text(ch, r)
         d = sheet.local_dir(ch, sid)
-        name = title(r.get("B", ""))
+        name = title(sheet.plain_topic(ch, r))
         if d is None:
             if not (t["long"] or t["short"]):
                 continue

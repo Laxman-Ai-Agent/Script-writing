@@ -167,4 +167,6 @@ def main(write, with_old=False):
 
 
 if __name__ == "__main__":
+    # old layout (column A = ID): the tabs have no ID column since 2026-12-12, so this one-off tool must be rewritten before reuse
+    sys.exit("import_scripts.py is retired: the sheet has no ID column any more (Topic = NNN_<title>). Rewrite it first.")
     prune() if "--prune" in sys.argv else main("--write" in sys.argv, "--with-old" in sys.argv)

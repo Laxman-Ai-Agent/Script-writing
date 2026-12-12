@@ -1,9 +1,10 @@
 """Google Sheet connector for the channel tabs (one spreadsheet, one tab per channel).
 
-health + dark (tabs "Health-Decode", "Dark-World", 2026-12-11): A ID | B Topic | C Extra | D LONG | E SHORT | F RUN | G LONG CHECK | H SHORT CHECK
-          F is RUN and CHECK in one dropdown: START = generate, CHECK = monetization check (CHECKING while it runs),
-          G / H = long / short issues (old line -> new line); the user edits D / E by hand (no *-UPDATED columns, no FIX)
-zumba   (tab "Zumba-Fitness", 2026-12-11): A ID | B Topic | C Extra | D SHORT | E RUN (+ CHECK) | F SHORT CHECK  (short only)
+No ID column (user, 2026-12-12): column A "Topic" = the script folder name `NNN_<title>` (NNN = serial number, 3 digits).
+health + dark (tabs "Health-Decode", "Dark-World"): A Topic | B Extra | C LONG | D SHORT | E RUN | F LONG CHECK | G SHORT CHECK
+          E is RUN and CHECK in one dropdown: START = generate, CHECK = monetization check (CHECKING while it runs),
+          F / G = long / short issues (old line -> new line); the user edits C / D by hand (no *-UPDATED columns, no FIX)
+zumba   (tab "Zumba-Fitness"): A Topic | B Extra | C SHORT | D RUN (+ CHECK) | E SHORT CHECK  (short only)
 
 The script only writes the AI columns (long/short), RUN, TEMPLATES CHECK and CHECK.
 User columns (*-UPDATED) are never written. Status values: START / RUNNING / DONE / ERROR.
@@ -11,6 +12,7 @@ User columns (*-UPDATED) are never written. Status values: START / RUNNING / DON
 Usage:  python sheet.py <health|dark|zumba> <command> ...
   pending                                 rows with RUN=START/RUNNING or CHECK=START (JSON)
   status <row[,row...]> run|check RUNNING|DONE|ERROR   (several rows = one sheet write)
+  title <row> <title>                     set column A to NNN_<title> (number kept, or the next free one for a new row)
   write <row> <short.txt>                 zumba: short, RUN=DONE
   write <row> <long.txt> <short.txt>      health: long + short, RUN=DONE
   texts                                   final text per row (user edit if present, else AI) as JSON
@@ -33,17 +35,18 @@ from pathlib import Path
 SID = "141B4qwm4Un9dXPzULWClZaUrjhcugjhoczSGrjik040"
 KEY = Path(__file__).parent / "credentials" / "service-account.json"
 CHANNELS = {
-    "health": {"tab": "Health-Decode", "last": "H", "long": "D", "short": "E", "run": "F",
-               "long_user": None, "short_user": None, "result": "G", "result_short": "H", "check": "F",
-               "check_on": {"START": "CHECK", "RUNNING": "CHECKING"}},  # 2026-12-11: same layout as dark
-    "dark": {"tab": "Dark-World", "last": "H", "long": "D", "short": "E", "run": "F",
-             "long_user": None, "short_user": None, "result": "G", "result_short": "H", "check": "F",
-             "check_on": {"START": "CHECK", "RUNNING": "CHECKING"}},  # check shares F: own trigger values
-    "zumba": {"tab": "Zumba-Fitness", "last": "F", "long": None, "short": "D", "run": "E",
-              "long_user": None, "short_user": None, "result": "F", "check": "E",
-              "check_on": {"START": "CHECK", "RUNNING": "CHECKING"}},  # 2026-12-11: F = short check
-    "epic": {"tab": "Epic-Mythology", "last": "J", "long": "D", "short": "E", "run": "F",
-             "long_user": "G", "short_user": "H", "result": "I", "check": "J"},
+    # topic = column A "NNN_<title>" (no ID column since 2026-12-12); the check column shares the RUN column
+    "health": {"tab": "Health-Decode", "last": "G", "topic": "A", "extra": "B", "long": "C", "short": "D", "run": "E",
+               "long_user": None, "short_user": None, "result": "F", "result_short": "G", "check": "E",
+               "check_on": {"START": "CHECK", "RUNNING": "CHECKING"}},
+    "dark": {"tab": "Dark-World", "last": "G", "topic": "A", "extra": "B", "long": "C", "short": "D", "run": "E",
+             "long_user": None, "short_user": None, "result": "F", "result_short": "G", "check": "E",
+             "check_on": {"START": "CHECK", "RUNNING": "CHECKING"}},
+    "zumba": {"tab": "Zumba-Fitness", "last": "E", "topic": "A", "extra": "B", "long": None, "short": "C", "run": "D",
+              "long_user": None, "short_user": None, "result": "E", "check": "D",
+              "check_on": {"START": "CHECK", "RUNNING": "CHECKING"}},  # E = short check
+    "epic": {"tab": "Epic-Mythology", "last": "J", "topic": "B", "extra": "C", "long": "D", "short": "E", "run": "F",
+             "long_user": "G", "short_user": "H", "result": "I", "check": "J"},  # old layout (A ID), not used
 }
 FOLDERS = {"health": "health-decode", "dark": "dark-world", "zumba": "zumba-fitness", "epic": "epic-mythology"}
 FILES = {"long": "script.txt", "short": "short.txt"}
@@ -81,6 +84,34 @@ def rows(ch):
 
 def get(r, col):
     return r.get(col, "") if col else ""
+
+
+def num(text):
+    """Serial number of a topic cell `014_Title` (also legacy `S014`) -> 14, None when the cell has no number."""
+    m = re.match(r"\s*S?(\d+)(?:_|$)", text or "")
+    return int(m[1]) if m else None
+
+
+def next_num(texts):
+    return max([n for t in texts if (n := num(t)) is not None], default=0) + 1
+
+
+def topic(ch, r):
+    return get(r, CHANNELS[ch]["topic"])
+
+
+def plain_topic(ch, r):
+    """Topic text without the NNN_ prefix."""
+    t = topic(ch, r).strip()
+    return re.sub(r"^S?\d+_", "", t) if num(t) is not None else t
+
+
+def row_id(ch, r, rs=None):
+    """3-digit serial of a row (its prefix); a row without a number gets the next free one (rs = all rows)."""
+    n = num(topic(ch, r))
+    if n is None:
+        n = next_num([topic(ch, x) for x in (rs if rs is not None else rows(ch))])
+    return f"{n:03d}"
 
 
 def final_text(ch, r):
@@ -129,15 +160,15 @@ def skel(text, head=4, tail=3):
 def has_text(ch, r):
     """Rows with text take part in overlap/skeleton/texts; imported old versions "(old ...)" in B do not."""
     t = final_text(ch, r)
-    return bool(t["long"] or t["short"]) and "(old " not in r.get("B", "")
+    return bool(t["long"] or t["short"]) and "(old " not in topic(ch, r)
 
 
 def local_dir(ch, sid):
-    """Script folder of sheet ID S032 / S37 -> scripts/032_*; None if missing or ambiguous."""
-    n = re.sub(r"\D", "", sid or "")
-    if not n:
+    """Script folder of a topic cell `032_Title` (legacy S032) -> scripts/032_*; None if missing or ambiguous."""
+    n = num(sid)
+    if n is None:
         return None
-    hits = [d for d in (Path(__file__).parent / FOLDERS[ch] / "scripts").glob(f"{int(n):03d}_*") if d.is_dir()]
+    hits = [d for d in (Path(__file__).parent / FOLDERS[ch] / "scripts").glob(f"{n:03d}_*") if d.is_dir()]
     return hits[0] if len(hits) == 1 else None
 
 
@@ -175,26 +206,28 @@ def grow(tab, rows):
 
 
 def selftest():
-    assert updates("health", 5, {"D": "x", "F": "DONE"})[0]["range"] == "Health-Decode!D5"
-    assert updates("zumba", 5, {"D": "x", "E": "DONE"})[1]["range"] == "Zumba-Fitness!E5"
-    assert updates("dark", 3, {"E": "x"})[0]["range"] == "Dark-World!E3"
-    for ch, locked in (("health", "ABCI"), ("dark", "ABCI"), ("zumba", "ABCG")):
+    assert updates("health", 5, {"C": "x", "E": "DONE"})[0]["range"] == "Health-Decode!C5"
+    assert updates("zumba", 5, {"C": "x", "D": "DONE"})[1]["range"] == "Zumba-Fitness!D5"
+    assert updates("dark", 3, {"D": "x"})[0]["range"] == "Dark-World!D3"
+    for ch, locked in (("health", "ABH"), ("dark", "ABH"), ("zumba", "ABF")):
         for col in locked:
             try:
                 updates(ch, 5, {col: "x"}); raise AssertionError((ch, col))
             except ValueError:
                 pass
-    assert final_text("health", {"D": "ai long", "E": "ai short", "G": "check"}) == \
+    assert final_text("health", {"C": "ai long", "D": "ai short", "F": "check"}) == \
         {"long": "ai long", "short": "ai short", "edited": False}
-    assert final_text("zumba", {"D": "ai short", "F": "check"}) == {"long": "", "short": "ai short", "edited": False}
+    assert final_text("zumba", {"C": "ai short", "E": "check"}) == {"long": "", "short": "ai short", "edited": False}
     a = {"id": "S1", "long": "ఈ వీడియోలో మనం అసలు సైన్స్ తెలుసుకుందాం ok", "short": ""}
     b = {"id": "S2", "long": "మరి ఈ వీడియోలో మనం అసలు సైన్స్ తెలుసుకుందాం", "short": ""}
     assert "ఈ వీడియోలో మనం అసలు" in overlap(a, [b])["S2"]
     sk = skel(" ".join(f"వాక్యం{i} ఇది." for i in range(20)) + " మరి ఎందుకు? అంతే.", head=2, tail=1)
     assert len(sk) == 4 and sk[-1] == "అంతే." and "మరి ఎందుకు?" in sk, sk
     assert cval("dark", "START") == "CHECK" and cval("dark", "DONE") == "DONE" and cval("health", "START") == "CHECK" and cval("zumba", "RUNNING") == "CHECKING"
-    assert updates("dark", 4, {"G": "x", "H": "y"})[1]["range"] == "Dark-World!H4"
-    assert local_dir("health", "") is None and local_dir("health", "S999") is None
+    assert updates("dark", 4, {"F": "x", "G": "y"})[1]["range"] == "Dark-World!G4"
+    assert local_dir("health", "") is None and local_dir("health", "999_x") is None
+    assert num("014_Chernobyl 2") == 14 and num("S032") == 32 and num("2012 Voyager") is None and num("") is None
+    assert next_num(["001_a", "007_b", "free text", ""]) == 8 and plain_topic("dark", {"A": "014_Title: x?"}) == "Title: x?"
     print("selftest ok")
 
 
@@ -212,7 +245,8 @@ def main(a):
         p = []
         for r in rs:
             rep = r[c["result"]].startswith("REPEATED")
-            e = {"row": r["row"], "id": r["A"], "topic": r["B"], "extra": r["C"],
+            e = {"row": r["row"], "id": row_id(ch, r, rs), "numbered": num(topic(ch, r)) is not None,
+                 "topic": plain_topic(ch, r), "extra": get(r, c["extra"]),
                  "result": r[c["result"]],  # current TEMPLATES CHECK text: what a FIX / re-check must address
                  "run": r[c["run"]] in ("START", "RUNNING"), "check": r[c["check"]] == cval(ch, "START"),  # RUN RUNNING: set by watcher before the run
                  "fix": r[c["check"]] == "FIX" or (fix_all and rep and r[c["check"]] not in ("RUNNING", "ERROR")),
@@ -235,13 +269,13 @@ def main(a):
             cells = {c["short"]: files[0]}
         return put(ch, row, {**cells, c["run"]: "DONE"})
     if cmd == "texts":
-        return print(json.dumps([{"row": r["row"], "id": r["A"], "topic": r["B"], **final_text(ch, r)}
+        return print(json.dumps([{"row": r["row"], "id": row_id(ch, r), "topic": plain_topic(ch, r), **final_text(ch, r)}
                                  for r in rows(ch) if has_text(ch, r)], ensure_ascii=False, indent=1))
     if cmd == "overlap":
         row, all_r = int(a[2]), rows(ch)
         me = next(r for r in all_r if r["row"] == row)
-        others = [{"id": r["A"], **final_text(ch, r)} for r in all_r if r["row"] != row and has_text(ch, r)]
-        return print(json.dumps(overlap({"id": me["A"], **final_text(ch, me)}, others), ensure_ascii=False, indent=1))
+        others = [{"id": row_id(ch, r, all_r), **final_text(ch, r)} for r in all_r if r["row"] != row and has_text(ch, r)]
+        return print(json.dumps(overlap({"id": row_id(ch, me, all_r), **final_text(ch, me)}, others), ensure_ascii=False, indent=1))
     if cmd == "skeleton":
         targets = {int(x) for x in a[2:]}
         out = []
@@ -250,7 +284,7 @@ def main(a):
                 continue
             t = final_text(ch, r)
             full = r["row"] in targets
-            out.append({"row": r["row"], "id": r["A"], "topic": r["B"], "full_text": full,
+            out.append({"row": r["row"], "id": row_id(ch, r), "topic": plain_topic(ch, r), "full_text": full,
                         "long": t["long"] if full else skel(t["long"]),
                         "short": t["short"] if full else skel(t["short"], 1, 2)})
         return print(json.dumps(out, ensure_ascii=False, indent=1))
@@ -270,6 +304,15 @@ def main(a):
         api().values().batchUpdate(spreadsheetId=SID, body={"valueInputOption": "RAW", "data": data}).execute()
         sid = api().values().get(spreadsheetId=SID, range=f"{c['tab']}!A{row}").execute().get("values", [[""]])[0][0]
         return print("local:", save_local(ch, sid, kind, fixed) or "no folder for " + sid)
+    if cmd == "title":  # column A = NNN_<title>: the number stays, a row without one gets the next free number
+        row, text = int(a[2]), " ".join(a[3:]).strip()
+        rs = rows(ch)
+        me = next(r for r in rs if r["row"] == row)
+        text = re.sub(r"^S?\d+_", "", text)
+        value = f"{row_id(ch, me, rs)}_{text}"
+        api().values().update(spreadsheetId=SID, range=f"{c['tab']}!{c['topic']}{row}", valueInputOption="RAW",
+                              body={"values": [[value]]}).execute()
+        return print(value)
     if cmd == "sync":
         import foldersync
         return print(json.dumps(foldersync.run((ch,))[ch], ensure_ascii=False, indent=1))

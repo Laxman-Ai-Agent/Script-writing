@@ -85,7 +85,7 @@ Sources: `surya_prakash.txt` (8 Arun Surya Teja explainers, 2026-12-05), `update
 
 ### 1.8 Recap & Ending (shape)
 1. Recap chain: `ఇప్పుడు జరిగిందంతా ఒకసారి చూద్దాం` భావం (wording ప్రతిసారీ మార్చాలి) → `ముందు ...` → `తర్వాత ...` → `చివరికి ...`.
-2. **Question + punch + summary (2026-12-10, user S007 edit):** viewer ప్రశ్న (`మరి ... నా?`) → punch జవాబు (`కాదు!`) → summary opener + ఒక వాక్యంలో సారాంశం. Openers rotate: `సింపుల్‌గా చెప్పాలంటే...`, `అంటే...`, `మొత్తానికి...`, `చివరికి లెక్క ఇదే...`, `ఇదే అసలు కథ...`, `సో...`.
+2. **Question + punch + summary (2026-12-10, user #007 edit):** viewer ప్రశ్న (`మరి ... నా?`) → punch జవాబు (`కాదు!`) → summary opener + ఒక వాక్యంలో సారాంశం. Openers rotate: `సింపుల్‌గా చెప్పాలంటే...`, `అంటే...`, `మొత్తానికి...`, `చివరికి లెక్క ఇదే...`, `ఇదే అసలు కథ...`, `సో...`.
 3. Content close line (కావాలంటే): hook image కి callback punch ("... ఆ ఇసుక ఒక్క రహస్యాన్ని కూడా బయట పెట్టలేదు.") లేదా channel అనుమతించే practical line.
 4. Channel line (Doctor line / opinion / lesson) + CTA: channel file + `03` / `04` మాత్రమే.
 5. **CTA పూర్తి verb తో (user correction.txt, 2026-12-11):** `... ఫాలో!` ❌ → `... ఫాలో అవ్వండి!`; `మీ జవాబు కామెంట్ లో...` ❌ → `మీ జవాబు కామెంట్ లో రాయండి...`. Open ప్రశ్నకి `మీ ఎంపిక` కాదు `మీ అభిప్రాయం`. ప్రశ్న, CTA మధ్య `...` pause.

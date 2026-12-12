@@ -1,13 +1,15 @@
 """Split a script folder into voice-ready parts (no API call).
 
 Usage: python -X utf8 script-system/parts.py <script folder>
+       python -X utf8 script-system/parts.py merge <script folder>   (reverse: the 11labs parts, edited by hand, are joined
+                                    back into 16x9/script.txt / 9x16/short.txt; tts.py does this after converting audio)
   16x9/script.txt -> 16x9/11labs/long_01.txt ...  whole paragraphs, each part 500-1000 chars
   9x16/short.txt  -> 9x16/11labs/short_1.txt, short_2.txt  two parts, cut at the paragraph nearest the middle
 A channel without a long script (Zumba = Short only) just gets 9x16/. Re-running replaces the old part .txt files
 (never the .mp3 files tts.py put beside them). The script folder itself holds only facts.md; the merged audio
 the user makes goes in 16x9 / 9x16 (not in 11labs).
 """
-import math, re, sys
+import math, re, sys, time
 from pathlib import Path
 
 LO, HI = 500, 1000  # user 2026-12-12: parts of 500-1000 characters (applies to splits made from now on)
@@ -86,7 +88,40 @@ def main(folder, only=None):
             print(f"{sub}/11labs: {write(folder / sub / '11labs', names, fn(f.read_text(encoding='utf-8')))}")
 
 
+def merge(sub):
+    """sub = the 16x9 or 9x16 folder: join all 11labs parts (in number order, blank line between) into its main script.
+    Old main script is saved in dashboard/backups/merge/<time>/. Returns True when the main script changed."""
+    sub = Path(sub)
+    main_f = sub / ("script.txt" if sub.name == "16x9" else "short.txt")
+    ps = sorted((p for p in (sub / "11labs").glob("*.txt") if re.fullmatch(r"(long_\d+|short_\d+)", p.stem)),
+                key=lambda p: int(re.search(r"\d+", p.stem)[0]))
+    if not ps:
+        return False
+    text = "\n\n".join(p.read_text(encoding="utf-8").strip() for p in ps) + "\n"
+    old = main_f.read_text(encoding="utf-8") if main_f.exists() else ""
+    if re.sub(r"\s+", " ", old).strip() == re.sub(r"\s+", " ", text).strip():
+        return False
+    if old:
+        bk = Path(__file__).parent / "dashboard" / "backups" / "merge" / time.strftime("%Y%m%d-%H%M%S")
+        bk.mkdir(parents=True, exist_ok=True)
+        (bk / f"{sub.parent.name[:3]}_{sub.name}_{main_f.name}").write_text(old, encoding="utf-8")
+    main_f.write_text(text, encoding="utf-8")
+    return True
+
+
 if __name__ == "__main__":
+    if sys.argv[1:2] == ["merge"] and len(sys.argv) > 2:
+        for s in ("16x9", "9x16"):
+            if (Path(sys.argv[2]) / s / "11labs").exists():
+                print(s, "main script updated" if merge(Path(sys.argv[2]) / s) else "unchanged")
+        sys.exit()
+    import tempfile
+    t = Path(tempfile.mkdtemp()) / "16x9"
+    (t / "11labs").mkdir(parents=True)
+    for n, x in (("long_02", "రెండు."), ("long_01", "ఒకటి."), ("long_10", "పది.")):
+        (t / "11labs" / f"{n}.txt").write_text(x + "\n", encoding="utf-8")
+    (t / "script.txt").write_text("పాతది\n", encoding="utf-8")
+    assert merge(t) and (t / "script.txt").read_text(encoding="utf-8") == "ఒకటి.\n\nరెండు.\n\nపది.\n" and not merge(t)
     t = "\n\n".join("అ ఆ ఇ. " * (20 + 7 * i % 40) for i in range(14))
     ps = split_long(t)
     assert len(ps) > 1 and all(LO <= len(p) <= HI for p in ps), [len(p) for p in ps]

@@ -9,6 +9,8 @@ Per row (found by the number at the start of column A "NNN_<title>", folder NNN_
   - text:   sheet long / short columns (user edit wins) -> 16x9/script.txt / 9x16/short.txt; the old file is copied to
             dashboard/backups/foldersync/<time>/ first; a missing folder is created
   - title:  column A (Topic) = the folder name; folder is renamed to NNN_<title> (the sheet keeps ":" and "?", the folder drops them)
+  - merge:  a NEW or changed .mp3 directly in 16x9 / 9x16 (the user's merged audio) = the 11labs parts are joined back into
+            16x9/script.txt / 9x16/short.txt (parts.merge), and that text then goes to the sheet like any folder edit
   - parts:  only a MISSING 16x9/11labs or 9x16/11labs is created (parts.py); existing parts are never touched (user edits them by hand)
 Folder edited by hand while the sheet is untouched since the last sync (user 2026-12-12): the folder text is written
 into the sheet cell (old sheet text saved in dashboard/backups/foldersync/<time>/) and the parts are rebuilt.
@@ -57,7 +59,7 @@ def decide(s, local, base):
 
 
 def sync_channel(ch, state, dry=False, force=False):
-    out = {"written": [], "pushed": [], "renamed": [], "created": [], "conflict": [], "forced": [], "orphan": []}
+    out = {"written": [], "merged": [], "pushed": [], "renamed": [], "created": [], "conflict": [], "forced": [], "orphan": []}
     base = HERE / sheet.FOLDERS[ch] / "scripts"
     stamp = time.strftime("%Y%m%d-%H%M%S")
     known = set()
@@ -82,6 +84,14 @@ def sync_channel(ch, state, dry=False, force=False):
             if not dry:
                 d = d.rename(base / f"{n:03d}_{name}")
         changed = False
+        for sub in ("16x9", "9x16"):  # user merged the mp3s and put the merged mp3 in 16x9 / 9x16: the (hand-edited) 11labs parts
+            mp3s = list((d / sub).glob("*.mp3"))  # become the main script now; the push below sends it to the sheet
+            if mp3s and not dry:
+                mk, mt = f"{ch}/{sid}/{sub}/merged-mp3", str(max(int(p.stat().st_mtime) for p in mp3s))
+                if state.get(mk) != mt:
+                    state[mk] = mt
+                    if parts.merge(d / sub):
+                        out["merged"].append(f"{sid} {sub}: parts -> main script")
         for kind, fn in sheet.FILES.items():
             f, key = d / fn, f"{ch}/{sid}/{Path(fn).name}"  # state keys keep the bare file name (script.txt / short.txt)
             local = f.read_text(encoding="utf-8") if f.exists() else None

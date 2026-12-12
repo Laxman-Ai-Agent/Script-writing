@@ -21,7 +21,7 @@ Usage:  python sheet.py <health|dark|zumba> <command> ...
   check-result <row> <result.txt> [short_result.txt]   TEMPLATES CHECK=result, CHECK=DONE (dark: long -> G, short -> H)
   fix <row> <long|short> <fixed.txt> <result.txt>   CHECK=FIX / FIX ALL: fixed text -> *-UPDATED, result, CHECK=DONE,
                                           and the same text into the row's local script.txt / short.txt
-  sync                                    copy every row's final text (user edit wins) into its local script folder
+  sync                                    sheet -> local folders (text, folder title, parts): see foldersync.py
   stuck                                   rows with RUN or CHECK = START / RUNNING (JSON), for the watcher after a run
   dropdown                                add "FIX ALL" to the CHECK dropdown (run once per channel)
   (CHECK=FIX ALL in any row: pending lists every row whose TEMPLATES CHECK starts with REPEATED as fix=true)
@@ -142,7 +142,7 @@ def local_dir(ch, sid):
 
 
 def save_local(ch, sid, kind, text):
-    """Keep the local file equal to the sheet's final text (library.py / logs / later runs read the folders)."""
+    """Keep the local file equal to the sheet's final text (logs / later runs read the folders)."""
     d = local_dir(ch, sid)
     if d and text.strip():
         (d / FILES[kind]).write_text(text.strip() + "\n", encoding="utf-8")
@@ -271,12 +271,8 @@ def main(a):
         sid = api().values().get(spreadsheetId=SID, range=f"{c['tab']}!A{row}").execute().get("values", [[""]])[0][0]
         return print("local:", save_local(ch, sid, kind, fixed) or "no folder for " + sid)
     if cmd == "sync":
-        for r in rows(ch):
-            if has_text(ch, r):
-                t = final_text(ch, r)
-                done = [save_local(ch, r["A"], k, t[k]) for k in FILES if t[k]]
-                print(r["A"], "->", [x.name for x in done if x] or "no folder")
-        return
+        import foldersync
+        return print(json.dumps(foldersync.run((ch,))[ch], ensure_ascii=False, indent=1))
     if cmd == "stuck":
         busy, cbusy = ("START", "RUNNING"), (cval(ch, "START"), cval(ch, "RUNNING"))
         return print(json.dumps([{"row": r["row"], "run": r[c["run"]] in busy, "check": r[c["check"]] in cbusy}

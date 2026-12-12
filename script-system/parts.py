@@ -1,0 +1,84 @@
+"""Split a script folder into voice-ready parts (no API call).
+
+Usage: python -X utf8 script-system/parts.py <script folder>
+  script.txt -> 16x9/long_01.txt ...  whole paragraphs, each part 500-1500 chars
+  short.txt  -> 9x16/short_1.txt, short_2.txt  two parts, cut at the paragraph nearest the middle
+A channel without script.txt (Zumba = Short only) just gets 9x16/. Re-running replaces the old parts.
+"""
+import math, re, sys
+from pathlib import Path
+
+LO, HI = 500, 1500
+
+
+def sentences(p):
+    return [s for s in re.split(r"(?<=[.?!…])\s+", p) if s]
+
+
+def units(text, limit, need=1):
+    """Paragraphs; a paragraph over limit (or too few paragraphs for `need`) falls back to sentences."""
+    ps = [p.strip() for p in re.split(r"\n\s*\n", text.strip()) if p.strip()]
+    if len(ps) < need:
+        return [s for p in ps for s in sentences(p)]
+    return [s for p in ps for s in (sentences(p) if len(p) > limit else [p])]
+
+
+def join(us, sep="\n\n"):
+    return sep.join(us)
+
+
+def cut(us, k):
+    """k parts at unit boundaries closest to equal size (cumulative length nearest i*total/k)."""
+    total, acc, run = sum(len(u) for u in us), [], 0
+    for u in us:
+        run += len(u)
+        acc.append(run)
+    cuts, prev = [], 0
+    for i in range(1, k):
+        want = total * i / k
+        j = min(range(prev, len(us) - (k - i)), key=lambda j: abs(acc[j] - want))
+        cuts.append(j + 1)
+        prev = j + 1
+    b = [0] + cuts + [len(us)]
+    return [join(us[b[i]:b[i + 1]]) for i in range(k)]
+
+
+def split_long(text):
+    us = units(text, HI)
+    k = max(1, math.ceil(len(text) / HI))
+    while k < len(us):
+        ps = cut(us, k)
+        if all(LO <= len(p) <= HI for p in ps) or k == len(us):
+            return ps
+        k += 1
+    return cut(us, min(k, len(us)))
+
+
+def split_short(text):
+    return cut(units(text, 10**9, need=2), 2)
+
+
+def write(d, names, parts):
+    d.mkdir(exist_ok=True)
+    for old in d.glob(names.format("*")):
+        old.unlink()
+    for i, p in enumerate(parts, 1):
+        (d / names.format(f"{i:02d}" if "long" in names else i)).write_text(p + "\n", encoding="utf-8")
+    return [len(p) for p in parts]
+
+
+def main(folder):
+    folder = Path(folder)
+    for fname, sub, names, fn in (("script.txt", "16x9", "long_{}.txt", split_long),
+                                  ("short.txt", "9x16", "short_{}.txt", split_short)):
+        f = folder / fname
+        if f.exists():
+            print(f"{sub}: {write(folder / sub, names, fn(f.read_text(encoding='utf-8')))}")
+
+
+if __name__ == "__main__":
+    t = "\n\n".join("అ ఆ ఇ. " * (20 + 7 * i % 40) for i in range(14))
+    ps = split_long(t)
+    assert len(ps) > 1 and all(LO <= len(p) <= HI for p in ps), [len(p) for p in ps]
+    assert len(split_short("ఒకటి.\n\nరెండు.\n\nమూడు.\n\nనాలుగు.")) == 2 and len(split_short("ఒకటి. రెండు. మూడు.")) == 2
+    main(sys.argv[1]) if len(sys.argv) > 1 else sys.exit(__doc__)

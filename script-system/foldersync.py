@@ -1,0 +1,140 @@
+"""Sheet = final data (user, 2026-12-12): makes every script folder equal to its sheet row.
+
+  python -X utf8 script-system/foldersync.py [health|zumba|dark] [--dry] [--force]   (no channel = all three)
+  --force = the sheet wins on conflicts too (hand-edited file overwritten, local text deleted where the sheet cell
+            is empty); the old file is always backed up first. One-off use after the user decided; watcher never forces.
+  watcher.py runs it every poll, so a change in the Google Sheet reaches the folder within about a minute.
+
+Per row (found by its ID number, folder NNN_*):
+  - text:   sheet D / E (user edit wins) -> script.txt / short.txt; the old file is copied to
+            dashboard/backups/foldersync/<time>/ first; a missing folder is created
+  - title:  dark only: column B = the folder title, folder is renamed to NNN_<B> (skipped if B > 80 chars)
+  - parts:  16x9 / 9x16 are rebuilt (parts.py) when the text changed and they already exist
+Never overwritten or deleted, only reported as CONFLICT: a local file edited by hand since the last sync (or
+with no earlier sync to compare), and a local text whose sheet cell is empty. Folders without a sheet row = orphan.
+"""
+import hashlib, json, re, shutil, sys, time
+from pathlib import Path
+
+import parts
+import sheet
+
+HERE = Path(__file__).parent
+STATE = HERE / "dashboard" / "backups" / "foldersync_state.json"
+BAK = HERE / "dashboard" / "backups" / "foldersync"
+BAD = re.compile(r'[<>:"/\\|?*‌‍​\x00-\x1f]')
+MAX_TITLE = 80
+RENAME = {"dark"}
+
+
+def norm(t):
+    return re.sub(r"\s+", " ", t or "").strip()
+
+
+def digest(t):
+    return hashlib.sha1(norm(t).encode("utf-8")).hexdigest()
+
+
+def title(b):
+    return re.sub(r"\s+", " ", BAD.sub("", b or "")).strip(" .")
+
+
+def decide(s, local, base):
+    """sheet text, local text (None = no file), digest after the last sync (None = never synced)."""
+    if not norm(s):
+        return "skip" if local is None else "conflict"
+    if local is None:
+        return "write"
+    if norm(s) == norm(local):
+        return "same"
+    return "write" if base is not None and digest(local) == base else "conflict"
+
+
+def sync_channel(ch, state, dry=False, force=False):
+    out = {"written": [], "renamed": [], "created": [], "conflict": [], "forced": [], "orphan": []}
+    base = HERE / sheet.FOLDERS[ch] / "scripts"
+    stamp = time.strftime("%Y%m%d-%H%M%S")
+    known = set()
+    for r in sheet.rows(ch):
+        n = re.sub(r"\D", "", r["A"])
+        if not n or "(old " in r.get("B", ""):
+            continue
+        sid, n = r["A"], int(n)
+        known.add(n)
+        t = sheet.final_text(ch, r)
+        d = sheet.local_dir(ch, sid)
+        name = title(r.get("B", ""))
+        if d is None:
+            if not (t["long"] or t["short"]):
+                continue
+            d = base / f"{n:03d}_{(name or sid)[:MAX_TITLE].rstrip()}"
+            out["created"].append(d.name)
+            if not dry:
+                d.mkdir(parents=True, exist_ok=True)
+        elif ch in RENAME and 0 < len(name) <= MAX_TITLE and d.name != f"{n:03d}_{name}" and not (base / f"{n:03d}_{name}").exists():
+            out["renamed"].append(f"{d.name} -> {n:03d}_{name}")
+            if not dry:
+                d = d.rename(base / f"{n:03d}_{name}")
+        changed = False
+        for kind, fn in sheet.FILES.items():
+            f, key = d / fn, f"{ch}/{sid}/{fn}"
+            local = f.read_text(encoding="utf-8") if f.exists() else None
+            act = decide(t[kind], local, state.get(key))
+            if act == "same":
+                state[key] = digest(local)
+            elif act == "conflict" and force:
+                out["forced"].append(f"{sid} {fn} ({'deleted, sheet empty' if not norm(t[kind]) else 'overwritten'})")
+                if not dry:
+                    (BAK / stamp).mkdir(parents=True, exist_ok=True)
+                    shutil.copy2(f, BAK / stamp / f"{ch}_{sid}_{fn}")
+                    if norm(t[kind]):
+                        f.write_text(t[kind].strip() + "\n", encoding="utf-8")
+                        state[key] = digest(t[kind])
+                    else:
+                        f.unlink()
+                        state.pop(key, None)
+                    changed = True
+            elif act == "conflict":
+                out["conflict"].append(f"{sid} {fn} ({'sheet empty' if not norm(t[kind]) else 'edited by hand / never synced'})")
+            elif act == "write" and not dry:
+                if local is not None:
+                    (BAK / stamp).mkdir(parents=True, exist_ok=True)
+                    shutil.copy2(f, BAK / stamp / f"{ch}_{sid}_{fn}")
+                f.write_text(t[kind].strip() + "\n", encoding="utf-8")
+                state[key] = digest(t[kind])
+                out["written"].append(f"{sid} {fn}")
+                changed = True
+            elif act == "write":
+                out["written"].append(f"{sid} {fn}")
+        if changed and ((d / "16x9").exists() or (d / "9x16").exists()):
+            parts.main(d)
+    out["orphan"] = [p.name for p in sorted(base.iterdir()) if p.is_dir() and not (re.match(r"(\d{3})_", p.name) and int(p.name[:3]) in known)]
+    return out
+
+
+def run(channels=("health", "zumba", "dark"), dry=False, force=False):
+    state = json.loads(STATE.read_text(encoding="utf-8")) if STATE.exists() else {}
+    res = {ch: sync_channel(ch, state, dry, force) for ch in channels}
+    if not dry:
+        STATE.write_text(json.dumps(state, ensure_ascii=False, indent=0), encoding="utf-8")
+    return res
+
+
+def selftest():
+    assert decide("a", None, None) == "write" and decide("", None, None) == "skip"
+    assert decide("", "x", None) == "conflict" and decide("a  b", "a b\n", None) == "same"
+    assert decide("new", "old", digest("old")) == "write"      # sheet changed, local untouched
+    assert decide("new", "old edited", digest("old")) == "conflict"  # local edited by hand
+    assert decide("new", "old", None) == "conflict"            # never synced: do not guess
+    assert title('Why? A:B "x"  ') == "Why AB x"
+    print("selftest OK")
+
+
+if __name__ == "__main__":
+    a = sys.argv[1:]
+    if a[:1] == ["selftest"]:
+        selftest()
+    else:
+        chs = tuple(x for x in a if x in sheet.FOLDERS) or ("health", "zumba", "dark")
+        for ch, o in run(chs, "--dry" in a, "--force" in a).items():
+            print(f"[{ch}]", {k: (v if k != "orphan" else v) for k, v in o.items() if v} or "in sync")

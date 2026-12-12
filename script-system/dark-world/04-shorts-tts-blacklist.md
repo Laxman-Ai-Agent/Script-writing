@@ -22,4 +22,4 @@ Only for The Dark World. Other channels never use these files.
 
 ---
 
-## MODULE 8: BLACKLIST → `06-banned-words.md` Part A (ఒకే చోట, duplicate లేకుండా).
+## MODULE 8: BLACKLIST → `06-banned-words.md` (Section 1 monetization ban + Section 2 AI routine words limited, not banned; ఒకే చోట, duplicate లేకుండా).

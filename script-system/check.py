@@ -13,6 +13,7 @@ RULES = Path(__file__).parent  # each channel folder sits next to this file
 FOLDER = {"health": "health-decode", "zumba": "zumba-fitness", "dark": "dark-world"}
 WHO = r"డబ్ల్యూ\. హెచ్\. ఓ\.|ఐ\. సి\. ఎం\. ఆర్\.|సి\. డి\. సి\.|ఎన్\. ఐ\. హెచ్\."  # 04 Module 7: initialisms = Telugu letters + ". "
 CITE = {"health": WHO, "zumba": WHO + r"|ఏ\. సి\. ఎస్\. ఎం\."}
+NO_OPINION = r"నాకు అనిపి|నా దృష్టిలో|నా అభిప్రాయం|నా ఊహ|నా ఉద్దేశంలో"  # health + zumba: narrator opinion never (user, 2026-12-12)
 OPINION = {"dark": r"నాకు అనిపి|నా దృష్టిలో|నా అభిప్రాయం|నా ఊహ"}  # long: own opinion mandatory (2026-12-07); short: none (2026-12-11)
 MAX_WORDS = 22       # one sentence = one TTS breath; existing scripts: p99 = 20 words (2026-12-06)
 WORDS_PER_MIN = 150  # estimate; recalibrate from a real recording
@@ -71,6 +72,8 @@ def check(ch, text, short=False):
         bad.append("opinion in Short (01 §1.2: Shorts have no opinion)")
     elif ch in OPINION and not short and not re.search(OPINION[ch], text):
         bad.append("no narrator opinion (01 §1.2)")
+    if ch in ("health", "zumba") and re.search(NO_OPINION, text):
+        bad.append("narrator opinion (health / zumba: never)")
     if re.search(r"[\[\]#*•]|[\U0001F300-\U0001FAFF☀-➿]", text):
         bad.append("markdown/emoji")
     s = sentences(text)
@@ -95,8 +98,8 @@ def facts(text):
 def selftest():
     for ch in FOLDER:
         hard, _ = banned(ch)
-        assert len(hard) > 30, (ch, len(hard))
-    assert any("banned" in b for b in check("health", "ఛాతీ లో డబ్ల్యూ. హెచ్. ఓ.")), "06 word not enforced"
+        assert len(hard) >= (30 if ch == "dark" else 4), (ch, len(hard))
+    assert any("banned" in b for b in check("health", "మీ డౌట్ కామెంట్ చేయండి. డబ్ల్యూ. హెచ్. ఓ.")), "06 word not enforced"
     assert check("health", "Cells లో 37 W-H-O") and not check("health", "సెల్స్ లో డబ్ల్యూ. హెచ్. ఓ. ప్రకారం ముప్పై ఏడు.")
     assert any("hyphen" in b for b in check("dark", "నా దృష్టిలో డబ్ల్యూ-హెచ్-ఓ నిజం."))
     assert not check("dark", "నా దృష్టిలో నాసా, యునెస్కో... నిజం.")

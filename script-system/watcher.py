@@ -143,6 +143,25 @@ def once():
     return found
 
 
+def sync_folders(last=[None]):
+    """Sheet = final data: copy sheet changes into the script folders (no tokens). Log only when something happened."""
+    try:
+        import foldersync
+        res = foldersync.run(CHANNELS)
+    except Exception as e:  # network blip etc.: next poll tries again
+        log(f"foldersync error: {e}")
+        return
+    done = {ch: {k: v for k, v in o.items() if k in ("written", "renamed", "created") and v} for ch, o in res.items()}
+    done = {ch: o for ch, o in done.items() if o}
+    if done:
+        log(f"foldersync {json.dumps(done, ensure_ascii=False)}")
+    conflicts = {ch: o["conflict"] for ch, o in res.items() if o["conflict"]}
+    if conflicts != last[0]:  # conflicts stay until the user decides: log them once
+        last[0] = conflicts
+        if conflicts:
+            log(f"foldersync CONFLICT (not overwritten) {json.dumps(conflicts, ensure_ascii=False)}")
+
+
 def loop():
     if LOCK.exists():
         pid = LOCK.read_text().strip()  # another watcher alive? (stale lock after reboot/crash is ignored)
@@ -154,7 +173,9 @@ def loop():
     log("watcher started")
     try:
         while True:
-            time.sleep(LIMIT_WAIT if once() == "LIMIT" else POLL_SECONDS)
+            limit = once() == "LIMIT"
+            sync_folders()
+            time.sleep(LIMIT_WAIT if limit else POLL_SECONDS)
     finally:
         LOCK.unlink(missing_ok=True)
 

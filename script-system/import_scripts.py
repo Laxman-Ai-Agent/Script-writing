@@ -67,7 +67,7 @@ def plan(ch, with_old=False):
     ids = {int(d) for r in existing if (d := re.sub(r"\D", "", r.get("A", "")))}  # folder NNN = sheet ID SNNN
     items = []
     for name, d in folders(ch):
-        m = re.match(r"(\d{3})_([a-z]{3})_(\d{2})_(.+)$", name.split("/")[0])
+        m = re.match(r"(\d{3})(?:_([a-z]{3})_(\d{2}))?_(.+)$", name.split("/")[0])
         if not m:
             continue
         long_, short = texts(ch, d)
@@ -91,7 +91,7 @@ def plan(ch, with_old=False):
         main = any(x["related"] for x in its)
         for i, x in enumerate(todo):
             plain = not main and i == len(todo) - 1 and not x["force_old"]
-            x["title"] = x["topic"] if plain else f"{x['topic']} (old {x['mon']} {x['day']}, #{x['n']})"
+            x["title"] = x["topic"] if plain else f"{x['topic']} (old {x['mon'] + ' ' + x['day'] + ', ' if x['mon'] else ''}#{x['n']})"
             if plain or with_old:
                 add.append(x)
     add.sort(key=lambda x: x["n"])

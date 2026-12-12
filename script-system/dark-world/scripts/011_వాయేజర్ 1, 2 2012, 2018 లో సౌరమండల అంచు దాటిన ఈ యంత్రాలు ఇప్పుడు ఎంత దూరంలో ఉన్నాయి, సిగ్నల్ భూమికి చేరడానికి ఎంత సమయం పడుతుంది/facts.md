@@ -2,7 +2,7 @@
 
 ## What it is
 - Two NASA probes: Voyager 2 launched August 20, 1977; Voyager 1 launched September 5, 1977.
-- Voyager 1 is now about 25,900 crore km (25.9 billion km) away, about one light-day from Earth.
+- Voyager 1 is now about 2,590 crore km (25.9 billion km) away, about one light-day from Earth.
 - It is the farthest human-made object; reached interstellar space.
 
 ## How it works / how it happened
@@ -34,7 +34,7 @@
 
 ## Numbers & sources
 - Launch dates Aug 20 and Sep 5, 1977 - NASA (per script).
-- Distance 25,900 crore km / one light-day - no source named.
+- Distance 2,590 crore km (25.9 billion km) / one light-day - no source named.
 - 24-hour signal delay - no source given (light-travel calculation).
 - Heliopause dates 2012 and 2018 - no source named.
 - RTG about 470 W, 4 W/year loss - no source named.

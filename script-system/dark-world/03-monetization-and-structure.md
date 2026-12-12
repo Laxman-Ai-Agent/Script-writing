@@ -32,7 +32,7 @@ Only for The Dark World. Other channels never use these files.
 ప్రతి `TOPIC` కి రెండు scripts:
 1. **Deliverable A — Main Script (Average 5 Minutes | Flexible: 2 to 7 Minutes):**
    - సగటు 5 నిమిషాలు — సుమారు 550 నుండి 750 పదాలు. చిన్న topic ని బలవంతంగా సాగదీయకూడదు; లోతైన topic అయితే 6–7 నిమిషాలు.
-2. **Deliverable B — 1 Matching Short (55 sec to 1.5 min | 140 to 220 Words):** Module 6 ప్రకారం.
+2. **Deliverable B — 1 Matching Short (1 min to 1 min 40 sec | 150 to 250 Words, new Shorts only):** Module 6 ప్రకారం.
 
 ---
 

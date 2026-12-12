@@ -2,7 +2,7 @@
 Only for The Dark World. Other channels never use these files.
 
 ## MODULE 6: SHORT SCRIPT నియమాలు & PLATFORM-SAFE CTAs
-- **Target Length (user, 2026-12-05):** నూట నలభై నుండి రెండు వందల ఇరవై పదాలు (దాదాపు యాభై ఐదు సెకన్లు నుండి ఒకటిన్నర నిమిషం). Short మాత్రమే చూసినవాళ్ళకీ topic పూర్తిగా అర్థం కావాలి: అవసరమైతే length పెంచి వివరంగా చెప్పాలి, filler తో కాదు.
+- **Target Length (user, 2026-12-12, ఇకపై రాసే Shorts కి మాత్రమే; పాత Shorts మార్చలేదు):** నూట యాభై నుండి రెండు వందల యాభై పదాలు (దాదాపు ఒక నిమిషం నుండి ఒక నిమిషం నలభై సెకన్లు); `check.py` ఈ పరిధిని తనిఖీ చేస్తుంది. Short మాత్రమే చూసినవాళ్ళకీ topic పూర్తిగా అర్థం కావాలి: అవసరమైతే length పెంచి వివరంగా చెప్పాలి, filler తో కాదు.
 - **Content Focus:** Main script లోని అత్యంత ఆశ్చర్యపరిచే ఒకే ఒక twist లేదా logic.
 - **Short Opening (user, 2026-12-04):** మొదట్లోనే topic పేరు + అసలు issue (ముఖ్య నిజం / ప్రభావం / Short చెప్పబోయే ప్రశ్న) స్పష్టంగా highlight చేయాలి — మొదటి ఒకటి, రెండు వాక్యాల్లోనే ఏ topic, ఏ issue గురించో viewer కి తెలియాలి. Vague hook, delayed reveal వద్దు; wording / నిర్మాణం రిపీట్ కాకూడదు.
 - **Flow (Surya short adaptation, 2026-12-05):** topic + ఆశ్చర్యపరిచే issue (అవసరమైతే `అవును మీరు కరెక్ట్ గానే విన్నారు` — వరుస shorts లో వద్దు) → key term (Module 1.3) → ఒక doubt (`ఇప్పుడు మీకు ఒక డౌట్ రావచ్చు...` లేదా నేరుగా `మరి ... ఎలా?`) → logic → `అంటే` తో one-line recap → debate ప్రశ్న comment prompt గా + Follow. సొంత అభిప్రాయం Shorts లో వద్దు (01 §1.2, user 2026-12-11). Intro close line, recap opener, open loop, lesson line, Like / Share / Subscribe Shorts లో వద్దు.

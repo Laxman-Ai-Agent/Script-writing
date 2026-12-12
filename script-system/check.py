@@ -17,6 +17,7 @@ NO_OPINION = r"నాకు అనిపి|నా దృష్టిలో|న�
 OPINION = {"dark": r"నాకు అనిపి|నా దృష్టిలో|నా అభిప్రాయం|నా ఊహ"}  # long: own opinion mandatory (2026-12-07); short: none (2026-12-11)
 MAX_WORDS = 22       # one sentence = one TTS breath; existing scripts: p99 = 20 words (2026-12-06)
 WORDS_PER_MIN = 150  # estimate; recalibrate from a real recording
+SHORT_WORDS = (150, 250)  # user 2026-12-12: every NEW Short (04 Module 6); existing Shorts left as they are
 
 
 def sentences(text):
@@ -68,6 +69,8 @@ def check(ch, text, short=False):
         bad.append("CTA without verb: ఫాలో! -> ఫాలో అవ్వండి!")
     if ch in CITE and not re.search(CITE[ch], text):
         bad.append("no voice citation")
+    if short and not SHORT_WORDS[0] <= len(text.split()) <= SHORT_WORDS[1]:
+        bad.append(f"Short length {len(text.split())} words (must be {SHORT_WORDS[0]}-{SHORT_WORDS[1]})")
     if ch in OPINION and short and re.search(OPINION[ch], text):
         bad.append("opinion in Short (01 §1.2: Shorts have no opinion)")
     elif ch in OPINION and not short and not re.search(OPINION[ch], text):
@@ -106,7 +109,8 @@ def selftest():
     assert any("CTA" in b for b in check("dark", "నా దృష్టిలో ఇది నిజం. కథల కోసం ఫాలో!"))
     assert any("హత్య" in b for b in check("dark", "అక్కడ హత్య జరిగింది."))
     assert any("opinion" in b for b in check("dark", "అది జరిగింది.")) and not check("dark", "నా దృష్టిలో ఇది నిజం.")
-    assert any("opinion" in b for b in check("dark", "నా దృష్టిలో ఇది నిజం.", short=True)) and not check("dark", "అది జరిగింది.", short=True)
+    assert any("opinion" in b for b in check("dark", "నా దృష్టిలో ఇది నిజం.", short=True)) and not any("opinion" in b for b in check("dark", "అది జరిగింది.", short=True))
+    assert any("Short length" in b for b in check("health", "చిన్న స్క్రిప్ట్.", short=True)) and not any("Short length" in b for b in check("health", " ".join(["పదం"] * 200), short=True))
     assert not any("banned" in b for b in check("dark", "అంటే దాని వల్ల ఇలా జరుగుతుంది."))
     lim = check("health", "ఇప్పుడు తెలుసుకుందాం. ఇప్పుడు తెలుసుకుందాం. డబ్ల్యూ. హెచ్. ఓ.")
     assert any("limited" in b for b in lim) and not any("banned" in b for b in lim), lim

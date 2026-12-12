@@ -9,9 +9,11 @@ Per row (found by the number at the start of column A "NNN_<title>", folder NNN_
   - text:   sheet long / short columns (user edit wins) -> 16x9/script.txt / 9x16/short.txt; the old file is copied to
             dashboard/backups/foldersync/<time>/ first; a missing folder is created
   - title:  column A (Topic) = the folder name; folder is renamed to NNN_<title> (the sheet keeps ":" and "?", the folder drops them)
-  - parts:  16x9/11labs and 9x16/11labs are rebuilt (parts.py) whenever the text changed
-Never overwritten or deleted, only reported as CONFLICT: a local file edited by hand since the last sync (or
-with no earlier sync to compare), and a local text whose sheet cell is empty. Folders without a sheet row = orphan.
+  - parts:  only a MISSING 16x9/11labs or 9x16/11labs is created (parts.py); existing parts are never touched (user edits them by hand)
+Folder edited by hand while the sheet is untouched since the last sync (user 2026-12-12): the folder text is written
+into the sheet cell (old sheet text saved in dashboard/backups/foldersync/<time>/) and the parts are rebuilt.
+Never overwritten or deleted, only reported as CONFLICT: sheet AND folder both changed (or no earlier sync to compare),
+and a local text whose sheet cell is empty. Folders without a sheet row = orphan.
 """
 import hashlib, json, re, shutil, sys, time
 from pathlib import Path
@@ -47,11 +49,15 @@ def decide(s, local, base):
         return "write"
     if norm(s) == norm(local):
         return "same"
-    return "write" if base is not None and digest(local) == base else "conflict"
+    if base is not None and digest(local) == base:
+        return "write"  # sheet changed, folder untouched
+    if base is not None and digest(s) == base:
+        return "push"   # folder edited by hand, sheet untouched since the last sync -> the folder text goes to the sheet
+    return "conflict"   # both changed (or never synced): nobody is overwritten
 
 
 def sync_channel(ch, state, dry=False, force=False):
-    out = {"written": [], "renamed": [], "created": [], "conflict": [], "forced": [], "orphan": []}
+    out = {"written": [], "pushed": [], "renamed": [], "created": [], "conflict": [], "forced": [], "orphan": []}
     base = HERE / sheet.FOLDERS[ch] / "scripts"
     stamp = time.strftime("%Y%m%d-%H%M%S")
     known = set()
@@ -82,6 +88,14 @@ def sync_channel(ch, state, dry=False, force=False):
             act = decide(t[kind], local, state.get(key))
             if act == "same":
                 state[key] = digest(local)
+            elif act == "push":  # user edited the folder file: it becomes the sheet text (old sheet text backed up first)
+                out["pushed"].append(f"{sid} {fn} (folder -> sheet)")
+                if not dry:
+                    (BAK / stamp).mkdir(parents=True, exist_ok=True)
+                    (BAK / stamp / f"{ch}_{sid}_{Path(fn).name}.sheet-before.txt").write_text(t[kind], encoding="utf-8")
+                    sheet.put(ch, r["row"], {sheet.CHANNELS[ch][kind]: local.strip()})
+                    state[key] = digest(local)
+                    changed = True
             elif act == "conflict" and force:
                 out["forced"].append(f"{sid} {fn} ({'deleted, sheet empty' if not norm(t[kind]) else 'overwritten'})")
                 if not dry:
@@ -107,8 +121,15 @@ def sync_channel(ch, state, dry=False, force=False):
                 changed = True
             elif act == "write":
                 out["written"].append(f"{sid} {fn}")
-        if changed:
-            parts.main(d)  # 16x9/11labs/long_NN.txt + 9x16/11labs/short_N.txt, automatic after every text change
+        # 11labs parts are the user's to edit by hand (user 2026-12-12): sync only creates a MISSING 11labs folder; the
+        # generate step (SKILL: parts.py) is what refreshes parts with the final text.
+        missing = [sub for sub, fn in (("16x9", "script.txt"), ("9x16", "short.txt"))
+                   if (d / sub / fn).exists() and not (d / sub / "11labs").exists()]
+        if missing and not dry:
+            try:
+                parts.main(d, only=missing)
+            except Exception as e:  # one bad text must not stop the whole sync (it used to repeat every poll)
+                out.setdefault("errors", []).append(f"{sid} parts: {e}")  # 16x9/11labs/long_NN.txt + 9x16/11labs/short_N.txt, automatic after every text change
     out["orphan"] = [p.name for p in sorted(base.iterdir()) if p.is_dir() and not (re.match(r"(\d{3})_", p.name) and int(p.name[:3]) in known)]
     return out
 
@@ -127,6 +148,8 @@ def selftest():
     assert decide("new", "old", digest("old")) == "write"      # sheet changed, local untouched
     assert decide("new", "old edited", digest("old")) == "conflict"  # local edited by hand
     assert decide("new", "old", None) == "conflict"            # never synced: do not guess
+    assert decide("old", "my edit", digest("old")) == "push"   # folder edited by hand, sheet untouched: folder -> sheet
+    assert decide("sheet edit", "my edit", digest("old")) == "conflict"  # both changed
     assert title('Why? A:B "x"  ') == "Why AB x"
     print("selftest OK")
 

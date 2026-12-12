@@ -18,22 +18,29 @@ def sentences(p):
 
 
 def units(text, limit, need=1):
-    """Paragraphs; a paragraph over limit (or too few paragraphs for `need`) falls back to sentences."""
+    """[(text, paragraph no.)]: whole paragraphs; a paragraph over limit (or too few paragraphs for `need`) falls back to sentences."""
     ps = [p.strip() for p in re.split(r"\n\s*\n", text.strip()) if p.strip()]
     if len(ps) < need:
-        return [s for p in ps for s in sentences(p)]
-    return [s for p in ps for s in (sentences(p) if len(p) > limit else [p])]
+        return [(s, i) for i, p in enumerate(ps) for s in sentences(p)]
+    return [(s, i) for i, p in enumerate(ps) for s in (sentences(p) if len(p) > limit else [p])]
 
 
-def join(us, sep="\n\n"):
-    return sep.join(us)
+def join(us):
+    """Sentences of one original paragraph stay in one paragraph (space); a blank line only where the script had one."""
+    out = us[0][0]
+    for prev, cur in zip(us, us[1:]):
+        out += ("\n\n" if cur[1] != prev[1] else " ") + cur[0]
+    return out
 
 
 def cut(us, k):
     """k parts at unit boundaries closest to equal size (cumulative length nearest i*total/k)."""
-    total, acc, run = sum(len(u) for u in us), [], 0
+    k = max(1, min(k, len(us)))  # fewer units than parts (a one-sentence Short): fewer parts, never a crash
+    if not us:
+        return [""]
+    total, acc, run = sum(len(u[0]) for u in us), [], 0
     for u in us:
-        run += len(u)
+        run += len(u[0])
         acc.append(run)
     cuts, prev = [], 0
     for i in range(1, k):
@@ -69,12 +76,13 @@ def write(d, names, parts):
     return [len(p) for p in parts]
 
 
-def main(folder):
+def main(folder, only=None):
+    """only = e.g. ["16x9"]: cut just those formats (the other 11labs folder, maybe hand-edited, stays untouched)."""
     folder = Path(folder)
     for fname, sub, names, fn in (("script.txt", "16x9", "long_{}.txt", split_long),
                                   ("short.txt", "9x16", "short_{}.txt", split_short)):
         f = folder / sub / fname
-        if f.exists():
+        if f.exists() and (only is None or sub in only):
             print(f"{sub}/11labs: {write(folder / sub / '11labs', names, fn(f.read_text(encoding='utf-8')))}")
 
 
@@ -83,4 +91,8 @@ if __name__ == "__main__":
     ps = split_long(t)
     assert len(ps) > 1 and all(LO <= len(p) <= HI for p in ps), [len(p) for p in ps]
     assert len(split_short("ఒకటి.\n\nరెండు.\n\nమూడు.\n\nనాలుగు.")) == 2 and len(split_short("ఒకటి. రెండు. మూడు.")) == 2
+    assert split_short("ఒక్కటే వాక్యం ఇది.") == ["ఒక్కటే వాక్యం ఇది."] and split_short("") == [""]
+    one = "అ ఆ ఇ. " * 500  # one 3500-char paragraph: parts are cut at sentences but stay single paragraphs
+    assert all("\n" not in p for p in split_long(one)) and len(split_long(one)) > 1
+    assert split_long("మొదటి.\n\n" + one)[0].count("\n\n") <= 1
     main(sys.argv[1]) if len(sys.argv) > 1 else sys.exit(__doc__)

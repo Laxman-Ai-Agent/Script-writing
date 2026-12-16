@@ -4,13 +4,18 @@ Usage: python -X utf8 script-system/tts.py <script folder | 16x9 | 9x16 | 11labs
   a script folder = both 11labs folders; parts that already have an .mp3 are skipped unless --force
   --test = only the first 120 characters of the first part (cheap key/voice check), saved as <name>_test.mp3
   The user merges the parts and puts the merged mp3 in 16x9 / 9x16 (not in 11labs).
-Key: script-system/credentials/elevenlabs.key (gitignored). Stdlib only.
+Voice: per channel in VOICES (Dark World set; other channels refuse until given a voice).
+Key: script-system/credentials/<keyfile of the channel in VOICES> (gitignored). Stdlib only.
 """
 import json, re, sys, urllib.request, urllib.error
 from pathlib import Path
 
 HERE = Path(__file__).parent
-VOICE_ID = "hgjShaCCXwAqu1im8VO6"
+# channel folder -> (ElevenLabs voice ID, key file in credentials/). Each channel can be a different 11labs account (user 2026-12-16).
+VOICES = {
+    "dark-world": ("hgjShaCCXwAqu1im8VO6", "elevenlabs.key"),
+    "zumba-fitness": ("5etxLqxrqKuLFDTgdiUD", "elevenlabs-zumba.key"),  # friend's account (user 2026-12-16)
+}
 MODEL = "eleven_v4_turbo"  # multilingual_v2 has NO Telugu; v3 / v4 / v4_turbo do (v4 = "eleven_v4")
 SETTINGS = {"stability": 0.5, "similarity_boost": 0.9}  # v3 stability = 0 creative / 0.5 natural / 1 robust
 MAX_CHARS = 4500  # ponytail: per-request cap, API allows ~10k; smaller keeps pauses/retries cheap
@@ -29,9 +34,9 @@ def chunks(text, limit=MAX_CHARS):
     return parts
 
 
-def speak(text, key):
+def speak(text, key, voice):
     req = urllib.request.Request(
-        f"https://api.elevenlabs.io/v1/text-to-speech/{VOICE_ID}?output_format=mp3_44100_128",
+        f"https://api.elevenlabs.io/v1/text-to-speech/{voice}?output_format=mp3_44100_128",
         data=json.dumps({"text": text, "model_id": MODEL, "voice_settings": SETTINGS}).encode("utf-8"),
         headers={"xi-api-key": key, "Content-Type": "application/json", "Accept": "audio/mpeg"},
     )
@@ -56,10 +61,14 @@ def main():
     test, force = "--test" in sys.argv, "--force" in sys.argv
     if not args:
         sys.exit(__doc__)
-    files = targets(Path(args[0]))
+    src0 = Path(args[0]).resolve()
+    voice, keyfile = next((v for ch, v in VOICES.items() if ch in src0.parts), (None, None))
+    if not voice:
+        sys.exit(f"no voice ID set for this channel (known: {', '.join(VOICES)}); give the voice ID")
+    files = targets(src0)
     if not files:
         sys.exit("no part .txt files found (run parts.py first)")
-    key = (HERE / "credentials" / "elevenlabs.key").read_text().strip()
+    key = (HERE / "credentials" / keyfile).read_text().strip()
     for src in files:
         out = src.with_suffix(".mp3")
         if test:
@@ -69,7 +78,7 @@ def main():
             continue
         text = src.read_text(encoding="utf-8").strip()
         text = text[:120] if test else text
-        audio = b"".join(speak(c, key) for c in chunks(text))
+        audio = b"".join(speak(c, key, voice) for c in chunks(text))
         out.write_bytes(audio)
         print(f"{out}  ({len(text)} chars, {len(audio)//1024} KB)")
         if test:

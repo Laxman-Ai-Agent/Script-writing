@@ -4,7 +4,7 @@ No ID column (user, 2026-12-12): column A "Topic" = the script folder name `NNN_
 health + dark (tabs "Health-Decode", "Dark-World"): A Topic | B Extra | C LONG | D SHORT | E RUN | F LONG CHECK | G SHORT CHECK
           E is RUN and CHECK in one dropdown: START = generate, CHECK = monetization check (CHECKING while it runs),
           F / G = long / short issues (old line -> new line); the user edits C / D by hand (no *-UPDATED columns, no FIX)
-zumba   (tab "Zumba-Fitness"): A Topic | B Extra | C SHORT | D RUN (+ CHECK) | E SHORT CHECK  (short only)
+zumba   (tab "Zumba-Fitness", long column added 2026-12-16): A Topic | B Extra | C LONG | D SHORT | E RUN (+ CHECK) | F SHORT CHECK | G UPLOAD, H SCHEDULES (user)
 
 The script only writes the AI columns (long/short), RUN, TEMPLATES CHECK and CHECK.
 User columns (*-UPDATED) are never written. Status values: START / RUNNING / DONE / ERROR.
@@ -13,8 +13,7 @@ Usage:  python sheet.py <health|dark|zumba> <command> ...
   pending                                 rows with RUN=START/RUNNING or CHECK=START (JSON)
   status <row[,row...]> run|check RUNNING|DONE|ERROR   (several rows = one sheet write)
   title <row> <title>                     set column A to NNN_<title> (number kept, or the next free one for a new row)
-  write <row> <short.txt>                 zumba: short, RUN=DONE
-  write <row> <long.txt> <short.txt>      health: long + short, RUN=DONE
+  write <row> <long.txt> <short.txt>      long + short, RUN=DONE
   texts                                   final text per row (user edit if present, else AI) as JSON
   skeleton <row> [row...]                 token-saving view for the template check: target row in full, every other row
                                           reduced to hook/intro, questions, authority line, ending (user edit wins);
@@ -42,9 +41,9 @@ CHANNELS = {
     "dark": {"tab": "Dark-World", "last": "G", "topic": "A", "extra": "B", "long": "C", "short": "D", "run": "E",
              "long_user": None, "short_user": None, "result": "F", "result_short": "G", "check": "E",
              "check_on": {"START": "CHECK", "RUNNING": "CHECKING"}},
-    "zumba": {"tab": "Zumba-Fitness", "last": "E", "topic": "A", "extra": "B", "long": None, "short": "C", "run": "D",
-              "long_user": None, "short_user": None, "result": "E", "check": "D",
-              "check_on": {"START": "CHECK", "RUNNING": "CHECKING"}},  # E = short check
+    "zumba": {"tab": "Zumba-Fitness", "last": "F", "topic": "A", "extra": "B", "long": "C", "short": "D", "run": "E",
+              "long_user": None, "short_user": None, "result": "F", "check": "E",
+              "check_on": {"START": "CHECK", "RUNNING": "CHECKING"}},  # F = short check (no long-check column yet)
     "epic": {"tab": "Epic-Mythology", "last": "J", "topic": "B", "extra": "C", "long": "D", "short": "E", "run": "F",
              "long_user": "G", "short_user": "H", "result": "I", "check": "J"},  # old layout (A ID), not used
 }
@@ -209,9 +208,9 @@ def grow(tab, rows):
 
 def selftest():
     assert updates("health", 5, {"C": "x", "E": "DONE"})[0]["range"] == "Health-Decode!C5"
-    assert updates("zumba", 5, {"C": "x", "D": "DONE"})[1]["range"] == "Zumba-Fitness!D5"
+    assert updates("zumba", 5, {"C": "x", "E": "DONE"})[1]["range"] == "Zumba-Fitness!E5"
     assert updates("dark", 3, {"D": "x"})[0]["range"] == "Dark-World!D3"
-    for ch, locked in (("health", "ABH"), ("dark", "ABH"), ("zumba", "ABF")):
+    for ch, locked in (("health", "ABH"), ("dark", "ABH"), ("zumba", "ABGH")):
         for col in locked:
             try:
                 updates(ch, 5, {col: "x"}); raise AssertionError((ch, col))
@@ -219,7 +218,7 @@ def selftest():
                 pass
     assert final_text("health", {"C": "ai long", "D": "ai short", "F": "check"}) == \
         {"long": "ai long", "short": "ai short", "edited": False}
-    assert final_text("zumba", {"C": "ai short", "E": "check"}) == {"long": "", "short": "ai short", "edited": False}
+    assert final_text("zumba", {"C": "ai long", "D": "ai short", "F": "check"}) == {"long": "ai long", "short": "ai short", "edited": False}
     a = {"id": "S1", "long": "ఈ వీడియోలో మనం అసలు సైన్స్ తెలుసుకుందాం ok", "short": ""}
     b = {"id": "S2", "long": "మరి ఈ వీడియోలో మనం అసలు సైన్స్ తెలుసుకుందాం", "short": ""}
     assert "ఈ వీడియోలో మనం అసలు" in overlap(a, [b])["S2"]
@@ -263,12 +262,8 @@ def main(a):
             u for r in rows_ for u in updates(ch, r, {c[kind]: cval(ch, state) if kind == "check" else state})]}).execute()
     if cmd == "write":
         row, files = int(a[2]), [Path(f).read_text(encoding="utf-8").strip() for f in a[3:]]
-        if c["long"]:
-            assert len(files) == 2, "health needs <long.txt> <short.txt>"
-            cells = {c["long"]: files[0], c["short"]: files[1]}
-        else:
-            assert len(files) == 1, "zumba is short only: <short.txt>"
-            cells = {c["short"]: files[0]}
+        assert len(files) == 2, "needs <long.txt> <short.txt>"
+        cells = {c["long"]: files[0], c["short"]: files[1]}
         return put(ch, row, {**cells, c["run"]: "DONE"})
     if cmd == "texts":
         return print(json.dumps([{"row": r["row"], "id": row_id(ch, r), "topic": plain_topic(ch, r), **final_text(ch, r)}

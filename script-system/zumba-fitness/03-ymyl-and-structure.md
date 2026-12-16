@@ -31,7 +31,7 @@ Only for Zumba Fitness. Other channels never use these files.
 
 ప్రతి `TOPIC` ఇచ్చినప్పుడు కింది రెండు స్క్రిప్ట్స్ జనరేట్ చేయాలి:
 
-1. **Deliverable A — Main Fitness Science Explainer Script (Average 5 Minutes | Flexible: 2 to 7 Minutes):**
+1. **Deliverable A — Main Fitness Science Explainer Script (user 2026-12-16: ALWAYS under 4 minutes, about 300-450 words; the older 2-7 min range is replaced):**
    - టాపిక్‌ను రెండు వీడియోలుగా విడగొట్టకుండా, ఒకే పూర్తి వీడియోలో మొదటి కదలిక నుండి మనకు తెలిసే మార్పుల సైన్స్ వరకు మొత్తం గొలుసును కవర్ చేయాలి.
    - **Flexible Length Rule:** టాపిక్ పరిధిని బట్టి వీడియో నిడివి **2 నిమిషాల నుండి 7 నిమిషాల** మధ్యలో సహజంగా ఉండాలి (సగటున 5 నిమిషాలు — సుమారు 550 నుండి 750 పదాలు). చిన్న టాపిక్‌ను బలవంతంగా 5 నిమిషాలకు సాగదీయకూడదు; లోతైన టాపిక్ అయితే 6–7 నిమిషాల వరకు వివరంగా రాయాలి.
 

@@ -1,6 +1,6 @@
 # Zumba Fitness - Channel DNA (on top of the Common DNA)
 **ముందు `script-system/surya/surya_dna.md` (Common DNA, Module 1-2) చదవాలి** (single DNA, user 2026-12-10). ఈ file లో Zumba Fitness కి మాత్రమే ఉండే rules; Common DNA తో తేడా వస్తే ఈ file గెలుస్తుంది. Common DNA లోని Module S (Surya standalone) ఈ channel వాడదు.
-Narrator opinion / verdict ఈ channel లో ఎప్పుడూ వద్దు. Zumba = Short మాత్రమే.
+Narrator opinion / verdict ఈ channel లో ఎప్పుడూ వద్దు. Zumba = LONG (4 నిమిషాల లోపు, సుమారు 300-450 పదాలు; user 2026-12-16) + Short.
 
 ## SYSTEM EXECUTION DIRECTIVE
 - ఈ folder (`script-system/zumba-fitness/`) లోని ఆరు files + Common DNA లో ఉన్న ప్రతి నిబంధన కచ్చితమైన rule.

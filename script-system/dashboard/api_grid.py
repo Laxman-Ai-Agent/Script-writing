@@ -8,7 +8,7 @@ COLS = [chr(c) for c in range(ord("A"), ord("Z") + 1)]
 
 
 def _conf(ch):
-    if ch not in ("health", "dark", "zumba"):
+    if ch not in ("health", "dark", "zumba", "names", "deep"):
         raise Bad(f"unknown channel {ch!r}")
     return sheet.CHANNELS[ch]
 

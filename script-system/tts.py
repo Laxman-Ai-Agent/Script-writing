@@ -2,6 +2,7 @@
 
 Usage: python -X utf8 script-system/tts.py <script folder | 16x9 | 9x16 | 11labs folder | part.txt> [--test] [--force]
   a script folder = both 11labs folders; parts that already have an .mp3 are skipped unless --force
+  --key=<file in credentials/> = use that key file instead of the channel's (e.g. --key=elevenlabs-zumba.key)
   --test = only the first 120 characters of the first part (cheap key/voice check), saved as <name>_test.mp3
   The user merges the parts and puts the merged mp3 in 16x9 / 9x16 (not in 11labs).
 Voice: per channel in VOICES (Dark World set; other channels refuse until given a voice).
@@ -68,6 +69,7 @@ def main():
     files = targets(src0)
     if not files:
         sys.exit("no part .txt files found (run parts.py first)")
+    keyfile = next((a[6:] for a in sys.argv if a.startswith("--key=")), keyfile)  # other account's key, same voice
     key = (HERE / "credentials" / keyfile).read_text().strip()
     for src in files:
         out = src.with_suffix(".mp3")

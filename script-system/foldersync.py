@@ -1,6 +1,6 @@
 """Sheet = final data (user, 2026-12-12): makes every script folder equal to its sheet row.
 
-  python -X utf8 script-system/foldersync.py [health|zumba|dark] [--dry] [--force]   (no channel = all three)
+  python -X utf8 script-system/foldersync.py [health|zumba|dark|names|deep] [--dry] [--force]   (no channel = all)
   --force = the sheet wins on conflicts too (hand-edited file overwritten, local text deleted where the sheet cell
             is empty); the old file is always backed up first. One-off use after the user decided; watcher never forces.
   watcher.py runs it every poll, so a change in the Google Sheet reaches the folder within about a minute.
@@ -28,7 +28,7 @@ STATE = HERE / "dashboard" / "backups" / "foldersync_state.json"
 BAK = HERE / "dashboard" / "backups" / "foldersync"
 BAD = re.compile(r'[<>:"/\\|?*‌‍​\x00-\x1f]')
 MAX_TITLE = 150
-RENAME = {"dark", "health", "zumba"}
+RENAME = {"dark", "health", "zumba", "names", "deep"}
 
 
 def norm(t):
@@ -144,7 +144,7 @@ def sync_channel(ch, state, dry=False, force=False):
     return out
 
 
-def run(channels=("health", "zumba", "dark"), dry=False, force=False):
+def run(channels=("health", "zumba", "dark", "names", "deep"), dry=False, force=False):
     state = json.loads(STATE.read_text(encoding="utf-8")) if STATE.exists() else {}
     res = {ch: sync_channel(ch, state, dry, force) for ch in channels}
     if not dry:
@@ -169,6 +169,6 @@ if __name__ == "__main__":
     if a[:1] == ["selftest"]:
         selftest()
     else:
-        chs = tuple(x for x in a if x in sheet.FOLDERS) or ("health", "zumba", "dark")
+        chs = tuple(x for x in a if x in sheet.FOLDERS) or ("health", "zumba", "dark", "names", "deep")
         for ch, o in run(chs, "--dry" in a, "--force" in a).items():
             print(f"[{ch}]", {k: (v if k != "orphan" else v) for k, v in o.items() if v} or "in sync")

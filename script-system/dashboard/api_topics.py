@@ -38,7 +38,7 @@ def list_topics(q):
 
 
 def add_topic(b):
-    if b["ch"] not in ("health", "dark", "zumba"):
+    if b["ch"] not in ("health", "dark", "zumba", "names", "deep"):
         raise Bad("unknown channel")
     with LOCK:
         _ensure_tab()
@@ -66,7 +66,7 @@ def delete_topic(b):
 def generate(b):
     """Topic -> new channel-tab row (topic cell NNN_<topic> with the next serial, RUN=START). Marks the topic row Sent with that ID."""
     ch = b["ch"]
-    c = sheet.CHANNELS.get(ch) if ch in ("health", "dark", "zumba") else None
+    c = sheet.CHANNELS.get(ch) if ch in ("health", "dark", "zumba", "names", "deep") else None
     if not c:
         raise Bad("unknown channel")
     with LOCK:

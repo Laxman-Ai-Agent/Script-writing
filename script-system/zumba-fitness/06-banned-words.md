@@ -1,10 +1,11 @@
 # Zumba Fitness - Banned Words List — only medical-safety / platform-risk / monetization words are banned (user, 2026-12-12)
 Only for Zumba Fitness. Section 1: the left word NEVER appears. AI routine words are NOT banned (people use them in daily life): see Section 2.
-2026-12-12: the user removed every textbook / hype / bookish-swap / glossary (body parts, diseases, tests, food, symptoms) / studies-say-verb ban. New banned words the user gives later go into Section 1 only if they are a medical-advice or platform-policy risk.
+2026-12-12: the user removed every textbook / hype / bookish-swap / glossary (body parts, diseases, tests, food, symptoms) / studies-say-verb ban. New banned words the user gives later go into Section 1 (medical-advice / platform-policy risk, or a word the user says sounds artificial).
 Calm-tone rule (Module 2 / Module 3) still wins.
 
 ## 1. Medical-advice / platform-risk words (NEVER USE)
 - **Medical doubts CTA (NEVER USE — host educator, doctor కాదు; user 2026-12-02):** `డౌట్`, `సందేహా`, `మీ ప్రశ్నలు`, `ఆరోగ్య ప్రశ్న`.
+- **కృత్రిమంగా వినిపించే పదం (NEVER USE — user, 2026-12-17):** `లెక్క` (ఏ రూపంలోనూ వద్దు: `వర్కౌట్ లెక్క`, `ఇలాంటి లెక్కల కోసం`). Comment CTA ఇలా రాయాలి: "ఇంకే వర్కౌట్ గురించి తెలుసుకోవాలనుకుంటున్నారో కామెంట్ లో ఆ పేరు రాయండి".
 - **Old CTA lines (NEVER USE):** `Related Video`, `Subscribe`, `subscribe చేసుకోండి`, `Bell icon`, `DM`.
 
 ## 2. AI routine words & sentences — NOT banned (user, 2026-12-12): అవసరానికి తగ్గట్టు మాత్రమే, ఎక్కువ వాడకూడదు

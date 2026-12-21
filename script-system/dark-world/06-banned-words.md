@@ -4,6 +4,8 @@ Only for The Dark World. Section 1: the left word NEVER appears; use a word from
 Calm-tone & monetization rules (Module 3) win over any replacement here, so fear/gore options were left out.
 
 ## 1. YouTube Monetization (Yellow Dollar) danger words - narration లో, audio లో ఎప్పుడూ వద్దు
+- **కృత్రిమంగా వినిపించే పదం (NEVER USE — user, 2026-12-17):** `లెక్క` (ఏ రూపంలోనూ వద్దు: `వర్కౌట్ లెక్క`, `వారం లెక్క`, `లెక్కగట్టిన`, `ఇలాంటి లెక్కల కోసం`). బదులుగా: `నంబర్లు`, `సంఖ్య`, `మొత్తం`, `బ్యాలెన్స్`, `ప్రకారం`, `విషయం`.
+- **Robot లా వినిపించే CTA (NEVER USE — user, 2026-12-20):** `టెక్ నిజాల`. బదులుగా: `ఇలాంటివి ఇంకా తెలుసుకోవాలంటే`, లేదా topic కి కలిసే మాట్లాడే మాట (04 Ending).
 - హత్య / చంపేయడం / Murder / Kill → ప్రాణాలు తీయడం / కథ ముగించడం / లేకుండా చేయడం
 - ఆత్మహత్య / Suicide → ప్రాణాలు తీసుకోవడం / తనువు చాలించడం / ఆఖరి నిర్ణయం తీసుకోవడం
 - అత్యాచారం / రేప్ / Rape / Sexual Assault → అఘాయిత్యం / వేధింపులు / తప్పుగా ప్రవర్తించడం

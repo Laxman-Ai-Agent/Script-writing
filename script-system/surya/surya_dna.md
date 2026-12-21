@@ -77,6 +77,7 @@ Sources: `surya_prakash.txt` (8 Arun Surya Teja explainers, 2026-12-05), `update
 ### 1.6 Repetition Limits (template లా వినిపించకుండా)
 - **Limit వాక్యాలకు, పదాలకు కాదు (user, 2026-12-10):** ఒక పదం content కి సరిపోతే ఎన్ని సార్లైనా రావచ్చు; common పదాలు (`కానీ`, `అంటే`, `అయితే`, `కూడా`, topic పేరు) లెక్కపెట్టి తగ్గించకూడదు, బలవంతంగా synonym తేకూడదు. మళ్ళీ రాకూడనిది ఒకే వాక్యం / ఒకే template frame మాత్రమే. Content కి ఏ పదం సరిపోతే అదే.
 - ఒకే connector phrase / device (పూర్తి frame, ఉదా `ఇక్కడ ఇంకొక ఇంట్రెస్టింగ్ విషయం ఏంటంటే`): LONG లో గరిష్టం 3 (దూరం దూరంగా), Short లో 1; వరుస paragraphs లో ఒకే opener వద్దు. ఒక్క పదం connectors కి limit లేదు.
+- **Signature phrases - gap తో (user, 2026-12-21; అన్ని channels):** `ముందుగా మీకు ...`, `ఇప్పుడు మీకు ఒక డౌట్ రావచ్చు ...`, `ఒకప్పుడు ... ఇప్పుడు ...` వీటిని ఎక్కువగా వాడొద్దు. వాడొచ్చు, కానీ ఒక script లో వాడాక ఆ channel లో తర్వాతి 3 scripts లో వాడొద్దు (channel `05` log చూసి). ఒకే script లో ఒక్కో phrase గరిష్టం 1.
 - **Rule of Three:** `X లేదు, Y లేదు, Z లేదు` script కి గరిష్టం 1.
 - వరుస scripts లో hook రకం, పోలిక, confirm line, recap wording, summary opener, CTA wording మారాలి (channel `05` log చూసి).
 - Generic AI phrases, limited frames: channel `06` Part A1.
@@ -95,7 +96,8 @@ Sources: `surya_prakash.txt` (8 Arun Surya Teja explainers, 2026-12-05), `update
 2. **Question + punch + summary (2026-12-10, user #007 edit):** viewer ప్రశ్న (`మరి ... నా?`) → punch జవాబు (`కాదు!`) → summary opener + ఒక వాక్యంలో సారాంశం. Openers rotate: `సింపుల్‌గా చెప్పాలంటే...`, `అంటే...`, `మొత్తానికి...`, `చివరికి లెక్క ఇదే...`, `ఇదే అసలు కథ...`, `సో...`.
 3. Content close line (కావాలంటే): hook image కి callback punch ("... ఆ ఇసుక ఒక్క రహస్యాన్ని కూడా బయట పెట్టలేదు.") లేదా channel అనుమతించే practical line.
 4. Channel line (Doctor line / opinion / lesson) + CTA: channel file + `03` / `04` మాత్రమే.
-5. **CTA పూర్తి verb తో (user correction.txt, 2026-12-11):** `... ఫాలో!` ❌ → `... ఫాలో అవ్వండి!`; `మీ జవాబు కామెంట్ లో...` ❌ → `మీ జవాబు కామెంట్ లో రాయండి...`. Open ప్రశ్నకి `మీ ఎంపిక` కాదు `మీ అభిప్రాయం`. ప్రశ్న, CTA మధ్య `...` pause.
+5. **(Dark World కి ఇది వర్తించదు: `dark-world/03` 5.0c లో A/B/C/D CTA rotation, user 2026-12-21.)** **మధ్యలో subscribe CTA (user, 2026-12-17; LONG scripts, అప్పుడప్పుడు - ప్రతి script లో కాదు):** script మధ్యలో, ఆ క్షణంలో చెప్తున్న content కి సహజంగా కలిపి ఒక చిన్న subscribe line ("ఇలాంటి విషయాలు ఇంకా తెలుసుకోవాలంటే ఛానల్ ని సబ్స్క్రైబ్ చేయండి..." భావం, wording ప్రతిసారీ మార్చాలి). **మధ్యలో పెడితే చివర్లో subscribe మళ్ళీ వద్దు** - చివర్లో కేవలం comment అడిగే simple line తో ముగించాలి.
+6. **CTA పూర్తి verb తో (user correction.txt, 2026-12-11):** `... ఫాలో!` ❌ → `... ఫాలో అవ్వండి!`; `మీ జవాబు కామెంట్ లో...` ❌ → `మీ జవాబు కామెంట్ లో రాయండి...`. Open ప్రశ్నకి `మీ ఎంపిక` కాదు `మీ అభిప్రాయం`. ప్రశ్న, CTA మధ్య `...` pause.
 
 ---
 

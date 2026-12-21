@@ -1,7 +1,7 @@
 """Rule checker for finished scripts. Banned words are read live from the channel's 06-banned-words.md,
 so a word added there is enforced at once (no second list to keep in sync).
 
-Usage:  python script-system/check.py <health|zumba|dark> <script.txt> [...]   exit 1 on any problem
+Usage:  python script-system/check.py <health|zumba|dark|names|deep> <script.txt> [...]   exit 1 on any problem
         (a file whose name contains "short" is checked as a Short: Dark World Short must have NO opinion)
         python script-system/check.py facts <facts.md>     health/zumba: every claim with a number needs 2 sources
         python script-system/check.py selftest
@@ -10,14 +10,18 @@ import re, sys
 from pathlib import Path
 
 RULES = Path(__file__).parent  # each channel folder sits next to this file
-FOLDER = {"health": "health-decode", "zumba": "zumba-fitness", "dark": "dark-world"}
+FOLDER = {"health": "health-decode", "zumba": "zumba-fitness", "dark": "dark-world", "names": "behind-the-names", "deep": "deep-think"}
 WHO = r"డబ్ల్యూ\. హెచ్\. ఓ\.|ఐ\. సి\. ఎం\. ఆర్\.|సి\. డి\. సి\.|ఎన్\. ఐ\. హెచ్\."  # 04 Module 7: initialisms = Telugu letters + ". "
 CITE = {"health": WHO, "zumba": WHO + r"|ఏ\. సి\. ఎస్\. ఎం\."}
 NO_OPINION = r"నాకు అనిపి|నా దృష్టిలో|నా అభిప్రాయం|నా ఊహ|నా ఉద్దేశంలో"  # health + zumba: narrator opinion never (user, 2026-12-12)
-OPINION = {"dark": r"నాకు అనిపి|నా దృష్టిలో|నా అభిప్రాయం|నా ఊహ"}  # long: own opinion mandatory (2026-12-07); short: none (2026-12-11)
+OPINION = {"dark": r"నాకు అనిపి|నా దృష్టిలో|నా అభిప్రాయం|నా ఊహ",  # long: own opinion mandatory (2026-12-07); short: none (2026-12-11)
+           "names": r"(?i)\b(I think|I believe|I feel|in my view|in my opinion|to me,|for me,|my take)"}
+OPINION["deep"] = OPINION["names"]
+ENGLISH = {"names", "deep"}  # Deep Think too (2026-12-21)  # Behind The Names narration is English (user 2026-12-21): Telugu-script checks skipped
 MAX_WORDS = 22       # one sentence = one TTS breath; existing scripts: p99 = 20 words (2026-12-06)
 WORDS_PER_MIN = 150  # estimate; recalibrate from a real recording
 SHORT_WORDS = (150, 250)  # user 2026-12-12: every NEW Short (04 Module 6); existing Shorts left as they are
+LONG_WORDS = {"names": (450, 1200)}  # Behind The Names long = 3-8 minutes at ~150 words/min (user 2026-12-21)
 
 
 def sentences(text):
@@ -30,6 +34,7 @@ def banned(ch):
     for line in (RULES / FOLDER[ch] / "06-banned-words.md").read_text(encoding="utf-8").splitlines():
         if not line.startswith("- ") and not line.startswith("  `"):
             continue
+        line = line.split("బదులుగా")[0]  # words after it are the replacements, not bans
         if "Limited Frames" in line:
             limited.update(t.strip(". ") for t in re.findall(r"`([^`]+)`", line))
             continue
@@ -48,7 +53,7 @@ def banned(ch):
 def check(ch, text, short=False):
     hard, limited = banned(ch)
     bad = []
-    if re.search(r"\d", text):
+    if ch not in ENGLISH and re.search(r"\d", text):
         bad.append("digits: " + ", ".join(sorted(set(re.findall(r"\S*\d\S*", text)))[:6]))
     for t in sorted(hard):
         if t.isascii():
@@ -59,8 +64,11 @@ def check(ch, text, short=False):
             hit = t in text
         if hit:
             bad.append(f"banned: {t}")
-    bad += [f"limited x{text.count(t.strip('.'))}: {t}" for t in limited if text.count(t.strip(".")) > 1]
-    latin = re.findall(r"[A-Za-z][A-Za-z-]*", text)  # 04 Module 7 (2026-12-11): every English word in Telugu script
+    low = text.lower() if ch in ENGLISH else text  # English: "Picture this" = "picture this"
+    bad += [f"limited x{low.count(t.strip('.'))}: {t}" for t in limited if low.count(t.strip(".")) > 1]
+    if ch in ENGLISH and re.search(r"[₹$%—]|[ఀ-౿]", text):  # 04 Module 7: symbols + em dash confuse the voice
+        bad.append("symbol / em dash / Telugu letters (write it as spoken English)")
+    latin = [] if ch in ENGLISH else re.findall(r"[A-Za-z][A-Za-z-]*", text)  # 04 Module 7 (2026-12-11): every English word in Telugu script
     if latin:
         bad.append("English letters (write in Telugu script): " + ", ".join(sorted(set(latin))[:6]))
     if re.search(r"[ఀ-౿]\.?-[ఀ-౿]", text):
@@ -71,6 +79,8 @@ def check(ch, text, short=False):
         bad.append("no voice citation")
     if short and not SHORT_WORDS[0] <= len(text.split()) <= SHORT_WORDS[1]:
         bad.append(f"Short length {len(text.split())} words (must be {SHORT_WORDS[0]}-{SHORT_WORDS[1]})")
+    if ch in LONG_WORDS and not short and not LONG_WORDS[ch][0] <= len(text.split()) <= LONG_WORDS[ch][1]:
+        bad.append(f"long length {len(text.split())} words (must be {LONG_WORDS[ch][0]}-{LONG_WORDS[ch][1]} = 3-8 min)")
     if ch in OPINION and short and re.search(OPINION[ch], text):
         bad.append("opinion in Short (01 §1.2: Shorts have no opinion)")
     elif ch in OPINION and not short and not re.search(OPINION[ch], text):
@@ -101,7 +111,12 @@ def facts(text):
 def selftest():
     for ch in FOLDER:
         hard, _ = banned(ch)
-        assert len(hard) >= (30 if ch == "dark" else 4), (ch, len(hard))
+        assert len(hard) >= (30 if ch in ("dark", "names", "deep") else 4), (ch, len(hard))
+    assert any("long length" in b for b in check("names", "In 1999 he was told no. I think that made him."))
+    assert not check("names", " ".join(["He tried hard.", "She waited there.", "They left early."] * 67) + " I think that made him.")
+    assert any("opinion" in b for b in check("names", "He was told no.")) and any("opinion" in b for b in check("names", "To me, he won.", short=True))
+    assert any("murder" in b for b in check("names", "It was a murder. I think so.")) and any("limited" in b for b in check("names", "A tapestry. Tapestry. I think so."))
+    assert any("symbol" in b for b in check("names", "He paid $5 — I think."))
     assert any("banned" in b for b in check("health", "మీ డౌట్ కామెంట్ చేయండి. డబ్ల్యూ. హెచ్. ఓ.")), "06 word not enforced"
     assert check("health", "Cells లో 37 W-H-O") and not check("health", "సెల్స్ లో డబ్ల్యూ. హెచ్. ఓ. ప్రకారం ముప్పై ఏడు.")
     assert any("hyphen" in b for b in check("dark", "నా దృష్టిలో డబ్ల్యూ-హెచ్-ఓ నిజం."))

@@ -25,10 +25,11 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 LOG = HERE / "watcher.log"
 LOCK = HERE / "watcher.lock"
-POLL_SECONDS = 15 * 60  # user 2026-12-12: check (and sync folders) every 15 minutes, not every minute
+POLL_SECONDS = 60  # user 2026-12-21: RUN / CHECK = START must start within a minute (sheet read only, no tokens)
+SYNC_SECONDS = 15 * 60  # folder sync stays every 15 minutes (user 2026-12-12)
 LIMIT_WAIT = 20 * 60  # after a usage-limit stop, wait before trying again
 RUN_TIMEOUT_MIN = 180  # 2026-12-07: 56 Dark rows in one run need more than 90
-CHANNELS = ("health", "zumba", "dark")
+CHANNELS = ("health", "zumba", "dark", "names", "deep")
 BATCH = 5  # rows per session, run + check + fix (user, 2026-12-07 / 12-08); the rest go at the next poll
 ALLOWED = ["Read", "Glob", "Grep", "WebSearch", "WebFetch", "Skill", "Agent",
            "Edit(script-system/*/scripts/**)", "Edit(**/05-past-scripts-log.md)",  # Edit rules also cover the Write tool
@@ -172,9 +173,12 @@ def loop():
     LOCK.write_text(str(os.getpid()))
     log("watcher started")
     try:
+        synced = 0
         while True:
             limit = once() == "LIMIT"
-            sync_folders()
+            if time.time() - synced >= SYNC_SECONDS:
+                sync_folders()
+                synced = time.time()
             time.sleep(LIMIT_WAIT if limit else POLL_SECONDS)
     finally:
         LOCK.unlink(missing_ok=True)

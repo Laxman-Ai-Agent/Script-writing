@@ -92,3 +92,13 @@ Only for Health Decode. Zumba Fitness and The Dark World never use these files.
 - **Hook Style Used:** Misconception (నీళ్ళు, Salts తగ్గడమే కారణం అనుకుంటాం; పరిశోధనల్లో వేరే చోట) + అర్ధరాత్రి మెలకువ scene + నరం పట్టేసింది local detail + Authority "అమెరికా ప్రభుత్వ ఆరోగ్య సంస్థ N-I-H నడిపే వైద్య పుస్తకాల లెక్క ప్రకారం, యాభై దాటిన వాళ్ళలో నలభై శాతం" + పది మందిలో నలుగురు + 3 ప్రశ్నలు (రాత్రే ఎందుకు, సాగదీస్తే ఎందుకు వదులుతుంది, ఎవరిలో ఎక్కువ) + close "కండరాన్ని నడిపించే నరాల దగ్గరే ఈ ప్రశ్నలన్నిటికీ జవాబు ఉంది"; flow = కండరం ముడుచుకోవడం/వదలడం + Motor neuron frame -> E-M-G వేగమైన Signals -> Muscle spindle vs Golgi tendon organ (అలసిన కండరం) -> "మరి ఇది ఎక్కువగా రాత్రే ఎందుకు?" పాదం కిందికి వాలడం -> పగటి కారణాలు (ఆఫీసు కూర్చోవడం, సిమెంట్ నేల, పెళ్ళి పనులు local, ఎండాకాలం) -> viewer ప్రశ్న: నీళ్ళు/Salts వల్లే కదా (Family doctors review, open loop payoff) -> "అవేంటో చూద్దాం" ఎవరిలో ఎక్కువ (అరవై దాటినవాళ్ళు ముగ్గురిలో ఒకరు, గర్భిణీలు నలభై శాతం, Sugar నరాలు, Dialysis, PAD, Cirrhosis, మందులు) -> ఇంట్రెస్టింగ్: ఎక్కువమందిలో Idiopathic + Restless legs తేడా -> "మళ్ళీ ... విషయానికి వద్దాం" సాగదీయడం Golgi brake; Recap "అర్ధరాత్రి ఆ ఒక్క క్షణంలో జరిగేదాన్ని మళ్ళీ మొదటి నుండి కలుపుదాం"; summary opener "అంటే..."; Doctor + Hospital (పది నిమిషాలు) lines; CTA (A) "కండరాల గురించి తర్వాత ఏ ప్రశ్నకి science" + "రాత్రిపూట Body లో జరిగే మార్పుల వెనుక science"; Short: కారణం కండరం కాదు నరం, Motor neuron frame, మరి ఇది రాత్రే ఎందుకు?, పెళ్ళి పనులు local, N-I-H నలభై శాతం, CTA "రాత్రిపూట Body లో జరిగే ఇంకే మార్పు వెనుక science"
 - **Analogies Used:** ఊళ్ళో తాడు లాగే ఆట, రెండు జట్లు (Muscle spindle vs Golgi tendon organ balance)
 - **Key Cellular Chain:** Nerve signal -> muscle filaments slide, contract; signal stops -> relax; lower motor neurons; EMG: hyperactive…
+
+- **Topic:** Goosebumps — #069 (moved from Dark World, rewritten 2026-12-20), long + short
+- **Hook Style Used:** "ఒక్కసారి ఊహించుకోండి" scene (చలి గాలి, హారర్ సినిమా, ఇష్టమైన పాట) + N-I-H + 3 ప్రశ్నలు; recap "ఇప్పుడు మొత్తం కథ ఒకసారి కలిపి చూద్దాం"; CTA (A) "శరీరం చేసే ఇలాంటి పనుల్లో..."
+- **Analogies Used:** భయపడిన పిల్లి ఒళ్లు ఉబ్బడం; local detail బస్సు కిటికీ
+- **Key Cellular Chain:** Sympathetic nerve -> arrector pili -> hair stands; 2020 mouse study: same nerve + hair follicle stem cells
+
+- **Topic:** Onion Tears — #070 (moved from Dark World, rewritten 2026-12-20), long + short
+- **Hook Style Used:** Contrast (ఉల్లిపాయ కళ్లను ముట్టుకోదు) + పండగ బిర్యానీ local detail + N-I-H PubMed; recap "ఇప్పుడు మొత్తం కథ ఒకసారి కలిపి చూద్దాం"; CTA (B) "మనం రోజూ చూసే విషయాల వెనుక..."
+- **Analogies Used:** ప్రకృతి ఇచ్చిన ఆయుధం
+- **Key Cellular Chain:** Cell cut -> enzymes + sulphur compounds -> syn-propanethial-S-oxide gas -> cornea nerves -> reflex tears

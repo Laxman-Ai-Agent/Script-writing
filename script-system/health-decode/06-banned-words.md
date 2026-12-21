@@ -4,6 +4,7 @@ Only for Health Decode. Section 1: the left word NEVER appears. AI routine words
 Calm-tone rule (Module 2 / Module 3) still wins.
 
 ## 1. Medical-advice / platform-risk words (NEVER USE)
+- **కృత్రిమంగా వినిపించే పదం (NEVER USE — user, 2026-12-17):** `లెక్క` (ఏ రూపంలోనూ వద్దు: `వర్కౌట్ లెక్క`, `వారం లెక్క`, `లెక్కగట్టిన`, `ఇలాంటి లెక్కల కోసం`). బదులుగా: `నంబర్లు`, `సంఖ్య`, `మొత్తం`, `బ్యాలెన్స్`, `ప్రకారం`, `విషయం`.
 - **Medical doubts CTA (NEVER USE — host educator, doctor కాదు; user 2026-12-02):** `డౌట్`, `సందేహా`, `మీ ప్రశ్నలు`, `ఆరోగ్య ప్రశ్న`.
 
 ## 2. AI routine words & sentences — NOT banned (user, 2026-12-12): అవసరానికి తగ్గట్టు మాత్రమే, ఎక్కువ వాడకూడదు

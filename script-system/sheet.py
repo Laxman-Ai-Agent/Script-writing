@@ -1,7 +1,7 @@
 """Google Sheet connector for the channel tabs (one spreadsheet, one tab per channel).
 
 No ID column (user, 2026-12-12): column A "Topic" = the script folder name `NNN_<title>` (NNN = serial number, 3 digits).
-health + dark (tabs "Health-Decode", "Dark-World"): A Topic | B Extra | C LONG | D SHORT | E RUN | F LONG CHECK | G SHORT CHECK
+health + dark + names + deep (tabs "Health-Decode", "Dark-World", "Behind-The-Name", "Deep-Think"): A Topic | B Extra | C LONG | D SHORT | E RUN | F LONG CHECK | G SHORT CHECK
           E is RUN and CHECK in one dropdown: START = generate, CHECK = monetization check (CHECKING while it runs),
           F / G = long / short issues (old line -> new line); the user edits C / D by hand (no *-UPDATED columns, no FIX)
 zumba   (tab "Zumba-Fitness", long column added 2026-12-16): A Topic | B Extra | C LONG | D SHORT | E RUN (+ CHECK) | F SHORT CHECK | G UPLOAD, H SCHEDULES (user)
@@ -9,7 +9,7 @@ zumba   (tab "Zumba-Fitness", long column added 2026-12-16): A Topic | B Extra |
 The script only writes the AI columns (long/short), RUN, TEMPLATES CHECK and CHECK.
 User columns (*-UPDATED) are never written. Status values: START / RUNNING / DONE / ERROR.
 
-Usage:  python sheet.py <health|dark|zumba> <command> ...
+Usage:  python sheet.py <health|dark|names|deep|zumba> <command> ...
   pending                                 rows with RUN=START/RUNNING or CHECK=START (JSON)
   status <row[,row...]> run|check RUNNING|DONE|ERROR   (several rows = one sheet write)
   title <row> <title>                     set column A to NNN_<title> (number kept, or the next free one for a new row)
@@ -41,13 +41,19 @@ CHANNELS = {
     "dark": {"tab": "Dark-World", "last": "G", "topic": "A", "extra": "B", "long": "C", "short": "D", "run": "E",
              "long_user": None, "short_user": None, "result": "F", "result_short": "G", "check": "E",
              "check_on": {"START": "CHECK", "RUNNING": "CHECKING"}},
+    "names": {"tab": "Behind-The-Name", "last": "G", "topic": "A", "extra": "B", "long": "C", "short": "D", "run": "E",
+              "long_user": None, "short_user": None, "result": "F", "result_short": "G", "check": "E",
+              "check_on": {"START": "CHECK", "RUNNING": "CHECKING"}},  # Behind The Names (2026-12-21): same layout as Dark-World
+    "deep": {"tab": "Deep-Think", "last": "G", "topic": "A", "extra": "B", "long": "C", "short": "D", "run": "E",
+             "long_user": None, "short_user": None, "result": "F", "result_short": "G", "check": "E",
+             "check_on": {"START": "CHECK", "RUNNING": "CHECKING"}},  # Deep Think (2026-12-21, English): same layout
     "zumba": {"tab": "Zumba-Fitness", "last": "F", "topic": "A", "extra": "B", "long": "C", "short": "D", "run": "E",
               "long_user": None, "short_user": None, "result": "F", "check": "E",
               "check_on": {"START": "CHECK", "RUNNING": "CHECKING"}},  # F = short check (no long-check column yet)
     "epic": {"tab": "Epic-Mythology", "last": "J", "topic": "B", "extra": "C", "long": "D", "short": "E", "run": "F",
              "long_user": "G", "short_user": "H", "result": "I", "check": "J"},  # old layout (A ID), not used
 }
-FOLDERS = {"health": "health-decode", "dark": "dark-world", "zumba": "zumba-fitness", "epic": "epic-mythology"}
+FOLDERS = {"health": "health-decode", "dark": "dark-world", "names": "behind-the-names", "deep": "deep-think", "zumba": "zumba-fitness", "epic": "epic-mythology"}
 FILES = {"long": "16x9/script.txt", "short": "9x16/short.txt"}  # nothing but facts.md sits in the script folder itself (user 2026-12-12)
 STATES = {"START", "RUNNING", "DONE", "ERROR", "FIX", "FIX ALL"}
 

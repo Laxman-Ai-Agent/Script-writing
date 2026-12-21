@@ -12,7 +12,7 @@ sheet.api = functools.cache(sheet.api)
 BACKUPS = Path(__file__).parent / "backups"
 KEEP = 50  # backups kept per tab
 LOCK = threading.Lock()  # ponytail: one global write lock, fine for a single-user localhost dashboard
-CHANNELS = {"health": "Health Decode", "dark": "The Dark World", "zumba": "Zumba Fitness"}
+CHANNELS = {"health": "Health Decode", "dark": "The Dark World", "zumba": "Zumba Fitness", "names": "Behind The Names", "deep": "Deep Think"}
 
 
 class Bad(Exception):

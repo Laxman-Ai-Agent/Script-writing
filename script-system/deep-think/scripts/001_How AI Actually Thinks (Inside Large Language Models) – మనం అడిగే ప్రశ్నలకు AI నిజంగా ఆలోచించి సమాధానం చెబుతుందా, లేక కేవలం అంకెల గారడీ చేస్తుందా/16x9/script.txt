@@ -1,0 +1,35 @@
+Ask a chatbot why the sky is blue, and a neat answer shows up in seconds. It reads like someone sat down and thought it through. Under the hood, though, the model is doing one job over and over... guessing the next piece of text. That's exactly how OpenAI described the training of its GPT-3 model in a 2020 research paper. So if it's only guessing, how does it write code, solve maths and explain jokes? Is anything like thinking going on in there? Or is it all just clever number tricks? Let's open it up and look.
+
+First, you need to know what a large language model actually is. A large language model is a computer program trained on a huge pile of text to predict what comes next. The large part is about size. GPT-3, for example, had about one hundred seventy-five billion parameters. A parameter is one adjustable number inside the model, a bit like a tiny volume knob.
+
+The model doesn't even read words the way you do. It reads tokens. A token is a small chunk of text, sometimes a whole word, sometimes only part of one. OpenAI says one token is roughly three quarters of an English word. So the question you typed turns into a row of numbers before the model sees anything at all.
+
+Then comes training. The model is shown a piece of text with the next token hidden, and it makes a guess. When the guess is wrong, all those billions of knobs get nudged a tiny bit toward the right answer. Now repeat that... billions and billions of times, across books, websites and code. Nobody writes the rules of grammar into it. The patterns slowly settle into those numbers on their own.
+
+The design that made this work arrived in 2017. A team at Google published a paper called Attention Is All You Need. It introduced the transformer, the engine inside almost every chatbot today. Its key trick is attention. Attention lets every word in a sentence look at every other word and decide which ones matter right now. Take this sentence. The trophy didn't fit in the suitcase because it was too big. To know what it means there, the model has to link it back to the trophy. Attention is how it makes that link.
+
+If you enjoy seeing how this stuff really works on the inside, subscribe... there's a lot more of it coming on Deep Think.
+
+Now you might be wondering, if it only predicts the next word, isn't that just the autocomplete on your phone? Fair question. The goal is the same, but the scale changes what grows inside. To guess the next word in a physics question well, it helps to have picked up some physics along the way.
+
+For years, though, nobody could really see inside. The numbers were all there, but they were unreadable. In 2025, the AI company Anthropic published research that traced what its model, Claude, was doing step by step. They found three surprises.
+
+Surprise number one was planning. They asked Claude to write a rhyming poem. Before writing the second line, the model had already picked the word it wanted to rhyme with. Then it built the line to land on that word. So it wasn't only looking one word ahead.
+
+The second surprise was reasoning in steps. Asked for the capital of the state where Dallas is, the model first worked out Texas internally. Only then did it jump to Austin. That's two hops, not one memorised fact.
+
+The third one is the strangest. When the model added two numbers, it ran two paths at once. One path made a rough estimate of the total. The other worked out the last digit exactly. But when asked how it did the sum, Claude described the method from school... carry the one. Its explanation didn't match what was happening inside.
+
+An earlier Anthropic study, from 2024, found millions of what they call features inside a model. A feature is a pattern of activity tied to one idea. One of them lit up for the Golden Gate Bridge. When researchers turned that feature up, the model kept bringing the bridge into almost every answer. At one point, it even said it was the bridge.
+
+This also explains the model's biggest weakness. It's built to produce likely text, so it can produce text that sounds right and is completely wrong. That's called a hallucination. The model isn't lying on purpose. Sounding sure and being correct are two different things, and training rewards the first one far more easily.
+
+So does it think? Some researchers say no. To them, it's a powerful pattern machine with no goals and no real sense of the world. Others point to studies like Anthropic's. Planning a rhyme ahead and reasoning in two hops look a lot like a kind of thinking, just not the human kind.
+
+So let's put it together. Your question becomes tokens. Attention connects them. Billions of tuned numbers pick the next token, again and again. And somewhere inside that loop, the model plans and reasons in steps nobody programmed by hand.
+
+A simple rule, repeated at a huge scale, can build something nobody designed directly.
+
+In my view, calling it just number tricks ignores what the research found. But calling it thinking like ours goes too far. I believe it's something new. It can't even describe its own maths correctly, and that tells me we still don't fully understand what we've built.
+
+So what's your take... is this real thinking, or a very good imitation of it? Tell me in the comments.

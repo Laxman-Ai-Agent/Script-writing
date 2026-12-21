@@ -1,0 +1,3 @@
+The model doesn't even read words the way you do. It reads tokens. A token is a small chunk of text, sometimes a whole word, sometimes only part of one. OpenAI says one token is roughly three quarters of an English word. So the question you typed turns into a row of numbers before the model sees anything at all.
+
+Then comes training. The model is shown a piece of text with the next token hidden, and it makes a guess. When the guess is wrong, all those billions of knobs get nudged a tiny bit toward the right answer. Now repeat that... billions and billions of times, across books, websites and code. Nobody writes the rules of grammar into it. The patterns slowly settle into those numbers on their own.

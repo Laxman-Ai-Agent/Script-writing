@@ -1,4 +1,4 @@
-"""Auto-run: every POLL_SECONDS checks all three sheet tabs for RUN=START / CHECK=START (no tokens while idle).
+"""Auto-run: every POLL_SECONDS (1 min) checks all channel tabs for RUN=START / CHECK=START (no tokens while idle).
 Channels with pending rows each get their own unattended `claude -p "/script run <ch>"`, run in parallel
 (2026-12-04, user: channels are independent folders/tabs, no need to serialize them), then back to polling.
 
@@ -9,7 +9,7 @@ Channels with pending rows each get their own unattended `claude -p "/script run
 
 Safety: --permission-mode dontAsk (anything not allow-listed is denied, never prompted). Writes only under
 each channel folder scripts/ and its 05-past-scripts-log.md; Bash only for sheet.py / check.py.
-ponytail: one run at a time (lock file), no retry of a failed row (sheet shows ERROR, set START again).
+ponytail: one watcher (lock file); each channel runs in its own thread, a busy channel never holds the others (2026-12-21); no retry of a failed row (sheet shows ERROR, set START again).
 """
 import datetime
 import json
@@ -38,7 +38,8 @@ ALLOWED = ["Read", "Glob", "Grep", "WebSearch", "WebFetch", "Skill", "Agent",
            # leading-* PowerShell rules got DENIED (log 15:56, 16:14): plain prefix forms too
            "PowerShell(python -X utf8 script-system/sheet.py:*)", "PowerShell(python -X utf8 script-system/check.py:*)",
            # wildcards: the run may write the command with cd, an absolute path or quotes (exact prefix got denied)
-           "Bash(*script-system/sheet.py*)", "Bash(*script-system/check.py*)", "Bash(cd *)"]
+           "Bash(*script-system/sheet.py*)", "Bash(*script-system/check.py*)", "Bash(cd *)",
+           "Bash(*script-system/parts.py*)", "PowerShell(*script-system/parts.py*)"]  # 11labs parts (DENIED 2026-12-21)
 NOWIN = getattr(subprocess, "CREATE_NO_WINDOW", 0)
 
 
@@ -119,29 +120,45 @@ def run_claude(ch, rows):
     return False
 
 
-def once():
+def job(ch, rows):
+    """One channel's run, in its own thread; -> True if it hit a usage limit (rows kept, retried later)."""
+    if run_claude(ch, rows):
+        log(f"[{ch}] usage limit -> rows kept, retry later")
+        return True
+    # run ended but a row it was given is still START or RUNNING (fix rows are set RUNNING first):
+    # mark ERROR, else START re-runs every minute and RUNNING stays yellow forever
+    mine = {row for row, _ in rows}
+    stuck = [x for x in busy(ch) if x["row"] in mine]
+    for x in stuck:
+        sheet(ch, "status", x["row"], "run" if x["run"] else "check", "ERROR")
+    if stuck:
+        log(f"[{ch}] still START/RUNNING after run -> set ERROR {[x['row'] for x in stuck]}")
+    return False
+
+
+POOL = ThreadPoolExecutor(max_workers=len(CHANNELS))
+RUNNING = {}  # channel -> Future of its run (user 2026-12-21: a long run of one channel must not hold the others)
+
+
+def once(wait=False):
+    """Start a run for every channel with pending rows that has no run going; -> "LIMIT" if a finished run hit one."""
+    limit = False
+    for ch, f in list(RUNNING.items()):
+        if f.done():
+            del RUNNING[ch]
+            limit |= bool(f.result())
     found = pending()
-    if found:
-        log(f"START found {found} -> running {len(found)} channel(s) in parallel")
+    found = {ch: rows for ch, rows in (found or {}).items() if ch not in RUNNING}  # same channel: after its run
+    if found and not limit:
+        log(f"START found {found} -> starting {len(found)} channel(s)")
         for ch, rows in found.items():  # RUN rows show RUNNING (yellow) at once, not only when the run reaches them
             run_rows = [row for row, kind in rows if kind == "run"]
             if run_rows:
                 sheet(ch, "status", ",".join(map(str, run_rows)), "run", "RUNNING")
-        with ThreadPoolExecutor(max_workers=len(found)) as ex:
-            limits = dict(zip(found, ex.map(run_claude, found, found.values())))
-        if any(limits.values()):  # usage limit hit: do NOT mark ERROR, loop() waits and retries later
-            log("usage limit -> rows kept, retry later")
-            return "LIMIT"
-        for ch, rows in found.items():
-            # run ended but a row it was given is still START or RUNNING (fix rows are set RUNNING first):
-            # mark ERROR, else START re-runs every minute and RUNNING stays yellow forever
-            mine = {row for row, _ in rows}
-            stuck = [x for x in busy(ch) if x["row"] in mine]
-            for x in stuck:
-                sheet(ch, "status", x["row"], "run" if x["run"] else "check", "ERROR")
-            if stuck:
-                log(f"[{ch}] still START/RUNNING after run -> set ERROR {[x['row'] for x in stuck]}")
-    return found
+            RUNNING[ch] = POOL.submit(job, ch, rows)
+    if wait:  # --once from the command line: wait for the runs
+        limit |= any(f.result() for f in RUNNING.values())
+    return "LIMIT" if limit else found
 
 
 def sync_folders(last=[None]):
@@ -190,7 +207,7 @@ def startup_file():
 
 def main(args):
     if args[:1] == ["--once"]:
-        print(once())
+        print(once(wait=True))
     elif args[:1] == ["install-startup"]:
         pyw = Path(sys.executable).with_name("pythonw.exe")
         startup_file().write_text(f'CreateObject("WScript.Shell").Run """{pyw}"" ""{HERE / "watcher.py"}""", 0\n')

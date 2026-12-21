@@ -15,4 +15,8 @@ Only for Deep Think (English narration, 2026-12-21). Other channels never use th
 ---
 
 ## PAST_SCRIPTS_LOG (Max 15 Latest Entries)
-(no scripts yet)
+- **Topic:** 001 How AI Actually Thinks (Inside Large Language Models)
+- **Opening + Flow + Intro Closing:** (b) familiar thing (ask a chatbot why the sky is blue) → next-token surprise → GPT-3 paper source → 3 questions; context (LLM, parameters, tokens) → training → transformer/attention (trophy-suitcase example) → doubt (autocomplete) → Anthropic 2025 three surprises list → 2024 features / Golden Gate → hallucination → two sides; intro close "Let's open it up and look."
+- **Scenes / Comparisons:** parameter = tiny volume knob; autocomplete on your phone; trophy didn't fit in the suitcase
+- **Opinion Line:** "In my view, calling it just number tricks ignores..." + "I believe it's something new" (can't describe its own maths)
+- **CTA + Comment Question:** A: mid subscribe "If you enjoy seeing how this stuff really works on the inside, subscribe..." + end "real thinking, or a very good imitation of it? Tell me in the comments." Short: "Drop your answer below... and follow along for more of what's really going on inside the machine."

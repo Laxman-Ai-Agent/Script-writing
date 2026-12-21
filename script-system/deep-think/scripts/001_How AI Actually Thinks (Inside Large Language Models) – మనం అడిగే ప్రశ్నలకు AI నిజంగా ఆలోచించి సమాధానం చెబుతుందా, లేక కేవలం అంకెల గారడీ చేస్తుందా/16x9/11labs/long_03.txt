@@ -1,0 +1,3 @@
+The design that made this work arrived in 2017. A team at Google published a paper called Attention Is All You Need. It introduced the transformer, the engine inside almost every chatbot today. Its key trick is attention. Attention lets every word in a sentence look at every other word and decide which ones matter right now. Take this sentence. The trophy didn't fit in the suitcase because it was too big. To know what it means there, the model has to link it back to the trophy. Attention is how it makes that link.
+
+If you enjoy seeing how this stuff really works on the inside, subscribe... there's a lot more of it coming on Deep Think.

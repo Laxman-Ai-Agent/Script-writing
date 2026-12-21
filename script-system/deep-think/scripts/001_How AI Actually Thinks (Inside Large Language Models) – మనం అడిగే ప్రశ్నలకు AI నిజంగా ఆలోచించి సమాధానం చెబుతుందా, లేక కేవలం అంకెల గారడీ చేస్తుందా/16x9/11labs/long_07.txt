@@ -1,0 +1,7 @@
+So let's put it together. Your question becomes tokens. Attention connects them. Billions of tuned numbers pick the next token, again and again. And somewhere inside that loop, the model plans and reasons in steps nobody programmed by hand.
+
+A simple rule, repeated at a huge scale, can build something nobody designed directly.
+
+In my view, calling it just number tricks ignores what the research found. But calling it thinking like ours goes too far. I believe it's something new. It can't even describe its own maths correctly, and that tells me we still don't fully understand what we've built.
+
+So what's your take... is this real thinking, or a very good imitation of it? Tell me in the comments.

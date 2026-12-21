@@ -1,0 +1,3 @@
+Even with Sega's money, the clock was ticking. Nvidia had to let go of a big part of its team. Everything now rode on one new chip, the RIVA 128. And there was no time to build test versions the normal way. So Jensen spent a big chunk of what was left on a machine that could imitate the chip in software. They tested it on that, then sent the design straight to the factory. If one thing had been wrong, there was no money for a second try.
+
+It worked. The RIVA 128 launched in 1997 and sold about a million units in four months. Nvidia was alive. In 1999, it went public with an IPO. An IPO is when a company first sells its shares to ordinary investors. That same year, it launched the GeForce 256 and called it the world's first GPU. Gamers loved it.

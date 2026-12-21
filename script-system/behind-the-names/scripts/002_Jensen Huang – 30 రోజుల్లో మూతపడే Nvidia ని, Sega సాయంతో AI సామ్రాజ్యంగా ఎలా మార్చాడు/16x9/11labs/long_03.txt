@@ -1,0 +1,5 @@
+Then, in 1993, he sat down in a Denny's booth in San Jose with two engineers, Chris Malachowsky and Curtis Priem. Their idea was simple. Video games were getting more and more detailed. Normal computer chips couldn't keep up. So someone had to build a chip made only for graphics. They started Nvidia with about forty thousand dollars.
+
+A graphics chip, which later got the name GPU, is built to do thousands of tiny math jobs at the same time. Drawing a game screen needs exactly that. A normal processor does a few big jobs, one after another. That difference will matter a lot later in this story.
+
+Their first chip, the NV1, came out in 1995. It drew 3D shapes in its own clever way. The problem? The rest of the industry, including Microsoft, picked a different way, built on triangles. So the NV1 was good at something nobody wanted. Sales were tiny. And Nvidia had a deal with Sega to build the chip for its next game console, using that same old method.

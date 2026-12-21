@@ -1,0 +1,17 @@
+# Facts - Jensen Huang / Nvidia (#002)
+
+| Claim | Source URL(s) | Confidence |
+|---|---|---|
+| Born 1963 in Tainan, Taiwan; sent to the US around age nine with his older brother; ended up at Oneida Baptist Institute, Kentucky, where he cleaned toilets | https://en.wikipedia.org/wiki/Jensen_Huang ; https://acquired.fm/episodes/jensen-huang?transcript=1 | high |
+| Worked at Denny's as a teenager (dishwasher / busboy); studied electrical engineering at Oregon State, master's at Stanford; worked at AMD and LSI Logic | https://en.wikipedia.org/wiki/Jensen_Huang | high |
+| Nvidia founded April 1993 by Huang, Chris Malachowsky and Curtis Priem, planned at a Denny's in San Jose; started with about forty thousand dollars | https://en.wikipedia.org/wiki/Nvidia ; https://acquired.fm/episodes/jensen-huang?transcript=1 | high |
+| First chip NV1 (1995) used a different 3D method (quadratic surfaces) than the triangle method the industry and Microsoft's DirectX adopted; it failed | https://www.inc.com/peter-cohan/against-a-wall-how-jensen-huang-saved-nvidia-in-the-1990s/91065579 ; https://thenextweb.com/news/nvidia-sega-1995-5-million-rescue | high |
+| Huang told Sega's president Shoichiro Irimajiri that Nvidia could not finish the console chip; Sega still invested five million dollars, which kept Nvidia alive | https://thenextweb.com/news/nvidia-sega-1995-5-million-rescue ; https://www.pcgamer.com/hardware/graphics-cards/during-nvidias-formative-years-its-ceo-reckons-it-had-a-mission-statement-for-a-company-that-has-no-chance-of-success-but-it-was-fine-because-segas-ceo-thought-jensen-was-a-young-man-he-liked/ | high |
+| Large staff reduction before RIVA 128 (exact numbers not confirmed) | https://www.pcgamer.com/hardware/graphics-cards/during-nvidias-formative-years-its-ceo-reckons-it-had-a-mission-statement-for-a-company-that-has-no-chance-of-success-but-it-was-fine-because-segas-ceo-thought-jensen-was-a-young-man-he-liked/ | medium (no exact number used) |
+| "Thirty days from going out of business" became the company's unofficial motto; Huang still repeats it (2025) | https://www.aol.com/finance/im-always-state-anxiety-says-154833753.html ; https://www.tomshardware.com/news/nvidia-wouldnt-exist-if-ceo-could-turn-the-clock-back-30-years | high |
+| RIVA 128 tested on an emulator, sent to production without usual prototypes; launched 1997, about one million units in four months | https://acquired.fm/episodes/jensen-huang?transcript=1 ; https://www.inc.com/peter-cohan/against-a-wall-how-jensen-huang-saved-nvidia-in-the-1990s/91065579 | high |
+| IPO January 1999; GeForce 256 (1999) marketed as the world's first GPU | https://en.wikipedia.org/wiki/Nvidia | high |
+| CUDA launched 2006: lets programmers use GPUs for general heavy math; years of cost, Wall Street doubts | https://en.wikipedia.org/wiki/CUDA ; https://acquired.fm/episodes/jensen-huang?transcript=1 | high |
+| 2012 AlexNet (Toronto: Krizhevsky, Sutskever, Hinton) trained on two Nvidia gaming GPUs, won ImageNet | https://en.wikipedia.org/wiki/AlexNet | high |
+| 2016 Huang hand-delivered the first DGX-1 to OpenAI in San Francisco | https://blogs.nvidia.com/blog/first-ai-supercomputer-openai/ ; https://en.wikipedia.org/wiki/Nvidia_DGX | high |
+| Market value passed one trillion dollars in 2023 and five trillion dollars in October 2025 (first company ever) | https://en.wikipedia.org/wiki/Nvidia ; https://www.reuters.com/business/nvidia-becomes-first-company-worth-5-trillion-2025-10-29/ | high |

@@ -1,0 +1,5 @@
+You know what happened next. ChatGPT arrived at the end of 2022, and every big tech company wanted Nvidia chips at once. In 2023, Nvidia's value passed one trillion dollars. In 2025, it passed five trillion.
+
+Now you might be wondering, wasn't this just luck? AI exploded, and Nvidia happened to be standing in the right spot. That's a fair point, and some analysts say exactly that. Others point out that Nvidia started building CUDA six years before AlexNet, when nobody was asking for it.
+
+And that thirty days line? Jensen still uses it. In 2025, with the company worth trillions, he said he still feels it. Thirty days from going out of business. For him, it isn't a joke. It's how he keeps the company hungry.

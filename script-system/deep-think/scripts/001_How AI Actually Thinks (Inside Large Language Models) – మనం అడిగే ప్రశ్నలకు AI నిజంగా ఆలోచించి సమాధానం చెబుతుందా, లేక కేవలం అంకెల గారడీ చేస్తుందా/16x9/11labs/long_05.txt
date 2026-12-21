@@ -1,0 +1,3 @@
+The second surprise was reasoning in steps. Asked for the capital of the state where Dallas is, the model first worked out Texas internally. Only then did it jump to Austin. That's two hops, not one memorised fact.
+
+The third one is the strangest. When the model added two numbers, it ran two paths at once. One path made a rough estimate of the total. The other worked out the last digit exactly. But when asked how it did the sum, Claude described the method from school... carry the one. Its explanation didn't match what was happening inside.

@@ -1,0 +1,5 @@
+Now you might be wondering, if it only predicts the next word, isn't that just the autocomplete on your phone? Fair question. The goal is the same, but the scale changes what grows inside. To guess the next word in a physics question well, it helps to have picked up some physics along the way.
+
+For years, though, nobody could really see inside. The numbers were all there, but they were unreadable. In 2025, the AI company Anthropic published research that traced what its model, Claude, was doing step by step. They found three surprises.
+
+Surprise number one was planning. They asked Claude to write a rhyming poem. Before writing the second line, the model had already picked the word it wanted to rhyme with. Then it built the line to land on that word. So it wasn't only looking one word ahead.

@@ -74,7 +74,7 @@ def next_id(topics):
 def busy(ch):
     """True while the watcher may be writing to this tab by row number (deleting a row then would shift its target)."""
     c = sheet.CHANNELS[ch]
-    return any(r.get(c["run"]) in ("START", "RUNNING") or r.get(c["check"]) in ("START", "RUNNING", "FIX", "FIX ALL", "CHECK", "CHECKING")
+    return any(r.get(c["run"]) in ("START", "RUNNING", "SOLVE") or r.get(c["check"]) in ("START", "RUNNING", "FIX", "FIX ALL", "CHECK", "CHECKING")
                for r in sheet.rows(ch))
 
 

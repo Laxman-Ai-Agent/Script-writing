@@ -24,7 +24,8 @@ Usage:  python sheet.py <health|dark|names|deep|zumba> <command> ...
                                           and the same text into the row's local 16x9/script.txt / 9x16/short.txt
   sync                                    sheet -> local folders (text, folder title, parts): see foldersync.py
   stuck                                   rows with RUN or CHECK = START / RUNNING (JSON), for the watcher after a run
-  dropdown                                add "FIX ALL" to the CHECK dropdown (run once per channel)
+  solve <row[,row...]>                    RUN=SOLVE: warning's old -> new lines applied to C / D, F / G cleared, E=DONE (solve.py)
+  dropdown                                add SOLVE / SOLVING to the RUN dropdown (run once per channel)
   (CHECK=FIX ALL in any row: pending lists every row whose TEMPLATES CHECK starts with REPEATED as fix=true)
 python sheet.py selftest
 """
@@ -187,15 +188,15 @@ def save_local(ch, sid, kind, text):
         return f
 
 
-def add_fix_all(ch):
+def add_options(ch, new=("SOLVE", "SOLVING")):
+    """Add values to the RUN column dropdown (keeps the other options)."""
     c = CHANNELS[ch]
     col = ord(c["check"]) - ord("A")
     g = api().get(spreadsheetId=SID, ranges=[f"{c['tab']}!{c['check']}2"],
                   fields="sheets(properties(sheetId),data(rowData(values(dataValidation))))").execute()["sheets"][0]
     dv = g["data"][0]["rowData"][0]["values"][0]["dataValidation"]
     vals = [v["userEnteredValue"] for v in dv["condition"]["values"]]
-    if "FIX ALL" not in vals:
-        vals.insert(vals.index("FIX") + 1 if "FIX" in vals else len(vals), "FIX ALL")
+    vals += [v for v in new if v not in vals]
     rule = {**dv, "condition": {"type": "ONE_OF_LIST", "values": [{"userEnteredValue": v} for v in vals]}}
     rng = {"sheetId": g["properties"]["sheetId"], "startRowIndex": 1, "startColumnIndex": col, "endColumnIndex": col + 1}
     api().batchUpdate(spreadsheetId=SID, body={"requests": [{"setDataValidation": {"range": rng, "rule": rule}}]}).execute()
@@ -244,8 +245,11 @@ def main(a):
     if len(a) < 2 or a[0] not in CHANNELS:
         return print(__doc__)
     ch, cmd, c = a[0], a[1], CHANNELS[a[0]]
-    if cmd == "dropdown":  # adds "FIX ALL" to the CHECK column dropdown (keeps the other options)
-        return add_fix_all(ch)
+    if cmd == "dropdown":  # adds SOLVE / SOLVING to the RUN column dropdown
+        return add_options(ch)
+    if cmd == "solve":  # RUN = SOLVE: apply the warning's ready replacement lines to C / D, clear F / G (solve.py)
+        import solve
+        return print(solve.solve(ch, [int(x) for x in a[2].split(",")]))
     if cmd == "pending":
         rs = rows(ch)
         fix_all = any(r[c["check"]] == "FIX ALL" for r in rs)  # FIX ALL in ANY row = fix every REPEATED row of the tab
@@ -257,8 +261,8 @@ def main(a):
                  "result": r[c["result"]],  # current TEMPLATES CHECK text: what a FIX / re-check must address
                  "run": r[c["run"]] in ("START", "RUNNING"), "check": r[c["check"]] == cval(ch, "START"),  # RUN RUNNING: set by watcher before the run
                  "fix": r[c["check"]] == "FIX" or (fix_all and rep and r[c["check"]] not in ("RUNNING", "ERROR")),
-                 "trigger": r[c["check"]] == "FIX ALL"}  # trigger rows that are not REPEATED: just set CHECK=DONE
-            if e["run"] or e["check"] or e["fix"] or e["trigger"]:
+                 "trigger": r[c["check"]] == "FIX ALL", "solve": r[c["run"]] == "SOLVE"}  # trigger rows that are not REPEATED: just set CHECK=DONE
+            if e["run"] or e["check"] or e["fix"] or e["trigger"] or e["solve"]:
                 p.append(e)
         return print(json.dumps(p, ensure_ascii=False, indent=1))
     if cmd == "status":
@@ -320,7 +324,7 @@ def main(a):
         import foldersync
         return print(json.dumps(foldersync.run((ch,))[ch], ensure_ascii=False, indent=1))
     if cmd == "stuck":
-        busy, cbusy = ("START", "RUNNING"), (cval(ch, "START"), cval(ch, "RUNNING"))
+        busy, cbusy = ("START", "RUNNING", "SOLVE", "SOLVING"), (cval(ch, "START"), cval(ch, "RUNNING"))
         return print(json.dumps([{"row": r["row"], "run": r[c["run"]] in busy, "check": r[c["check"]] in cbusy}
                                  for r in rows(ch) if r[c["run"]] in busy or r[c["check"]] in cbusy]))
     print(__doc__)

@@ -1,11 +1,11 @@
-Space-based solar power means catching sunlight in orbit and sending it down to Earth with no wires. And the idea isn't new. An engineer named Peter Glaser laid it out in the journal Science back in 1968.
-
-Up at about thirty-six thousand kilometres, a solar panel faces the sun almost all the time. No night, no clouds, no dust. The satellite turns that power into microwaves and beams it down to a huge field of antennas called a rectenna. The rectenna turns those waves back into electricity for the grid.
-
-So why don't we have it yet? It's not the physics. In 2023, a small Caltech satellite beamed power in space and lit two tiny LEDs. Its beam was even picked up on a rooftop on campus.
-
-The real problem is the price. A 2024 NASA study found it could cost twelve to eighty times more than solar and wind on the ground. Most of that cost is the rocket launches.
-
-So the science already works... and the price tag is what's holding it back.
-
+Space-based solar power means catching sunlight in orbit and sending it down to Earth with no wires. And the idea isn't new. An engineer named Peter Glaser laid it out in the journal Science back in nineteen sixty-eight.
+
+Up at about thirty-six thousand kilometres, a solar panel faces the sun almost all the time. No night, no clouds, no dust. The satellite turns that power into microwaves and beams it down to a huge field of antennas called a rectenna. The rectenna turns those waves back into electricity for the grid.
+
+So why don't we have it yet? It's not the physics. In twenty twenty-three, a small Caltech satellite beamed power in space and lit two tiny L. E. D. s. Its beam was even picked up on a rooftop on campus.
+
+The real problem is the price. A twenty twenty-four NASA study found it could cost twelve to eighty times more than solar and wind on the ground. Most of that cost is the rocket launches.
+
+So the science already works... and the price tag is what's holding it back.
+
 Would you back this idea, or put that money into batteries on the ground instead? Tell me in the comments, and follow to see who gets it into orbit first.

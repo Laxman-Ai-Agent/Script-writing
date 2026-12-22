@@ -1,9 +1,9 @@
-Scientists can now print living human tissue... but a printed heart still can't beat. That's the strange state of 3D bioprinting right now. A bioprinter works like a normal 3D printer, except its ink is a soft gel full of living cells. In 2019, a team at Tel Aviv University printed a heart from a patient's own cells, with chambers and tiny vessels. It was the size of a rabbit's heart. Its cells could twitch, but it couldn't pump.
-
-So what's stopping a full-size heart or kidney?
-
-Those tiny vessels. Every cell in a thick organ needs oxygen, and oxygen can only travel a very short distance through tissue. A real heart is full of tiny tubes reaching every corner. Without them, the cells deep inside starve. In June 2025, a Stanford team published software in the journal Science that designed the vessel tree for a whole heart. That's about one million vessels, mapped in around five hours. Printers still can't build that many, though, so they printed a smaller network with five hundred branches. The cells around it stayed alive.
-
-So the cells and the ink are ready. The roads that feed them are the part still missing.
-
+Scientists can now print living human tissue... but a printed heart still can't beat. That's the strange state of three D bioprinting right now. A bioprinter works like a normal three D printer, except its ink is a soft gel full of living cells. In twenty nineteen, a team at Tel Aviv University printed a heart from a patient's own cells, with chambers and tiny vessels. It was the size of a rabbit's heart. Its cells could twitch, but it couldn't pump.
+
+So what's stopping a full-size heart or kidney?
+
+Those tiny vessels. Every cell in a thick organ needs oxygen, and oxygen can only travel a very short distance through tissue. A real heart is full of tiny tubes reaching every corner. Without them, the cells deep inside starve. In June twenty twenty-five, a Stanford team published software in the journal Science that designed the vessel tree for a whole heart. That's about one million vessels, mapped in around five hours. Printers still can't build that many, though, so they printed a smaller network with five hundred branches. The cells around it stayed alive.
+
+So the cells and the ink are ready. The roads that feed them are the part still missing.
+
 Would you accept a heart printed from your own cells if it was ready tomorrow? Tell me in the comments... and follow to see whether this lab gets there.

@@ -75,7 +75,12 @@ def pending():
         if r.returncode:
             return None
         # "fix" kept apart from "check": a FIX ALL set while a check run ends must not look like a stuck check
-        rows = [(x["row"], "run" if x["run"] else "check" if x["check"] else "fix") for x in batch(json.loads(r.stdout or "[]"))]
+        data = json.loads(r.stdout or "[]")
+        solve = [x["row"] for x in data if x.get("solve")]
+        if solve:  # RUN = SOLVE (user 2026-12-22): plain python, no Claude session
+            sheet(ch, "solve", ",".join(map(str, solve)))
+            log(f"[{ch}] SOLVE rows {solve}")
+        rows = [(x["row"], "run" if x["run"] else "check" if x["check"] else "fix") for x in batch([x for x in data if not x.get("solve")])]
         if rows:
             found[ch] = rows
     return found

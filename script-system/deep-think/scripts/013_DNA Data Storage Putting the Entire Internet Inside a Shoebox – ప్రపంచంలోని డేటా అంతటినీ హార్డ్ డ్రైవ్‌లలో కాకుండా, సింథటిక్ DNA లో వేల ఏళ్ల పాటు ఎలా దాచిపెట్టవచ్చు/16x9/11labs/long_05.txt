@@ -1,0 +1,3 @@
+Now here's that number I promised. IDC, a research firm, forecast that the world would make about one hundred and seventy-five zettabytes of data by 2025. At the theoretical ceiling, all of that would weigh around four hundred grams. That really is a shoebox. But at the best density actually shown in a lab, the same data would weigh roughly eight hundred kilograms. That's closer to a small car than a shoebox... still tiny next to a warehouse full of servers, but not quite the magic picture.
+
+The bigger problem isn't space at all. It's speed and cost. In 2019, Microsoft and the University of Washington built the first fully automatic DNA storage machine. They stored one word... hello. Five bytes. Writing it and reading it back took about twenty-one hours.

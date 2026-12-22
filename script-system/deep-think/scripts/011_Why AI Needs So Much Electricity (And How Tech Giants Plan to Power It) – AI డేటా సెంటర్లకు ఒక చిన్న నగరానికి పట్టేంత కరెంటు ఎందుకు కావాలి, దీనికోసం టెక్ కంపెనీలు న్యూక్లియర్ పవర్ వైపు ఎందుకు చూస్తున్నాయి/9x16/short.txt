@@ -1,0 +1,13 @@
+Microsoft is paying to bring back a reactor at Three Mile Island... the same site of America's worst nuclear accident. And the reason is AI.
+
+According to the International Energy Agency, one typical AI data centre uses as much electricity as a hundred thousand homes. The biggest ones being built now will use twenty times that.
+
+So why does a chatbot need that much power? It's the chips. Each AI chip does billions of multiplications for every word it writes. A single Nvidia H100 can draw up to seven hundred watts, like a microwave running nonstop. Thousands run side by side, and every watt becomes heat that needs more power to cool.
+
+One question to an AI is small. But billions of questions a day add up to a mountain of electricity. And these buildings run day and night, when there's no sun and no wind.
+
+That's why tech giants want nuclear. Microsoft signed a twenty year deal for the old Three Mile Island reactor, which closed in 2019. The plan is to switch it back on in 2027. Meta signed for a plant in Illinois. Google and Amazon are betting on smaller reactors that mostly don't exist yet.
+
+So the cloud we imagine as weightless is quietly turning old reactors back on.
+
+Is nuclear the right way to power AI, or should these companies just build smarter chips that use less? Drop your answer in the comments... and follow to see whether that reactor comes back on time.

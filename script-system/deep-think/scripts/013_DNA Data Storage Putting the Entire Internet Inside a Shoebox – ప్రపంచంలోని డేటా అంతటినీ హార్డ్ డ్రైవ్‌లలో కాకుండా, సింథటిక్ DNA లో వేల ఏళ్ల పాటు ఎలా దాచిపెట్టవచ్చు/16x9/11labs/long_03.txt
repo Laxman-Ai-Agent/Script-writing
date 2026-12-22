@@ -1,0 +1,5 @@
+So why bother, when hard drives work fine? The first reason is size. In that 2012 paper in Science, Church's team worked out a ceiling. About four hundred and fifty-five exabytes, in a single gram of DNA. An exabyte is a billion gigabytes. That's where the famous shoebox idea comes from.
+
+The second reason is time. Hard drives and magnetic tape usually need copying every ten or twenty years before they wear out. DNA, kept cold and dry, lasts far longer. In 2021, a study in Nature read DNA from mammoth teeth more than a million years old. They came out of frozen ground in Siberia. Nobody was trying to protect those teeth. Nature did it for free.
+
+Other labs soon joined in. In January 2013, Nick Goldman and Ewan Birney at the European Bioinformatics Institute stored all one hundred and fifty-four of Shakespeare's sonnets. They added a short audio clip of Martin Luther King's I Have a Dream speech. The whole idea had started over a few beers one evening.

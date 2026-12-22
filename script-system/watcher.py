@@ -30,7 +30,7 @@ SYNC_SECONDS = 15 * 60  # folder sync stays every 15 minutes (user 2026-12-12)
 LIMIT_WAIT = 20 * 60  # after a usage-limit stop, wait before trying again
 RUN_TIMEOUT_MIN = 180  # 2026-12-07: 56 Dark rows in one run need more than 90
 CHANNELS = ("health", "zumba", "dark", "names", "deep")
-BATCH = 5  # rows per session, run + check + fix (user, 2026-12-07 / 12-08); the rest go at the next poll
+BATCH = 5  # rows per session for check + fix (user, 2026-12-07 / 12-08); RUN rows: 1 per session (2026-12-22); the rest go at the next poll
 ALLOWED = ["Read", "Glob", "Grep", "WebSearch", "WebFetch", "Skill", "Agent",
            "Edit(script-system/*/scripts/**)", "Edit(**/05-past-scripts-log.md)",  # Edit rules also cover the Write tool
            "Edit(script-system/tmp/**)",  # check-result / fix text files (no write there = row left START -> ERROR)
@@ -56,8 +56,11 @@ def prompt_for(ch, rows):
 
 def batch(rows):
     """pending() rows -> the first BATCH. FIX ALL trigger rows go last: once their CHECK is cleared,
-    the REPEATED rows still waiting would no longer be listed."""
-    return sorted(rows, key=lambda x: bool(x.get("trigger")))[:BATCH]
+    the REPEATED rows still waiting would no longer be listed.
+    RUN rows go ONE at a time (user 2026-12-22: several START rows run one after another, never all at once);
+    check / fix rows keep the BATCH of 5 (one skeleton read for the whole batch)."""
+    rows = sorted(rows, key=lambda x: bool(x.get("trigger")))
+    return rows[:1] if rows and rows[0]["run"] else [x for x in rows if not x["run"]][:BATCH]
 
 
 def log(msg):

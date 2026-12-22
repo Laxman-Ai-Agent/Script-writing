@@ -1,0 +1,5 @@
+Now look at the brain. It has around eighty-six billion neurons, and it runs on roughly twenty watts. Memory and processing aren't split up. Each neuron stores what it has learned in its own connections, right where the work happens.
+
+There's a second trick. Brain cells talk in short electrical pulses called spikes. A neuron collects signals, and only when they cross a certain level does it fire a spike. No input, no spike, almost no energy used.
+
+Neuromorphic chips copy both ideas. They put memory right next to tiny artificial neurons. And they use spikes, so parts of the chip sit idle until something worth noticing arrives. It works like office lights with a motion sensor. They stay off in an empty room and switch on the moment someone walks in.

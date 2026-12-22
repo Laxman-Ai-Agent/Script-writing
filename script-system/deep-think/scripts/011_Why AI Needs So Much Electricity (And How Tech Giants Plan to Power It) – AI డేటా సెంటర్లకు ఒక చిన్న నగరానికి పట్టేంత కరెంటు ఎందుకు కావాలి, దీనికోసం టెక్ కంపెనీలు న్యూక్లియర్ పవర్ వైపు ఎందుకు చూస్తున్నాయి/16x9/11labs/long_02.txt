@@ -1,0 +1,1 @@
+First, what is a data centre? It's a warehouse packed with computers, stacked in tall metal cabinets called racks. Rows and rows of them, with blinking lights and cables everywhere. For years, these buildings mostly stored your photos and emails. That job doesn't need much power. AI is a very different job.

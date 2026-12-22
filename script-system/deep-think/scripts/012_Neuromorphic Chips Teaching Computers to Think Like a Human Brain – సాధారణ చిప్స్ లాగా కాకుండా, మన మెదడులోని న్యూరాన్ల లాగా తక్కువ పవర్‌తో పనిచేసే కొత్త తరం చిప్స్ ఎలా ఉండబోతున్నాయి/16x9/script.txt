@@ -1,0 +1,49 @@
+Think about the security camera outside a shop at night. For eight hours, nothing happens. An empty street, a closed shutter, one flickering streetlight. And the chip inside that camera checks every single frame anyway, burning power on nothing.
+
+Your brain doesn't work like that. Most of your neurons stay quiet until something actually changes. That one idea is behind a new kind of hardware called neuromorphic chips... chips built to work more like a brain than a calculator.
+
+In April 2024, Intel switched on the biggest one so far. It's called Hala Point, and Intel says it holds about one point one five billion artificial neurons. The whole thing fits in a box the size of a microwave oven.
+
+So what does it mean for a chip to think like a brain? Why would that save so much power? And if it's so clever, why isn't it inside your phone yet? Let's open the box and see what's going on.
+
+First, you need to know how a normal chip spends its energy. Inside your laptop, the memory sits in one place and the processor sits in another. Every calculation means fetching data, working on it, and sending it back.
+
+Engineers call this the von Neumann bottleneck. It's simply the cost of moving data back and forth between memory and the processor. And here's the surprising bit... that moving often takes more energy than the maths itself.
+
+Imagine a cook whose fridge is at the other end of the house. Every onion, every pinch of salt, means a long walk. The cooking is quick. The walking is what tires them out.
+
+Now look at the brain. It has around eighty-six billion neurons, and it runs on roughly twenty watts. Memory and processing aren't split up. Each neuron stores what it has learned in its own connections, right where the work happens.
+
+There's a second trick. Brain cells talk in short electrical pulses called spikes. A neuron collects signals, and only when they cross a certain level does it fire a spike. No input, no spike, almost no energy used.
+
+Neuromorphic chips copy both ideas. They put memory right next to tiny artificial neurons. And they use spikes, so parts of the chip sit idle until something worth noticing arrives. It works like office lights with a motion sensor. They stay off in an empty room and switch on the moment someone walks in.
+
+The idea isn't new. In the late 1980s, a Caltech engineer called Carver Mead built some of the first chips like this. One of them was a silicon retina. He's the one who named them neuromorphic.
+
+By 2014, IBM had a chip called TrueNorth, funded by the US defence research agency, DARPA. It packed one million artificial neurons and ran on about seventy milliwatts. That's roughly what a hearing aid uses.
+
+Now you might be wondering... if these chips sip so little power, why are we still burning so much on ordinary ones? Fair question. The answer is mostly software.
+
+Today's AI is trained with methods built for normal chips. Spikes are on or off, and that makes the usual training maths break down. Researchers have workarounds, but survey papers keep calling spiking networks much harder to train. The tools for programming these chips are also years behind.
+
+Quick question for you before we go on. Would you trust a chip that only wakes up when it decides something matters? Think about it while we look at what IBM did next.
+
+And this is where the story turns. In 2023, IBM published a chip called NorthPole in the journal Science. On image tasks, IBM reported it was about twenty-five times more energy efficient than a comparable Nvidia graphics chip.
+
+But NorthPole doesn't use spikes. It borrowed just one idea from the brain... keep all the memory on the chip itself. That alone cut out most of the walking. The catch? It only works for AI models small enough to fit in that memory.
+
+Then came Hala Point in 2024. It links one thousand one hundred fifty-two of Intel's Loihi 2 chips and draws up to two thousand six hundred watts. It went to Sandia National Laboratories for research. Even Intel's own lead researcher, Mike Davies, said it's not a general-purpose AI accelerator.
+
+At the small end, a company called BrainChip sells a design called Akida Pico. It uses around one milliwatt, made for tiny devices like sensors and wearables. These pair well with event cameras, which only report the pixels that change.
+
+So where does this leave the field? In January 2025, twenty-three researchers wrote a review in Nature. Their point was that neuromorphic computing must move beyond lab demos to real-world jobs. One of them, Steve Furber, said the field badly needs a killer app.
+
+Some engineers believe these chips will one day run big AI models on a fraction of today's power. Others point out that ordinary chips keep getting more efficient every year, and the target keeps moving.
+
+So let's put it together. Normal chips waste energy carrying data back and forth. The brain keeps memory where the work happens, and only fires when something changes. Neuromorphic chips copy that, and in the lab, the savings are real. What's missing is the software and the one job that proves them.
+
+Think back to that shop camera, wide awake all night for an empty street. The lesson here is simple. Sometimes the smartest thing a machine can do is nothing at all.
+
+To me, the real test isn't whether these chips can beat a data centre. I think their first big win will be in small battery-powered things, like hearing aids, drones and farm sensors. That's where every milliwatt matters, and where waiting quietly is exactly the job.
+
+So what do you think... will brain-like chips end up running the AI in our phones, or will they stay a clever tool for sensors and labs? Tell me your side in the comments. And if this channel helps the tech around you make a bit more sense, a subscribe keeps these deep dives coming.

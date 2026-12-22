@@ -10,7 +10,7 @@ So scientists hold it with something you can't see. A tokamak is a huge doughnut
 
 Other machines chase a different goal, which is time. In January twenty twenty-five, China's E. A. S. T. tokamak in Hefei held its plasma steady for one thousand and sixty-six seconds. Just weeks later, France's W. E. S. T. tokamak went past it with one thousand three hundred and thirty-seven seconds. That's about twenty-two minutes of an artificial star, held in place by magnets.
 
-If you enjoy following hard science one honest step at a time, subscribe... we'll keep tracking this race as it moves.
+This race is far from over, so subscribe if you want the next record the day it lands.
 
 Now the second way, and it uses lasers. At the National Ignition Facility in California, one hundred and ninety-two laser beams fire at a fuel pellet smaller than a peppercorn. The pellet gets crushed and heated in a few billionths of a second. On December fifth, twenty twenty-two, something happened there for the very first time. The lasers put in two point zero five megajoules, and the fuel gave back three point one five. More energy came out than went in. That moment is called ignition.
 
@@ -20,10 +20,10 @@ So why isn't there a fusion plant yet? Look at I. T. E. R. It was meant to start
 
 Meanwhile, private companies are trying to move faster. Commonwealth Fusion Systems is building a compact machine called S. P. A. R. C., using much stronger magnets. The company hopes S. P. A. R. C. will make more energy than it uses by around twenty twenty-seven. After that, it plans a power plant in Virginia in the early twenty thirties. Google has already signed up to buy two hundred megawatts from it. Another company, Helion, has promised Microsoft electricity from twenty twenty-eight. These are plans, not proof. No fusion plant has sold a single unit of power to a grid yet.
 
-So who's right? Supporters point to the records falling year after year. Critics disagree. A well-known piece in I. E. E. E. Spectrum argued that a laser lab breakthrough is still very far from a working power station.
+Not everyone reads these records the same way. Supporters point to the records falling year after year. Critics disagree. A well-known piece in I. E. E. E. Spectrum argued that a laser lab breakthrough is still very far from a working power station.
 
-Let's put it together. Fusion copies the Sun, but without the Sun's gravity, so we need heat far beyond the Sun's core. Magnets have held that plasma for over twenty minutes. Lasers have finally made more energy than they deliver. And the biggest delays have come from welding and pipes, not from the physics.
+Here's where that leaves us. Fusion copies the Sun, but without the Sun's gravity, so we need heat far beyond the Sun's core. Magnets have held that plasma for over twenty minutes. Lasers have finally made more energy than they deliver. And the biggest delays have come from welding and pipes, not from the physics.
 
-Hard problems often get solved by plumbers and welders as much as by geniuses. I think the first fusion power reaching a real grid won't come from I. T. E. R. itself. To me, it'll come from a smaller private machine... but it'll work because of the mistakes I. T. E. R. already paid for. The physics has already said yes. Now it's an engineering problem, and engineering problems do get solved.
+Hard problems often get solved by plumbers and welders as much as by geniuses. My bet is that a smaller private machine reaches a real grid before I. T. E. R. does. And it'll work because of the mistakes I. T. E. R. already paid for. The physics has already said yes. Now it's an engineering problem, and engineering problems do get solved.
 
 That same crash inside the Sun is still warming your face today. The question is when we'll get our own. So what's your guess... will fusion power a city in your lifetime, or will it stay the energy of the future forever? Leave your answer in the comments.

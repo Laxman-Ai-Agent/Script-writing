@@ -1,0 +1,5 @@
+Think about the security camera outside a shop at night. For eight hours, nothing happens. An empty street, a closed shutter, one flickering streetlight. And the chip inside that camera checks every single frame anyway, burning power on nothing.
+
+Your brain doesn't work like that. Most of your neurons stay quiet until something actually changes. That one idea is behind a new kind of hardware called neuromorphic chips... chips built to work more like a brain than a calculator.
+
+In April 2024, Intel switched on the biggest one so far. It's called Hala Point, and Intel says it holds about one point one five billion artificial neurons. The whole thing fits in a box the size of a microwave oven.

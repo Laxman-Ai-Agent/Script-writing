@@ -1,0 +1,31 @@
+The storage device scientists are most excited about right now has no metal, no magnets and no power cable. It's DNA... the same molecule sitting inside every cell of your body. In 2012, a Harvard team led by George Church wrote a whole book into it, and they made about seventy billion copies. Those copies fit in a drop of liquid smaller than a fingertip. So how do you turn a photo or a song into chemistry? Could the whole internet really fit inside a shoebox? And why isn't your phone already using it? There's also one number in this story that quietly changes the shoebox dream, and we'll get to it. Let's start with the four letters that make it all possible.
+
+Every computer file, from a selfie to a movie, is just a long row of zeros and ones. DNA is also a long row of code, but it uses four letters instead of two. Those letters are A, C, G and T. They're small chemical pieces called bases, linked together in a chain. So the trick is simple on paper. You give every pair of digits its own letter. Zero zero becomes A, zero one becomes C, one zero becomes G, and one one becomes T. Now any file can be spelled out as a DNA sequence.
+
+Then a machine builds that sequence for real, one letter at a time. This step is called synthesis. Synthesis just means making a strand of DNA from scratch, in a lab, with no living thing involved. To get the file back, you use a sequencer. That's the same kind of machine hospitals and labs use to read genes. It reads the letters, and software turns them back into zeros and ones.
+
+So why bother, when hard drives work fine? The first reason is size. In that 2012 paper in Science, Church's team worked out a ceiling. About four hundred and fifty-five exabytes, in a single gram of DNA. An exabyte is a billion gigabytes. That's where the famous shoebox idea comes from.
+
+The second reason is time. Hard drives and magnetic tape usually need copying every ten or twenty years before they wear out. DNA, kept cold and dry, lasts far longer. In 2021, a study in Nature read DNA from mammoth teeth more than a million years old. They came out of frozen ground in Siberia. Nobody was trying to protect those teeth. Nature did it for free.
+
+Other labs soon joined in. In January 2013, Nick Goldman and Ewan Birney at the European Bioinformatics Institute stored all one hundred and fifty-four of Shakespeare's sonnets. They added a short audio clip of Martin Luther King's I Have a Dream speech. The whole idea had started over a few beers one evening.
+
+In 2015, a team at ETH Zurich sealed DNA inside tiny beads of glass, almost like a fossil in amber. They heated it to speed up ageing, then did the maths. Their estimate was that the data could still be read after more than a million years at minus eighteen degrees. That's an estimate from a lab test, not something anyone has watched happen.
+
+And in 2017, Yaniv Erlich and Dina Zielinski at Columbia pushed the density further. They stored a full computer operating system, an 1895 French film, and even a fifty dollar gift card. Their method, called DNA Fountain, reached about two hundred and fifteen petabytes per gram. A petabyte is a million gigabytes.
+
+Now here's that number I promised. IDC, a research firm, forecast that the world would make about one hundred and seventy-five zettabytes of data by 2025. At the theoretical ceiling, all of that would weigh around four hundred grams. That really is a shoebox. But at the best density actually shown in a lab, the same data would weigh roughly eight hundred kilograms. That's closer to a small car than a shoebox... still tiny next to a warehouse full of servers, but not quite the magic picture.
+
+The bigger problem isn't space at all. It's speed and cost. In 2019, Microsoft and the University of Washington built the first fully automatic DNA storage machine. They stored one word... hello. Five bytes. Writing it and reading it back took about twenty-one hours.
+
+Cost is just as hard. Harvard's Wyss Institute puts chemical DNA writing at around three thousand five hundred dollars for a single megabyte. Magnetic tape costs around fifteen dollars for a whole terabyte. One patent filing argues the price of writing DNA has to fall about ten million times to compete with tape.
+
+Companies are still trying. A French startup called Biomemory bought the technology of an American firm, Catalog. It plans to launch its first complete DNA storage service before the end of 2026. Racks in data centres are planned for around 2030. Those are company plans, not results yet.
+
+So the experts are split. The Wyss team says new writing methods that use enzymes could cut the price many times over. Others point out that tape and hard drives keep getting cheaper too, so DNA is chasing a moving target.
+
+Let's put it together. Turning files into A, C, G and T works. We've stored books, sonnets, a film and a gift card. DNA can last a million years and pack a staggering amount into a gram. But writing it is still slow and very expensive. If you want something to last, store it in a format that never goes out of fashion.
+
+What surprises me most is that the real advantage here isn't size at all. Think about floppy disks. The data on them may still be fine, but most of us have nothing left to read them with. DNA doesn't have that problem, because we'll keep building DNA readers for medicine and biology anyway. So I believe its first real job will be quiet archives, like national records or old science data. Those need to survive centuries far more than they need speed.
+
+So which side are you on... will DNA become the world's long-term memory, or will cheaper hard drives and tape keep winning? Tell me your side down in the comments.

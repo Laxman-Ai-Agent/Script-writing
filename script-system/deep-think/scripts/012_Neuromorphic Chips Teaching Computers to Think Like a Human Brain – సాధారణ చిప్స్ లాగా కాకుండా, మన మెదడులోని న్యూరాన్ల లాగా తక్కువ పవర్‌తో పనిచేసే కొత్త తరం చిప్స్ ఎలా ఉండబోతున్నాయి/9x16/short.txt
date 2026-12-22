@@ -1,0 +1,17 @@
+Neuromorphic chips are computer chips built to work like your brain. And the biggest one fits in a box the size of a microwave.
+
+Intel says its system, Hala Point, holds about one point one five billion artificial neurons.
+
+Here's why that matters. In a normal chip, memory and the processor sit apart. Data keeps travelling back and forth, and that trip often costs more energy than the maths.
+
+Your brain doesn't do that. Each neuron keeps its memory right where the work happens. And it only fires a quick pulse, called a spike, when something actually changes. No change, almost no power.
+
+Neuromorphic chips copy both tricks. Back in 2014, IBM's TrueNorth chip ran a million artificial neurons on about seventy milliwatts. That's roughly a hearing aid.
+
+So why isn't one in your phone already?
+
+Mostly software. Today's AI is trained for normal chips, and spiking networks are much harder to train. Even Intel's lead researcher says Hala Point isn't a general-purpose AI machine. A 2025 review in Nature said the field still has to move beyond lab demos.
+
+So the chip that saves power by staying quiet... is still waiting for its first big job.
+
+Will brain-like chips run the AI in our phones one day, or stay inside sensors and labs? Drop your guess in the comments... and follow for more of the hardware hiding inside your gadgets.

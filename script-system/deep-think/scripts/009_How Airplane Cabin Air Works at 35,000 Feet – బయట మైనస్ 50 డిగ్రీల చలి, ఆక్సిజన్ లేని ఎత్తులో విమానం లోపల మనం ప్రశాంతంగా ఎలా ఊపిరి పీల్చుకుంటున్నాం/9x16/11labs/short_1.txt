@@ -1,0 +1,3 @@
+At thirty-five thousand feet, the air outside your plane is around minus fifty degrees. It's so thin that, without help, you'd have less than a minute of clear thinking. Yet inside, you're breathing easily. So where does that air come from?
+
+It starts in the engines. Jet engines squeeze the incoming air so hard that it heats up to around two hundred degrees Celsius. A small part of it is pulled off before it meets the fuel. That's called bleed air. Machines in the belly of the plane cool it down, using the freezing air rushing past outside. Then it's mixed with cabin air that's been through very fine filters.

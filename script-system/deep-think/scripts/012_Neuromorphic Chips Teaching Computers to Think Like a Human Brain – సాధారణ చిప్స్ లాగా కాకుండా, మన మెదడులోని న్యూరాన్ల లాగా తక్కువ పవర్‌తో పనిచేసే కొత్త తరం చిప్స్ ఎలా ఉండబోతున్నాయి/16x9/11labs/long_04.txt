@@ -1,0 +1,5 @@
+The idea isn't new. In the late 1980s, a Caltech engineer called Carver Mead built some of the first chips like this. One of them was a silicon retina. He's the one who named them neuromorphic.
+
+By 2014, IBM had a chip called TrueNorth, funded by the US defence research agency, DARPA. It packed one million artificial neurons and ran on about seventy milliwatts. That's roughly what a hearing aid uses.
+
+Now you might be wondering... if these chips sip so little power, why are we still burning so much on ordinary ones? Fair question. The answer is mostly software.

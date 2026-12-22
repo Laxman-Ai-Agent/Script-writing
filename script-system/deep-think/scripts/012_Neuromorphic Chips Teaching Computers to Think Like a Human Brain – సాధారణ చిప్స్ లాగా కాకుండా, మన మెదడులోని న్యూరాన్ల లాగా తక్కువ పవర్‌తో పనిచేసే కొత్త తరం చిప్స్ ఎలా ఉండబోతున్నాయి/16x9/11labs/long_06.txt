@@ -1,0 +1,5 @@
+But NorthPole doesn't use spikes. It borrowed just one idea from the brain... keep all the memory on the chip itself. That alone cut out most of the walking. The catch? It only works for AI models small enough to fit in that memory.
+
+Then came Hala Point in 2024. It links one thousand one hundred fifty-two of Intel's Loihi 2 chips and draws up to two thousand six hundred watts. It went to Sandia National Laboratories for research. Even Intel's own lead researcher, Mike Davies, said it's not a general-purpose AI accelerator.
+
+At the small end, a company called BrainChip sells a design called Akida Pico. It uses around one milliwatt, made for tiny devices like sensors and wearables. These pair well with event cameras, which only report the pixels that change.

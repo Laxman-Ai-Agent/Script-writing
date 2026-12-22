@@ -1,0 +1,5 @@
+Microsoft is paying to bring back a reactor at Three Mile Island... the same site of America's worst nuclear accident. And the reason is AI.
+
+According to the International Energy Agency, one typical AI data centre uses as much electricity as a hundred thousand homes. The biggest ones being built now will use twenty times that.
+
+So why does a chatbot need that much power? It's the chips. Each AI chip does billions of multiplications for every word it writes. A single Nvidia H100 can draw up to seven hundred watts, like a microwave running nonstop. Thousands run side by side, and every watt becomes heat that needs more power to cool.

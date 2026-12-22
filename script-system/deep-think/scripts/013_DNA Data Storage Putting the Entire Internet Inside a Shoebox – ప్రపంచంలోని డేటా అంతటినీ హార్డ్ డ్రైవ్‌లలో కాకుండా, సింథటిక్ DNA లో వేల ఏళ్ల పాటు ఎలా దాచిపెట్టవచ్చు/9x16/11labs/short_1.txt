@@ -1,0 +1,5 @@
+Scientists can now save computer files inside DNA, the same molecule in your cells. And on paper, one gram of it could hold four hundred and fifty-five exabytes. An exabyte is a billion gigabytes.
+
+Here's how it works. A computer file is just zeros and ones. DNA has four letters, A, C, G and T. So every pair of digits gets its own letter, and a machine builds that strand in a lab. To get the file back, a sequencer reads the letters again.
+
+It's already been done. Labs have stored a whole book, Shakespeare's sonnets, a short film and even a gift card. And DNA lasts. A 2021 study in Nature read DNA from mammoth teeth over a million years old.

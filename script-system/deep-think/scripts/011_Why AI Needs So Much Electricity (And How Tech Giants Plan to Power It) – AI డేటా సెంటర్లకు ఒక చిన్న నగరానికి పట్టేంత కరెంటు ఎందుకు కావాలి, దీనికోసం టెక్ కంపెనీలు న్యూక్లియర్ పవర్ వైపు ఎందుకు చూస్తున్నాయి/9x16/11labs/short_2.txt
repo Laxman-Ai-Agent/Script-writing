@@ -1,0 +1,7 @@
+One question to an AI is small. But billions of questions a day add up to a mountain of electricity. And these buildings run day and night, when there's no sun and no wind.
+
+That's why tech giants want nuclear. Microsoft signed a twenty year deal for the old Three Mile Island reactor, which closed in 2019. The plan is to switch it back on in 2027. Meta signed for a plant in Illinois. Google and Amazon are betting on smaller reactors that mostly don't exist yet.
+
+So the cloud we imagine as weightless is quietly turning old reactors back on.
+
+Is nuclear the right way to power AI, or should these companies just build smarter chips that use less? Drop your answer in the comments... and follow to see whether that reactor comes back on time.

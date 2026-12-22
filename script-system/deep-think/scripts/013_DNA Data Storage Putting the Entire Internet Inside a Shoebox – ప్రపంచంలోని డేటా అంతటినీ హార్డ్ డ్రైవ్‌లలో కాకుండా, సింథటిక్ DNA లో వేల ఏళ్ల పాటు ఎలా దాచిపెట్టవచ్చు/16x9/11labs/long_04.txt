@@ -1,0 +1,3 @@
+In 2015, a team at ETH Zurich sealed DNA inside tiny beads of glass, almost like a fossil in amber. They heated it to speed up ageing, then did the maths. Their estimate was that the data could still be read after more than a million years at minus eighteen degrees. That's an estimate from a lab test, not something anyone has watched happen.
+
+And in 2017, Yaniv Erlich and Dina Zielinski at Columbia pushed the density further. They stored a full computer operating system, an 1895 French film, and even a fifty dollar gift card. Their method, called DNA Fountain, reached about two hundred and fifteen petabytes per gram. A petabyte is a million gigabytes.

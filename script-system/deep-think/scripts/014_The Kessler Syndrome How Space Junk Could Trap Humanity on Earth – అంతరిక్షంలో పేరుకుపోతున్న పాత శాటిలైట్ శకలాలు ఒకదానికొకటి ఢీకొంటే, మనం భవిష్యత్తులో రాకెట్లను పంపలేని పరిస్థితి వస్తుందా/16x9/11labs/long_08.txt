@@ -1,0 +1,3 @@
+Not everyone agrees which approach matters more. Some people say the new rules are the real answer, because new satellites won't pile up. Others point out that rules don't remove what's already there, and the FCC only covers satellites licensed in the US. ESA's own report says rules alone won't be enough, and some of the big old objects will have to be removed.
+
+So let's put it together. Two satellites crashed by accident in 2009. Missile tests added thousands more pieces. Low orbits clean themselves slowly, but higher ones hold on for decades. And the danger isn't a sudden wall around Earth. It's a slow build-up that makes the most useful orbits harder to use. The problems that grow slowly are the easiest ones to ignore.

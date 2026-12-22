@@ -1,0 +1,5 @@
+Today's AI is trained with methods built for normal chips. Spikes are on or off, and that makes the usual training maths break down. Researchers have workarounds, but survey papers keep calling spiking networks much harder to train. The tools for programming these chips are also years behind.
+
+Quick question for you before we go on. Would you trust a chip that only wakes up when it decides something matters? Think about it while we look at what IBM did next.
+
+And this is where the story turns. In 2023, IBM published a chip called NorthPole in the journal Science. On image tasks, IBM reported it was about twenty-five times more energy efficient than a comparable Nvidia graphics chip.

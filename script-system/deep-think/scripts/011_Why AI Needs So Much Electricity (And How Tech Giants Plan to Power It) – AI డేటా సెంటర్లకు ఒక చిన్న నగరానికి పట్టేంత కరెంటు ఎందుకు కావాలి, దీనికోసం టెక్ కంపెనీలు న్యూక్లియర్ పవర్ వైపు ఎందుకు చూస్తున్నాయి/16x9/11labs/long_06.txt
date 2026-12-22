@@ -1,0 +1,1 @@
+There's one more cost people forget... heat. Every watt a chip uses turns into heat. If you don't take it away, the chip slows down or shuts off. So data centres spend extra power on fans, chillers and pumps. The newest racks are too hot for air alone. Nvidia pipes liquid right onto the chips, in a closed loop, like the radiator in a car.

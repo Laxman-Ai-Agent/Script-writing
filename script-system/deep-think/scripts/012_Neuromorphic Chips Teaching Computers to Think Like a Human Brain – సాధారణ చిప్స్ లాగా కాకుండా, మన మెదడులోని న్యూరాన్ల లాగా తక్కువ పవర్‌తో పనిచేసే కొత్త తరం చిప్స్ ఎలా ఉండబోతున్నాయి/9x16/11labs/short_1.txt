@@ -1,0 +1,7 @@
+Neuromorphic chips are computer chips built to work like your brain. And the biggest one fits in a box the size of a microwave.
+
+Intel says its system, Hala Point, holds about one point one five billion artificial neurons.
+
+Here's why that matters. In a normal chip, memory and the processor sit apart. Data keeps travelling back and forth, and that trip often costs more energy than the maths.
+
+Your brain doesn't do that. Each neuron keeps its memory right where the work happens. And it only fires a quick pulse, called a spike, when something actually changes. No change, almost no power.

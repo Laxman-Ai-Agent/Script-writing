@@ -8,7 +8,7 @@ So why bother? The answer is power. Your brain has about eighty-six billion neur
 
 Here's how the hardware works. The cells sit on top of a grid of tiny metal points called electrodes. The electrodes do two jobs. They send small electrical pulses into the cells, and they listen to the signals the cells send back. A normal computer program sits around the dish and translates everything. In DishBrain, about eight hundred thousand neurons got pulses that told them where the ball was. Their reply moved the paddle.
 
-Now you might be wondering... how do you reward a dish of cells? You can't exactly give it a treat. Fair point. The team's idea was simple. When the paddle missed, the cells got messy, random pulses. When it hit, the signal stayed calm and predictable. Neurons seem to prefer patterns they can predict. So, over time, they shifted their activity toward hitting the ball.
+But here's the odd part... how do you reward a dish of cells? You can't exactly give it a treat. The team's idea was simple. When the paddle missed, the cells got messy, random pulses. When it hit, the signal stayed calm and predictable. Neurons seem to prefer patterns they can predict. So, over time, they shifted their activity toward hitting the ball.
 
 The next big step came from Indiana University. In December twenty twenty-three, a team led by Feng Guo published a system called Brainoware in Nature Electronics. They fed a brain organoid two hundred and forty short voice clips of Japanese vowel sounds from eight different speakers. After two days of training, the system picked the right speaker about seventy-eight percent of the time. That sounds impressive... but Guo himself said the accuracy was still low. A normal A. I. program does better. And the organoid didn't actually hear anything. It just reacted to electrical patterns made from the sound.
 
@@ -20,8 +20,8 @@ So what's holding it back? Three things. The first is lifespan. Cells age and di
 
 And then there are the ethics. In twenty twenty-three, a group led by Thomas Hartung at Johns Hopkins gave the field a name... organoid intelligence. In that same paper, they said ethics has to grow alongside the science. Some researchers say these cell clusters are far too simple to feel anything. Others point out that we don't fully understand where awareness begins, so we should set clear rules early.
 
-So let's put it together. Ordinary cells become stem cells. Stem cells become neurons. Neurons sit on electrodes, get signals, and learn. They have played Pong, told voices apart, and now sit in machines anyone with a lab and approval can buy.
+Let's trace the whole path once more. Ordinary cells become stem cells. Stem cells become neurons. Neurons sit on electrodes, get signals, and learn. They have played Pong, told voices apart, and now sit in machines anyone with a lab and approval can buy.
 
-The real takeaway here is that nature already solved a problem our best chips still struggle with. In my view, these living computers won't replace your laptop anytime soon. Their real value right now is teaching us how learning works inside real neurons. And that could end up shaping the next generation of normal chips too.
+The real takeaway here is that nature already solved a problem our best chips still struggle with. My honest guess is that these living computers won't replace your laptop anytime soon. Their real value right now is teaching us how learning works inside real neurons. And that could end up shaping the next generation of normal chips too.
 
-So what do you think... is a computer made of human brain cells a smart step forward, or a line science shouldn't cross? And if you like seeing how strange tech works from the inside, subscribe so you catch the next one.
+So what do you think... is a computer made of human brain cells a smart step forward, or a line science shouldn't cross? Subscribing is the easiest way to catch where these living computers go next.

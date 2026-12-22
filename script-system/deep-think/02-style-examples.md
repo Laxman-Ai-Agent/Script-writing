@@ -14,7 +14,7 @@ Only for Deep Think. Style samples only: never copy a sentence; every script mus
 - **Lesson line:** "The biggest breakthroughs usually look boring from the outside."
 - **Two sides:** "Some engineers say it's ten years away. Others say we've been hearing that for fifty years."
 - **Debate question:** "So what do you think... will we see this in our homes in ten years, or is it always going to be just around the corner? Tell me in the comments."
-- **Own opinion (mandatory):** "I think the real story isn't the chip. It's the cooling system nobody talks about." / "To me, the most exciting part is how cheap it could get."
+- **Own opinion (mandatory):** "I think the real story isn't the chip. It's the cooling system nobody talks about." / "To me, the most exciting part is how cheap it could get." / "To me, the surprising part isn't the speed. It's how exposed these cables are. I think countries should treat them like roads and power lines, and build backup routes before the next big break, not after." (tension named + a clear stance, conversational, not alarmist)
 - ❌ Opinion with no reason: "I think it's amazing." ❌ Dodging: "Maybe, maybe not."
 
 ## PART C: Reference model (idea only, never copy)

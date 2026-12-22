@@ -5,9 +5,9 @@ Only for Deep Think (English narration, 2026-12-21). Other channels never use th
 - **Length:** 150-250 words (about 1 minute to 1 minute 40); `check.py` enforces it. A viewer who only sees the Short must understand the whole point; add detail, never filler.
 - **Focus:** the single most surprising moment or turning point of the main story.
 - **Opening:** name + the real issue in the first one or two sentences. No vague hook, no delayed reveal; wording and shape change every Short.
-- **Flow:** name + surprising fact → one key detail → one doubt ("So how did he ...?") → what really happened → one-line recap ("So the man they laughed at ...") → debate question as the comment prompt + Follow. No opinion (01 §1.2), no intro close line, no open loop, no lesson line, no Like / Share / Subscribe.
+- **Flow:** name + surprising fact → one key detail → one doubt ("So how did he ...?") → what really happened → one-line recap ("So the man they laughed at ...") → debate question or punch line + CTA (Common DNA 1.9). No opinion (01 §1.2), no intro close line, no open loop, no lesson line, no Like / Share / Subscribe.
 - One source named in a few words ("NASA says", "a Nature study found").
-- **Ending:** a debate question, then one short line with Comment + a Follow that fits the story, in fresh words each time ("Tell me what you'd have done... and follow for the next story."). No "full video on our channel", no "click the related video", no keyword comments, no DM links, no "Thank you". No fixed formula like "Follow for more stories like this" every time.
+- **Ending (user, 2026-12-22: Common DNA 1.9):** a debate question or punch line, then one CTA type, rotated every Short: Subscribe / Follow only, Comment only, both, or Soft / Zero-CTA. Use the lines in `03` 5.0c, never the same line in Shorts close to each other. No "full video on our channel", no "click the related video", no keyword comments, no DM links.
 
 ---
 

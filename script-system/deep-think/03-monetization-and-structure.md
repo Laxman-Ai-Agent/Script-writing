@@ -60,7 +60,7 @@ Two scripts per TOPIC:
 
 **5.0c Ending (LONG):**
 - Recap in fresh words (key turns of the story) → callback to the hook image if it fits → one lesson line → own opinion (mandatory) → debate question.
-- **CTA rotation, LONG (user, 2026-12-22: every Common DNA 1.9 CTA rule applies here, lines in spoken English; replaces the old A/B/C/D patterns):**
+- **CTA rotation, LONG + Short (user, 2026-12-22: every Common DNA 1.9 CTA rule applies here, lines in spoken English; replaces the old A/B/C/D patterns):**
   - Rotate the type, never the same type twice in a row: Subscribe / Follow only, Comment only, both, Soft / Zero-CTA (debate question or a closing scene with no ask).
   - Mid-roll (sometimes, about 1 in 3): one short line right after a strong hook or twist. If it asks to subscribe, the end is Comment only or Soft / Zero-CTA.
   - Use a line below (it may be changed a little for the topic). Never the same line in scripts close to each other; write the codes in the `05` log. Name a next video only if it really exists. Each CTA once per script.

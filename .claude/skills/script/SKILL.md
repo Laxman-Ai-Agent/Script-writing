@@ -6,14 +6,14 @@ description: Telugu narration script writer for Health Decode, Zumba Fitness and
 # Telugu Narration Script Writer
 
 ## Status
-**Common DNA (all channels, read FIRST): `script-system/surya/surya_dna.md` Module 1-2** (single DNA, user 2026-12-10: shared style). Its Module S is only for a "surya" request. Channel file wins on conflict.
+**Common DNA (all channels, read FIRST): `script-system/surya/surya_dna.md` Module 1-2** (single DNA, user 2026-12-10: shared style). Its Module S is only for a "surya" request. Channel file wins on conflict. **Every channel follows it, CTA 1.9 included, LONG + Short (user 2026-12-22)**; the English channels apply the same rules in English.
 
 | Category | Rules folder (channel-only rules; never read another channel's folder) |
 |---|---|
 | Health Decode | `script-system/health-decode/` (6 files: writingdna, 02-style-examples, 03-ymyl-and-structure, 04-shorts-tts-blacklist, 05-past-scripts-log, 06-banned-words) |
 | Zumba Fitness | `script-system/zumba-fitness/` (same 6 files, fitness version; run steps below with this folder) |
 | The Dark World | `script-system/dark-world/` (6 files: writingdna, 02-style-examples, 03-monetization-and-structure, 04-shorts-tts-blacklist, 05-past-scripts-log, 06-banned-words) |
-| Behind The Names | `script-system/behind-the-names/` (2026-12-21: same 6 files, Dark World shape but narration in natural human-sounding ENGLISH, not Telugu; Common DNA only for shape, its Telugu-language rules skipped; biography topics; long = own opinion mandatory, Short = none; never sync with dark-world/) |
+| Behind The Names | `script-system/behind-the-names/` (2026-12-21: same 6 files, Dark World shape but narration in natural human-sounding ENGLISH, not Telugu; Common DNA followed in full incl. CTA 1.9, only its Telugu-language rules skipped; biography topics; long = own opinion mandatory, Short = none; never sync with dark-world/) |
 | Deep Think | `script-system/deep-think/` (2026-12-21: same as Behind The Names (English, human-sounding, Dark World shape) but science / tech explainer topics; never sync with other folders) |
 | Epic Mythology | `script-system/epic-mythology/` (writingdna.md EMPTY: no rules yet, ask the user; not wired into check.py/sheet.py yet) |
 - A channel whose folder has no rules: do NOT write scripts for it; ask the user for rules. Never reuse any old rule, old script style, `sample script/`, earlier scripts or anything from git history.

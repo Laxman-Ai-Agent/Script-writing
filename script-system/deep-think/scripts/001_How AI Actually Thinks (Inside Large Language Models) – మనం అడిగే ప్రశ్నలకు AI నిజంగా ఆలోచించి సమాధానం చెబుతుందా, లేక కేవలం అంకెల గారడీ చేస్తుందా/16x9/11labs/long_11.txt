@@ -1,0 +1,1 @@
+The third one is easily the strangest. When the model added two numbers together, it ran two different paths at once. One path made a rough estimate of the total. The other worked out the last digit exactly. But when asked how it did the sum, Claude just described the method from school... carry the one. Its explanation did not match what was actually happening inside.

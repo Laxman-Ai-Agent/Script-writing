@@ -2,4 +2,4 @@ The idea isn't new. In the late 1980s, a Caltech engineer called Carver Mead bui
 
 By 2014, IBM had a chip called TrueNorth, funded by the US defence research agency, DARPA. It packed one million artificial neurons and ran on about seventy milliwatts. That's roughly what a hearing aid uses.
 
-Now you might be wondering... if these chips sip so little power, why are we still burning so much on ordinary ones? Fair question. The answer is mostly software.
+So if these chips sip so little power, why are we still burning so much on ordinary ones? The answer is mostly software.

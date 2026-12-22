@@ -1,0 +1,1 @@
+And in 2014, remember that motto? Mark changed it. Move fast and break things became move fast with stable infrastructure. Even he could see that breaking things gets expensive when billions of people depend on you.

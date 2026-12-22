@@ -1,0 +1,9 @@
+His first big project was the Google Toolbar. That was a small search box that sat inside your web browser, so you could search Google from anywhere. It worked. Lots of people used it.
+
+But Sundar saw a problem. The browser itself belonged to someone else. Microsoft owned Internet Explorer, and it could make its own search the default anytime it wanted. So he argued for something bigger... Google should build its own browser.
+
+Not everyone liked that idea. Eric Schmidt, Google's chief executive back then, later said he wasn't interested at first. He'd seen the old browser wars and didn't want that fight. But the founders, Larry Page and Sergey Brin, backed it, and Schmidt came round after seeing a working version.
+
+Chrome came out in 2008. Over the next few years, it became the most used browser in the world.
+
+Now you might be wondering, a lot of people build good products. Why him for the top job? Fair question. The answer is in what came next.

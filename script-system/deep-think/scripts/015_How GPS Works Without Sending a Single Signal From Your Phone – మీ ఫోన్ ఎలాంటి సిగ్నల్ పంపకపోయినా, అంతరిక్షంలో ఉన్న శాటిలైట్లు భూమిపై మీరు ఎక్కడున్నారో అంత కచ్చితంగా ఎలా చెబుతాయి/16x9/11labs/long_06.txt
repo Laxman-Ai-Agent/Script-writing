@@ -1,0 +1,3 @@
+Sounds tiny. But remember, each millionth is about three hundred metres. Left alone, your position would drift by more than ten kilometres a day, according to Physics Today. So engineers set every satellite clock to tick slightly slow before launch. Once it's in orbit, it ticks at exactly the right speed.
+
+This clever system does have a weak spot. By the time a GPS signal reaches the ground, it's extremely faint. A stronger signal nearby can drown it out, which is called jamming. Or someone can send a fake one, which is called spoofing. OPSGROUP, which tracks problems for pilots, says spoofing was hitting about fifteen hundred flights a day by late 2024.

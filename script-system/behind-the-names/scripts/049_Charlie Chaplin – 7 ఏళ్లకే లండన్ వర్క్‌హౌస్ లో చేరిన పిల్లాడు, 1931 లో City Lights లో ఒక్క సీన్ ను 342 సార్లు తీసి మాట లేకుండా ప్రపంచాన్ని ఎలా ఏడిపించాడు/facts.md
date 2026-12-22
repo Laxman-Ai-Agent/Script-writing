@@ -1,0 +1,25 @@
+# Facts - Charlie Chaplin (researched 2026-12-22)
+
+| Claim | Source URL(s) | Confidence |
+|---|---|---|
+| Born 16 April 1889, London; mother Hannah and father Charles Sr were music hall performers; father mostly absent | https://en.wikipedia.org/wiki/Charlie_Chaplin ; https://www.workhouses.org.uk/Chaplin/ | High |
+| 1894, age five: Hannah lost her voice at the Canteen in Aldershot, Charlie sang in her place; sang "Jack Jones", coins thrown, joked he would pick up the money first | https://en.wikipedia.org/wiki/Hannah_Chaplin ; https://www.history.com/articles/9-things-you-may-not-know-about-charlie-chaplin | High (his own later account) |
+| May 1896, age seven: Newington workhouse with mother and half-brother Sydney; then school at Hanwell for orphans and destitute children, June 1896 to January 1898 (about 18 months); twice in a workhouse before nine | https://www.workhouses.org.uk/Chaplin/ ; https://www.history.com/articles/9-things-you-may-not-know-about-charlie-chaplin ; https://en.wikipedia.org/wiki/Charlie_Chaplin | High |
+| Hannah admitted to Cane Hill asylum 15 Sept 1898, readmitted 9 May 1903 (Charlie just 14) | https://en.wikipedia.org/wiki/Hannah_Chaplin ; https://en.wikipedia.org/wiki/Charlie_Chaplin | High |
+| He credited his pantomime skill to his mother's mimicry and observation | https://www.charliechaplin.com/en/articles/216-Charlie-s-Mother-Hannah-Chaplin | High |
+| Eight Lancashire Lads (professional debut), Billy the page boy in Sherlock Holmes at about twelve, Fred Karno took him to the US in 1910 and again in 1912 | https://www.charliechaplin.com/en/articles/21-Overview-of-His-Life | High |
+| Keystone film contract late 1913, 150 dollars a week | https://www.charliechaplin.com/en/articles/21-Overview-of-His-Life | High |
+| Tramp costume: "I wanted everything to be a contradiction" (autobiography); baggy pants, tight coat, small hat, big shoes; Kid Auto Races at Venice, Feb 1914 = first film released with it | https://en.wikipedia.org/wiki/Charlie_Chaplin ; https://www.charliechaplin.com/en/articles/21-Overview-of-His-Life ; https://en.wikipedia.org/wiki/The_Tramp | High |
+| Mutual 1916: 670,000 dollars for a year, 12 short films (age 26-27, birthday that spring; age left out of script) | https://www.pbs.org/wgbh/americanexperience/features/pickford-charlie-chaplin-1889-1977 ; https://en.wikipedia.org/wiki/Charlie_Chaplin | High |
+| United Artists 1919 with Mary Pickford, Douglas Fairbanks, D. W. Griffith | https://www.pbs.org/wnet/americanmasters/charlie-chaplin-biographical-timeline/14049 ; https://en.wikipedia.org/wiki/Charlie_Chaplin | High |
+| July 1919 first son lived three days; ten days later auditioning child actors; The Kid (1921) with Jackie Coogan, drew on his own London childhood | https://en.wikipedia.org/wiki/The_Kid_(1921_film) ; https://tcm.com/articles/silent/62578/the-kid-1921 | High |
+| 1921 brought his mother to California, cared for until she died in August 1928 (house location disputed) | https://www.charliechaplin.com/en/articles/216-Charlie-s-Mother-Hannah-Chaplin ; https://en.wikipedia.org/wiki/Hannah_Chaplin | High |
+| City Lights: filmed Dec 1928 - Sept 1930; "give the talkies three years, that's all"; if the Tramp spoke English the worldwide audience would shrink | https://en.wikipedia.org/wiki/City_Lights ; https://www.charliechaplin.com/en/articles/21-Overview-of-His-Life | High |
+| 342 takes for the flower girl scene (Guinness); problem = how the blind girl takes the Tramp for a rich man; answer = car door slam | https://nofilmschool.com/city-lights-retakes-chaplin ; https://www.tcm.com/articles/70849/the-unknown-chaplin-episode-two ; https://en.wikipedia.org/wiki/City_Lights | High |
+| Premiere 30 Jan 1931 Los Angeles, Einstein his guest; Chaplin wrote that Einstein wiped his eyes at the end; over 4 million rentals vs 1.5 million budget | https://www.charliechaplin.com/en/articles/21-Overview-of-His-Life ; https://en.wikipedia.org/wiki/City_Lights | High |
+| Modern Times 1936: world heard his voice for the first time, a nonsense song | https://www.charliechaplin.com/en/films/6-Modern-Times | High |
+| The Great Dictator 1940: first spoken dialogue film; ending speech unpopular with some, Best Picture and Best Actor nominations | https://en.wikipedia.org/wiki/Charlie_Chaplin | High |
+| Sept 1952: re-entry permit revoked while at sea for the Limelight premiere, allegations on politics and morals; FBI file near 2,000 pages, no hard proof of communist ties; paternity suit widely covered | https://www.history.com/articles/charlie-chaplin-controversies-exile ; https://www.charliechaplin.com/en/articles/21-Overview-of-His-Life | High |
+| Lived in Switzerland; 10 April 1972 honorary Oscar, 12-minute standing ovation, longest in Academy history; died 25 Dec 1977, age 88 | https://en.wikipedia.org/wiki/Charlie_Chaplin ; https://todayinclh.com/?p=1766 | High |
+
+Not used (conflicting or unverified): father's death date, Karno joining year, living alone in the attic at 14, look-alike contest story.

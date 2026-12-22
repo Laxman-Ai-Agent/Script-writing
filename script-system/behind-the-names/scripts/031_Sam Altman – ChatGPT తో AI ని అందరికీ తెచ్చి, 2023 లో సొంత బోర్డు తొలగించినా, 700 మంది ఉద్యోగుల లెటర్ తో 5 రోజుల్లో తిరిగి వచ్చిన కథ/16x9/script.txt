@@ -1,0 +1,55 @@
+It's Friday, the seventeenth of November, 2023. Sam Altman is in Las Vegas, in town for a Formula One race. The night before, his co-founder Ilya Sutskever had asked him to join a video call at noon. He joins. And within minutes, the board of his own company tells him he's fired.
+
+This isn't some small startup. It's OpenAI, the company behind ChatGPT. That app had pulled in around a hundred million users in about two months. The board's public reason fit in one line. He had not been, in their words, consistently candid in his communications.
+
+Five days later... he was back in charge. That's all in OpenAI's own announcements. So how does a CEO get pushed out of a company he helped build, on a single call? Who brought him back? And what did those five days really change? Let's go back a little first.
+
+Sam Altman was born in Chicago in 1985 and grew up in St. Louis. He got his first computer, an Apple Macintosh, when he was about eight. He went to Stanford to study computer science... and left after two years.
+
+The reason was Loopt, a small app that let you share your location with friends. In 2005, it joined the first group at Y Combinator. Y Combinator gives young founders a little money and a lot of advice, for a small piece of the company.
+
+Loopt never really took off. In 2012 it sold for about forty-three million dollars, roughly what investors had put in. Not a disaster. Not a win either.
+
+But Y Combinator had noticed him. In 2014, its co-founder Paul Graham picked Altman, then twenty-eight, to run the whole program.
+
+Now let's go to December 2015. Altman, Elon Musk, Greg Brockman, Ilya Sutskever and a few others start OpenAI. And they set it up in an unusual way. It's a nonprofit. A nonprofit is an organisation that doesn't exist to make money for owners. It exists for a mission. Here, the mission was to build very advanced AI that benefits everyone.
+
+That choice matters for the rest of the story. In a normal company, the owners pick the board. At OpenAI, the nonprofit board was in charge of everything... and it didn't answer to investors. Its duty was to the mission, not to profit.
+
+The problem was cost. Training big AI models needs huge computers, and huge computers need huge money. So in 2019, OpenAI added a company under the nonprofit that could take outside investment. There was a limit on how much profit those investors could ever make. That same year, Microsoft put in one billion dollars. Altman left Y Combinator and became OpenAI's CEO.
+
+Then came the thirtieth of November, 2022. OpenAI released ChatGPT as a simple research preview. Within days, people everywhere were using it to write emails, fix code and do homework. In January 2023, Microsoft followed with a much bigger deal, reported at around ten billion dollars. Altman was now one of the best-known faces in technology.
+
+Which brings us back to that Friday call.
+
+Six people sat on the board. Two of them were Altman and Greg Brockman, the board chair. The other four were Sutskever, the Quora CEO Adam D'Angelo, the researcher Helen Toner, and the tech entrepreneur Tasha McCauley. Those four voted him out. Brockman was removed as chair the same day, and he quit a few hours later. Microsoft, the biggest investor, reportedly got about a minute's warning.
+
+The board named Mira Murati, the chief technology officer, as interim CEO. Interim means temporary. It's someone holding the seat until a permanent choice is made.
+
+And this is where the story turns. Almost at once, investors and staff started pushing to bring Altman back. On Sunday, he walked into OpenAI's office wearing a visitor's badge. He posted a photo of it and wrote that it was the first and last time he'd ever wear one.
+
+But that night, the talks broke down, and the board picked a different interim CEO. For a few hours, it looked really over.
+
+Then on Monday morning, Microsoft's CEO Satya Nadella announced something new. Altman and Brockman would join Microsoft to lead a new AI research team. And inside OpenAI, something even bigger was happening. More than seven hundred of its roughly seven hundred and seventy employees signed a letter. It said they might quit and follow Altman to Microsoft unless the board stepped down.
+
+One of the names on that letter was Ilya Sutskever. The same man who had set up Friday's call. That day, he posted that he deeply regretted his part in the board's actions.
+
+At that point, the board was trying to run a company whose people were ready to leave. Late on Tuesday night, the twenty-first, OpenAI announced a deal in principle. Altman would come back as CEO. A new board would start with three names. Bret Taylor as chair, the economist Larry Summers, and Adam D'Angelo, the only member of the old board who stayed. Friday to Tuesday. Five days.
+
+People inside OpenAI later gave those days a nickname. They called it the blip.
+
+So was the board simply wrong? The answer is more mixed than the headlines made it sound.
+
+In March 2024, a law firm called WilmerHale finished an outside review of more than thirty thousand documents. The firm found a real breakdown of trust between the old board and Altman. The board had acted within its powers, it said, but his conduct did not require removal. And the board had moved fast, without giving him a chance to answer. Altman rejoined the board that same month.
+
+Some people say this proves the firing was a mistake. Others point to Helen Toner. In 2024, she said the board learned about ChatGPT's launch on Twitter. Bret Taylor, the new chair, said the review didn't support her account. So the two sides still tell it differently.
+
+Let's put it together. A Stanford dropout builds an app that only breaks even, then runs the most famous startup program in the world. He helps start a nonprofit meant to keep powerful AI in careful hands. Its board removes him on one video call... and its own employees bring him back inside five days.
+
+The lesson here is a quiet one. Who holds power on paper and who holds it in real life aren't always the same.
+
+The part I find hardest to ignore is how that board was built. It had real power to say no to its own CEO. That was the whole point of the nonprofit design. And when it finally used that power, the decision lasted five days. I think the real weight had already moved to the staff and the partners, not to the rules on paper. Whatever you think of the board's reasons, a check that can be undone in one weekend isn't much of a check.
+
+So what do you think... did the old board go wrong by firing him so fast, or by giving in so soon?
+
+That Sunday, he walked in with a visitor's badge. By Tuesday night, the office was his again.

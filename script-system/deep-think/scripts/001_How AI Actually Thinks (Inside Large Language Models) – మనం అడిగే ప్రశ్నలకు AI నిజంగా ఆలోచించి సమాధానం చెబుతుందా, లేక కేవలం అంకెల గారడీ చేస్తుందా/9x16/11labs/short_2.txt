@@ -1,5 +1,5 @@
-The same study found something else. When writing a rhyming poem, the model picked the rhyme word first and then built the line to reach it. So a model trained only to guess the next word was planning ahead.
+The same study found something else, too. When writing a rhyming poem, the model picked the rhyme word first, and then built the line just to reach it. So a model trained only to guess the next word was actually planning ahead.
 
-Think about that. A machine built to predict text can plan a poem and do sums its own way. It still gets its own method wrong.
+Think about that... a machine built to predict text can plan a poem and do sums its own way, yet it still gets its own method wrong.
 
-Is that real thinking, or a very convincing copy of it? Drop your answer below... and follow along for more of what's really going on inside the machine.
+Is that real thinking, or just a very convincing copy of it? Drop your answer below... and follow along for more of what's really going on inside the machine.

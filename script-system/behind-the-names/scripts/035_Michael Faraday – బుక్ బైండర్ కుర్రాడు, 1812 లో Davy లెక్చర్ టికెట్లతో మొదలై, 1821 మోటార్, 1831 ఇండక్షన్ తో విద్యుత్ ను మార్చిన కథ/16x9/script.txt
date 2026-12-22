@@ -1,0 +1,73 @@
+In 1813, the Royal Institution in London hired a new assistant. His job was to clean the equipment, wash the glassware, and set up experiments for someone else's lectures. He was twenty-one. He'd had only a few years of basic school. And he knew almost no maths.
+
+That young man was Michael Faraday... and the electric motor, the generator and the transformer all go back to his work. That's not a legend. It's in his own lab notebooks, which the Royal Institution still keeps.
+
+Somewhere along the way, he'd also turn down one of the biggest honours British science could offer. Twice. We'll get to that.
+
+So how does a poor boy with no degree end up changing how the world uses electricity? Who opened the door for him? And why did that same person later seem to stand in his way? Let's open the first page.
+
+Faraday was born on 22 September 1791, in a poor part of south London. His father was a blacksmith who was often too unwell to work. Money was always short. Michael learned to read, write and do simple sums... and that was the end of his schooling.
+
+At fourteen, he became an apprentice to a man named George Riebau. Riebau sold books and bound them. A bookbinder is someone who stitches loose pages together and fixes a cover on them. So all day, Faraday had books passing through his hands.
+
+And he didn't just bind them. He read them.
+
+One was an encyclopedia with a long article on electricity. Another was a book called Conversations on Chemistry, written by Jane Marcet. He tried the simple experiments himself, with whatever cheap bits he could buy. Riebau didn't stop him. If anything, he encouraged it.
+
+Then, in 1812, a customer did something small that changed everything.
+
+His name was William Dance. He gave Faraday tickets to four lectures by Humphry Davy. Davy was the most famous chemist in Britain at the time.
+
+Faraday sat in the audience and wrote down everything. Back home, he wrote the notes out again, neatly, and added drawings. Then he did the one thing he really knew how to do... he bound them into a book.
+
+He sent that book to Davy, with a letter asking for any job in science.
+
+Davy wrote back in December 1812. He was kind. But he had nothing to offer.
+
+By then Faraday was binding books for another master, and he hated it.
+
+Early in 1813, that changed. Davy's lab assistant was dismissed after a fight. Davy remembered the young man with the handmade book. In March, Faraday got the job.
+
+A few months later, Davy left on a long trip across Europe with his wife. He took Faraday along as his helper. But Davy's valet stayed behind. A valet is a personal servant who looks after a gentleman's clothes and daily needs. So Faraday was asked to do that job too.
+
+Lady Davy treated him like a servant for much of the way. In letters home, he complained about it more than once. But he stayed. And on that trip, he met scientists like André-Marie Ampère and Alessandro Volta. They returned in April 1815.
+
+In 1820, a Danish scientist named Hans Christian Oersted showed that an electric current can move a compass needle. So electricity and magnetism were linked somehow. Nobody knew exactly how.
+
+On 3 September 1821, in a basement lab at the Royal Institution, Faraday set up a magnet in a bowl of mercury. He hung a wire into it and sent a current through. The wire started to circle the magnet. Round and round, without stopping.
+
+Electricity had been turned into steady motion. That's the basic idea inside every electric motor today, from a ceiling fan to a mixer.
+
+But this is where the story gets uncomfortable.
+
+Another scientist, William Wollaston, had been working on a very similar idea. Faraday published without mentioning him. Some members of the Royal Society felt he'd used Wollaston's idea without credit. Faraday said he hadn't, and went to Wollaston to explain. Wollaston accepted it. But the talk didn't fully go away.
+
+In 1824, Faraday was elected to the Royal Society. The vote passed with just one against. Davy was the Society's president by then. Many historians think that vote was his... but nobody can prove it.
+
+Faraday kept working anyway. In 1825 he became director of the lab. Then came 1831.
+
+On 29 August, Faraday wound two coils of wire on opposite sides of an iron ring. He sent a current through one coil. A needle on the other coil jumped... but only for a moment. It moved when he switched the current on, and again when he switched it off. Never in between.
+
+That was the clue. A changing magnetic force creates electricity. That's called induction. His ring was the first transformer.
+
+A few weeks later, he spun a copper disc between the ends of a magnet and got a steady current. That was the first generator. Nearly every power station on earth works on that same idea.
+
+Now, here's the odd part. Faraday couldn't write his ideas as equations. He didn't have the maths. So he drew them instead. He imagined invisible lines of force spreading around magnets and wires. Today we'd call that a field... the space around a magnet where its pull can be felt.
+
+Then, in the 1850s and 1860s, a young Scottish physicist named James Clerk Maxwell did the maths. He turned Faraday's drawings into equations. Those equations are still the base of physics students learn today.
+
+Later in life, Faraday's memory began to fail, and he slowly stepped back from work. Queen Victoria gave him a house at Hampton Court in 1858. He died there on 25 August 1867.
+
+And that honour he turned down? He was offered the presidency of the Royal Society. Twice. He said no both times. He also wanted a plain grave, and he's buried in Highgate Cemetery, not among the famous names in Westminster Abbey.
+
+So, a blacksmith's son who read the books he bound. Four free tickets, one handmade book, a job washing glassware... and then the motor and the generator.
+
+People still argue about Davy. Some say he grew jealous and held Faraday back once the student started to outshine him. Others point out that Davy gave him the job in the first place. And Faraday spoke of Davy with respect all his life.
+
+Sometimes the skill that gets you through the door isn't the one people expect.
+
+I think the real turning point isn't the iron ring or the spinning wire. It's that book of lecture notes. Anyone can be handed a ticket. Faraday took the only skill he had, binding books, and used it to make himself impossible to ignore. That one move gave a poor apprentice a way into a world built for gentlemen.
+
+So what do you think... was Davy the man who opened the door for Faraday, or the man who later tried to hold it shut?
+
+The iron ring from that August day in 1831 is still kept at the Royal Institution in London. Two coils of wire, wrapped by a bookbinder's hands.

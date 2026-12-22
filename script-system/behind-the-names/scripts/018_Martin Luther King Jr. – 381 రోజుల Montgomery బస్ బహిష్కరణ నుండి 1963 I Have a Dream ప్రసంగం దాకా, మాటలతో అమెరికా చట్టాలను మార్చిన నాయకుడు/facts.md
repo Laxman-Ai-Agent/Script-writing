@@ -1,0 +1,24 @@
+# Facts: Martin Luther King Jr. (#018)
+
+| Claim | Source URL(s) | Confidence |
+|---|---|---|
+| Born 15 January 1929, Atlanta, as Michael King; father renamed both Martin Luther in 1934 | https://kinginstitute.stanford.edu/king-resources/major-king-events-chronology-1929-1968 | high |
+| Lost a white childhood friend once school began (segregation) | https://kinginstitute.stanford.edu/publications/autobiography-martin-luther-king-jr | high |
+| Entered Morehouse College at 15 (1944); Crozer seminary; Boston University PhD 1955 | https://www.nobelprize.org/prizes/peace/1964/king/biographical/ | high |
+| 1954 pastor of Dexter Avenue Baptist Church, Montgomery | https://www.nobelprize.org/prizes/peace/1964/king/biographical/ | high |
+| Rosa Parks arrested 1 Dec 1955; boycott 5 Dec 1955 to 20 Dec 1956, 381 days (some sources 382) | https://kinginstitute.stanford.edu/montgomery-bus-boycott ; https://thekingcenter.org/series/history-the-montgomery-bus-boycott-began-and-continued-for-381-days-mlk-accepts-leadership-and-becomes-the-president-of-the-montgomery-improvement-assoc/ | high |
+| King, 26, elected president of Montgomery Improvement Association; chosen partly because he was new in town (his autobiography); ~20 minutes to prepare Holt Street speech | https://content.time.com/time/specials/packages/article/0,28804,2025265_2025267_2025285,00.html ; https://kinginstitute.stanford.edu/publications/autobiography-martin-luther-king-jr | high |
+| 30 Jan 1956 explosive on his porch during a meeting; Coretta + baby Yolanda unhurt; armed crowd; King: "We cannot solve this problem through violence"; crowd went home | https://kinginstitute.stanford.edu/kings-home-bombed ; https://www.history.com/articles/martin-luther-king-jr-home-bombing-nonviolence | high |
+| Supreme Court upheld bus ruling late 1956; boycott ended 20 Dec 1956; rode integrated bus next day | https://kinginstitute.stanford.edu/montgomery-bus-boycott | high |
+| 20 Sep 1958 attacked with letter opener at Harlem book signing (Stride Toward Freedom); blade near aorta; "if he had sneezed" he would have died; letter from White Plains High School ninth-grade girl glad he didn't sneeze; recalled in 3 April 1968 Memphis speech | https://kinginstitute.stanford.edu/publications/autobiography-martin-luther-king-jr/chapter-12-brush-death ; https://www.history.com/articles/martin-luther-king-1958-assassination-attempt ; https://kinginstitute.stanford.edu/curry-izola-ware | high |
+| 1959 trip to India to study Gandhi's non-violence | https://kinginstitute.stanford.edu/king-resources/major-king-events-chronology-1929-1968 | high |
+| 1963 Birmingham arrest; Letter from Birmingham Jail begun in newspaper margins, answering eight white clergymen ("unwise and untimely"); "Injustice anywhere is a threat to justice everywhere" | https://kinginstitute.stanford.edu/letter-birmingham-jail | high |
+| Fire hoses and dogs used on young marchers, Birmingham 1963, on national TV | https://kinginstitute.stanford.edu/birmingham-campaign | high |
+| 28 Aug 1963 March on Washington, about 250,000 people; Mahalia Jackson "Tell them about the dream, Martin"; dream section not in prepared text (some details disputed, AJC) | https://www.npr.org/2023/08/28/1196283064/looking-back-on-martin-luther-kings-i-have-a-dream-speech-60-years-later ; https://www.arts.gov/stories/blog/2016/remembering-mahalia-jackson ; https://theconversation.com/gospel-singer-mahalia-jackson-made-a-suggestion-during-the-1963-march-on-washington-and-it-changed-a-good-speech-to-a-majestic-sermon-on-an-american-dream-212067 | high (wording varies) |
+| Civil Rights Act 1964 | https://kinginstitute.stanford.edu/civil-rights-act-1964 | high |
+| Nobel Peace Prize 1964 at 35, youngest man then; gave prize money (54,123 dollars) to the movement | https://www.nobelprize.org/prizes/peace/1964/king/biographical/ ; https://kinginstitute.stanford.edu/nobel-peace-prize | high |
+| Selma March 1965, troopers attacked marchers on Edmund Pettus Bridge; march to Montgomery; Voting Rights Act Aug 1965 | https://kinginstitute.stanford.edu/selma-montgomery-march | high |
+| Gallup Aug 1966: 63 percent unfavorable, about a third favorable | https://news.gallup.com/poll/20920/martin-luther-king-jr-revered-more-after-death-than-before.aspx ; https://www.pewresearch.org/short-reads/2023/08/10/how-public-attitudes-toward-martin-luther-king-jr-have-changed-since-the-1960s/ | high |
+| Spoke against Vietnam War 1967, lost some allies | https://kinginstitute.stanford.edu/beyond-vietnam | high |
+| Memphis sanitation strike 1968; 3 April speech; 4 April 1968 Lorraine Motel balcony, lost his life to gunfire, age 39 | https://kinginstitute.stanford.edu/king-resources/major-king-events-chronology-1929-1968 | high |
+| Ella Baker: the movement made Martin, not Martin the movement | https://kinginstitute.stanford.edu/baker-ella-josephine | medium |

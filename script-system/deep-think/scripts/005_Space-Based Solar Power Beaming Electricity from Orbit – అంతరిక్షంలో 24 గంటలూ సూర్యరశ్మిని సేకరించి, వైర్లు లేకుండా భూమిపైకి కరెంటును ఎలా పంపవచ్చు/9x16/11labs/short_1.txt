@@ -1,3 +1,3 @@
-Space-based solar power means catching sunlight in orbit and sending it down to Earth with no wires. And the idea isn't new. An engineer named Peter Glaser laid it out in the journal Science back in 1968.
+Space-based solar power means catching sunlight in orbit and sending it down to Earth with no wires. And the idea isn't new. An engineer named Peter Glaser laid it out in the journal Science back in nineteen sixty-eight.
 
 Up at about thirty-six thousand kilometres, a solar panel faces the sun almost all the time. No night, no clouds, no dust. The satellite turns that power into microwaves and beams it down to a huge field of antennas called a rectenna. The rectenna turns those waves back into electricity for the grid.

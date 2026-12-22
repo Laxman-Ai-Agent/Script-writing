@@ -1,5 +1,5 @@
-When the AI company Anthropic looked inside its model, Claude, it found something odd. The model couldn't correctly explain how it does simple maths.
+When the A. I. company Anthropic looked inside its model, Claude, they found something genuinely odd. The model couldn't actually explain how it does simple maths.
 
-In a 2025 study, researchers traced the model's steps while it added two numbers. Inside, it ran two paths at the same time. One path made a rough guess of the total. The other worked out only the last digit, exactly. Put together, they gave the right answer.
+In a twenty twenty-five study, researchers traced the model's steps while it added two numbers together. Inside, it ran two paths at the exact same time. One path made a rough guess of the total. The other worked out only the last digit, exactly. Put together, they gave the right answer.
 
-So how did the model say it solved it? When asked, Claude described the method we all learned in school... add the ones, carry the one, then add the tens. That's not what was happening inside it at all. It gave the explanation that sounds normal for people, because that's the kind of text it learned from.
+So how did the model say it solved it? When asked, Claude just described the method we all learned in school... add the ones, carry the one, then add the tens. That wasn't what was happening inside at all. It simply gave the explanation that sounds normal to people, because that's the kind of text it learned from.

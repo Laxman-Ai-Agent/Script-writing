@@ -1,3 +1,3 @@
 Newer planes are changing parts of this story. The Boeing 787 doesn't use bleed air at all. Electric compressors, powered by generators on the engines, pull in outside air and pressurize it directly. Boeing also set its cabin altitude at six thousand feet instead of eight. And because its fuselage is mostly carbon fibre composite, the cabin can hold more moisture than older metal planes. Boeing's engineers told Flightglobal they chose six thousand feet because it gave the best value for the cost.
 
-Some people say every long flight should feel like that. Others point out that a lower cabin altitude needs a stronger, heavier fuselage, and older metal planes can't simply be switched over.
+So why doesn't every plane do this? A lower cabin altitude needs a stronger, heavier fuselage, and older metal planes can't simply be switched over.

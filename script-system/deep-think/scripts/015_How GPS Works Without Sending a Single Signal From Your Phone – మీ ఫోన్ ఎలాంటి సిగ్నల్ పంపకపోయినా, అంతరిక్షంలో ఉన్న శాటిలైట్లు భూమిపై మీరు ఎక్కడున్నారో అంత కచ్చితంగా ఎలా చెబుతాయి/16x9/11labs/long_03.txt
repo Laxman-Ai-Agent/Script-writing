@@ -1,0 +1,5 @@
+Now here's the core idea, and it's simpler than it sounds. Every GPS satellite keeps broadcasting two things. This is where I am... and this is the exact moment I sent this message. Your phone hears it and checks when it arrived. That gap tells it how far away the satellite is.
+
+Think of a thunderstorm. You see the lightning, then count the seconds until the thunder. More seconds means the storm is further away. GPS does the same thing with radio waves moving at the speed of light. A signal from twenty thousand kilometres up reaches you in roughly one fifteenth of a second.
+
+One distance alone isn't enough. It only tells your phone it's somewhere on a giant invisible ball around that satellite. Add a second satellite, and the two balls cross in a ring. A third narrows that ring down to a point. This is called trilateration. It simply means finding a spot by measuring its distance from several known points.

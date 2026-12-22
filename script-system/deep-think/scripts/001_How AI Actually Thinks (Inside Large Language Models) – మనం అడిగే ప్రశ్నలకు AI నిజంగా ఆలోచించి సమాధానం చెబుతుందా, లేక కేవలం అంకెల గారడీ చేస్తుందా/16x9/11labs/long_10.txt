@@ -1,0 +1,1 @@
+The second surprise was reasoning in steps. When asked for the capital of the state where Dallas is, the model first worked out Texas internally. Only then did it jump to Austin. That is two hops, not just one memorised fact.

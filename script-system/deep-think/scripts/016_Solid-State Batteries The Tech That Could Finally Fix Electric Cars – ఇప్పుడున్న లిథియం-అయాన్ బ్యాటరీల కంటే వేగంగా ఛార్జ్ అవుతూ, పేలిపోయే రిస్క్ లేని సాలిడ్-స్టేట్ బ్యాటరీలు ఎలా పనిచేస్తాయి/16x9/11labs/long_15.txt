@@ -1,0 +1,1 @@
+The solid layer was supposed to stop those spikes like a wall. In practice, many solid layers crack, and the spikes find a way through. A 2026 study by Oxford, the Diamond Light Source and Switzerland's Paul Scherrer Institute looked at why. They found the current pushes lithium from the tip of a spike into the solid layer itself... and that makes the layer more brittle.

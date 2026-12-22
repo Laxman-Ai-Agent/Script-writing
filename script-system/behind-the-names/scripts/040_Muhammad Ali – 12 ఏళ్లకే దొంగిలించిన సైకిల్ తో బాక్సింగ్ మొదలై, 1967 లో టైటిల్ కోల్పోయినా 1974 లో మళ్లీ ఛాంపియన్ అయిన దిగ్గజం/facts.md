@@ -1,0 +1,21 @@
+# Facts - Muhammad Ali (#040)
+
+| Claim | Source URL(s) | Confidence |
+|---|---|---|
+| Born Cassius Marcellus Clay Jr., 17 Jan 1942, Louisville, Kentucky; father sign painter, mother domestic worker | https://www.history.com/articles/10-things-you-may-not-know-about-muhammad-ali ; https://alicenter.org/boxing-timeline/ | high |
+| Oct 1954, age 12, bicycle stolen; reported to officer Joe E. Martin, who ran a gym and began coaching him ("learn how to fight first") | https://olympics.com/en/news/muhammad-ali-olympic-gold ; https://en.wikipedia.org/wiki/Joe_E._Martin ; https://www.si.com/boxing/2016/06/04/muhammad-ali-dead-career-start-stolen-bike | high |
+| 1960 Rome Olympics light heavyweight gold at 18; fear of flying | https://olympics.com/en/news/muhammad-ali-olympic-gold ; https://www.yahoo.com/news/muhammad-ali-conquered-fears-win-first-big-title-090205813.html | high |
+| 1975 autobiography says he threw the medal into the Ohio River; disputed, likely lost, no proof | https://jimcrowmuseum.ferris.edu/question/2005/august.htm ; https://www.history.com/articles/10-things-you-may-not-know-about-muhammad-ali | medium (disputed, labelled) |
+| 1996 Atlanta: lit Olympic flame; Samaranch gave replacement gold during basketball intermission | https://olympics.com/en/news/muhammad-ali-olympic-gold ; https://www.history.com/articles/10-things-you-may-not-know-about-muhammad-ali | high |
+| 25 Feb 1964 Miami Beach beat Sonny Liston as huge underdog; Liston did not answer the bell for round 7 | https://bleacherreport.com/articles/2570652-ranking-the-10-biggest-upsets-in-the-history-of-heavyweight-boxing ; https://www.nbcdfw.com/news/sports/muhammad-alis-fight-history/2102044/ | high |
+| Joined Nation of Islam 1964, took name Muhammad Ali | https://www.history.com/articles/muhammad-ali-vs-the-united-states-of-america ; https://firstamendment.mtsu.edu/article/clay-v-united-states/ | high |
+| Asked for conscientious objector status on religious grounds, denied | https://abajournal.com/magazine/article/feb_20_1967_muhammad_alis_appeal_rejected_by_draft_board ; https://daily.jstor.org/how-muhammad-ali-prevailed-as-a-conscientious-objector | high |
+| 28 Apr 1967 Houston induction center, refused to step forward three times; stripped of title | https://www.si.com/boxing/2020/04/28/this-day-sports-history-muhammad-ali-refuses-induction-army-stripped-title ; https://www.history.com/articles/muhammad-ali-vs-the-united-states-of-america | high |
+| June 1967 jury convicted after ~21 minutes; 5 years prison + 10,000 dollar fine; free on appeal, passport taken, banned from boxing | https://www.history.com/articles/muhammad-ali-vs-the-united-states-of-america ; https://www.fjc.gov/sites/default/files/trials/U.S._v._Clay_Muhammad_Ali%27s_Fight.pdf | high |
+| Return Oct 1970 vs Jerry Quarry, Atlanta (~3.5 years out) | https://www.nbcdfw.com/news/sports/muhammad-alis-fight-history/2102044/ ; https://constitutioncenter.org/blog/alie28099s-supreme-court-decision-was-biggest-victory | high |
+| 8 Mar 1971 lost to Joe Frazier, Madison Square Garden, first pro loss (knocked down in 15th) | https://constitutioncenter.org/blog/alie28099s-supreme-court-decision-was-biggest-victory ; https://www.nbcdfw.com/news/sports/muhammad-alis-fight-history/2102044/ | high |
+| 28 Jun 1971 Clay v. United States 8-0, Marshall recused (earlier government role) | https://en.wikipedia.org/wiki/Clay_v._United_States ; https://www.loc.gov/item/usrep403698 | high |
+| 30 Oct 1974 Kinshasa, Zaire, KO of unbeaten George Foreman in round 8, rope-a-dope, Ali underdog, age 32 | https://www.history.com/articles/rumble-in-the-jungle-muhammad-ali-george-foreman ; https://boxrec.com/wiki/index.php/George_Foreman_vs._Muhammad_Ali | high |
+| 1975 Manila vs Frazier; 1978 lost to Spinks, won rematch = first three-time heavyweight champion; retired 1981, 56-5 | https://www.nbcdfw.com/news/sports/muhammad-alis-fight-history/2102044/ ; https://alicenter.org/boxing-timeline/ | high |
+| 1984 Parkinson's syndrome diagnosis | https://olympics.com/en/news/muhammad-ali-olympic-gold ; https://www.history.com/articles/10-things-you-may-not-know-about-muhammad-ali | high |
+| 2005 Presidential Medal of Freedom; died 3 June 2016, age 74 | https://alicenter.org/boxing-timeline/ ; https://www.history.com/articles/10-things-you-may-not-know-about-muhammad-ali | high |

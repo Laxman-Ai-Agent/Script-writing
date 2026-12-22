@@ -1,0 +1,3 @@
+Allen rushed to show Gates. They both felt the same thing. This was the start, and if they waited, someone else would get there first. So they contacted MITS and said they had a version of BASIC for the Altair. BASIC is a simple programming language, the kind that lets ordinary people give a computer instructions. That was the promise. Now they had to make it true.
+
+They didn't even own an Altair. So Allen set up Harvard's big computer to act like the Altair's chip. Gates wrote most of BASIC itself, squeezing it into a tiny amount of memory. They worked for about eight weeks, often through the night.

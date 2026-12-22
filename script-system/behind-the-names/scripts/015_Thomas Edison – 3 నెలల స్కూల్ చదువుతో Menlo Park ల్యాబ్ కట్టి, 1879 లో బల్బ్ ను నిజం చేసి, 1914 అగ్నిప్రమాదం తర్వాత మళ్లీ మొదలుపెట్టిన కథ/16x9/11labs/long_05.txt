@@ -1,0 +1,7 @@
+That's where the thousand failures idea comes from. But it wasn't one man alone in a room. Charles Batchelor did much of the hands-on testing. Francis Upton, a mathematician, worked out the numbers.
+
+In October 1879, they tried a cotton thread baked into carbon. It glowed for about thirteen hours. On the last night of that year, crowds came by train to see the lab lit up.
+
+But a bulb on its own is useless. With no wires and no power station, it's just a glass ornament. He wasn't really selling bulbs. He was selling the whole system. In 1882, he switched on the Pearl Street Station in Manhattan, one of the first central power stations anywhere.
+
+And this is where his strength started to work against him. Edison's system used direct current, or DC, where power flows one way. Its rival, alternating current, or AC, flips direction many times a second. That makes it far easier to send over long distances.

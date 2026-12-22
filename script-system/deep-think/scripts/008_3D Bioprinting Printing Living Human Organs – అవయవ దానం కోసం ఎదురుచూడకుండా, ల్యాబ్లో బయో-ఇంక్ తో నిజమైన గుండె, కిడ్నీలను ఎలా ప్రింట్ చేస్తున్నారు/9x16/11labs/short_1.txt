@@ -1,3 +1,3 @@
-Scientists can now print living human tissue... but a printed heart still can't beat. That's the strange state of 3D bioprinting right now. A bioprinter works like a normal 3D printer, except its ink is a soft gel full of living cells. In 2019, a team at Tel Aviv University printed a heart from a patient's own cells, with chambers and tiny vessels. It was the size of a rabbit's heart. Its cells could twitch, but it couldn't pump.
+Scientists can now print living human tissue... but a printed heart still can't beat. That's the strange state of three D bioprinting right now. A bioprinter works like a normal three D printer, except its ink is a soft gel full of living cells. In twenty nineteen, a team at Tel Aviv University printed a heart from a patient's own cells, with chambers and tiny vessels. It was the size of a rabbit's heart. Its cells could twitch, but it couldn't pump.
 
 So what's stopping a full-size heart or kidney?

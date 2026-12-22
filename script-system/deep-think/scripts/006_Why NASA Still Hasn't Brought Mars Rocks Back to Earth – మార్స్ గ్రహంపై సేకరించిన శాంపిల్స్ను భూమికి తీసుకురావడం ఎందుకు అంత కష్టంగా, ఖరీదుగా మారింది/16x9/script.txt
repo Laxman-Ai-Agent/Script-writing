@@ -6,7 +6,7 @@ First, why not just study the rocks on Mars? Perseverance does carry cameras, la
 
 That's why NASA picked Jezero. Billions of years ago, this crater held a lake, with a river pouring in and dropping mud and sand. On Earth, places like that are where tiny life leaves its marks. Perseverance landed there in February twenty twenty-one with forty-three sample tubes, each one about the size of a marker pen.
 
-Now comes the hard part. Getting rocks to Mars is something we've done many times. Getting anything off Mars has never been done.
+Now comes the hard part. Getting machines to Mars is something we've done many times. Getting anything off Mars has never been done.
 
 The plan, worked out by NASA and the European Space Agency, was a relay race across space. Step one, a lander would touch down near the rover and take the tubes. Step two, a small rocket on that lander would launch them into orbit around Mars. That rocket is called the Mars Ascent Vehicle. It's about three metres tall and weighs around four hundred and fifty kilograms. NASA says it would be the first rocket ever launched from another planet. Step three, a European spacecraft circling Mars would catch the sealed container and fly it home. Think of catching a football in the dark.
 

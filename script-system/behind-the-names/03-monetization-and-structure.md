@@ -60,7 +60,55 @@ Two scripts per TOPIC:
 
 **5.0c Ending (LONG):**
 - Recap in fresh words (key turns of the story) → callback to the hook image if it fits → one lesson line → own opinion (mandatory) → debate question.
-- **CTA rotation (same as Dark World, 2026-12-21):** never the same ending template or CTA wording in a row (YouTube repetitious-content risk). Pick one per script, check `05`: **A)** a short subscribe line in the middle tied to the story (after the hook or a big fact) + only a comment question at the end; **B)** a short opinion question in the middle + a short subscribe at the end; **C)** one light CTA only (comment question or subscribe, not both); **D)** no CTA, end on the story itself. Each CTA at most once per script. Robot lines are banned in spirit: "Don't forget to like, share and subscribe", "Smash that like button", "Join our family", "Let me know in the comments below".
+- **CTA rotation, LONG (user, 2026-12-22: every Common DNA 1.9 CTA rule applies here, lines in spoken English; replaces the old A/B/C/D patterns):**
+  - Rotate the type, never the same type twice in a row: Subscribe / Follow only, Comment only, both, Soft / Zero-CTA (debate question or a closing scene with no ask).
+  - Mid-roll (sometimes, about 1 in 3): one short line right after a strong hook or twist. If it asks to subscribe, the end is Comment only or Soft / Zero-CTA.
+  - Use a line below (it may be changed a little for the topic). Never the same line in scripts close to each other; write the codes in the `05` log. Name a next video only if it really exists. Each CTA once per script.
+
+**Subscribe / Follow only**
+- S1 If you don't want to miss stories like this, subscribe right now.
+- S2 If you liked this story, hit subscribe. It really does help us.
+- S3 For more real lives like this one, follow the channel.
+- S4 Subscribe and turn on the bell, so the next story reaches you first. Thank you!
+- S5 Want more stories like this? Don't forget to subscribe. Thanks for watching.
+- S6 If surprising true stories are your thing, subscribe now.
+- S7 We've got more hidden stories coming, so subscribe and stay ready.
+- S8 For stories that surprise you like this, tap that follow button once.
+- S9 The next name has a secret too. Subscribe so it finds you.
+- S10 We keep telling stories like this, so join us and subscribe.
+
+**Comment only**
+- C1 Tell me what you think about this in the comment box below.
+- C2 Are you with the first side or the second? Write your answer in the comments.
+- C3 Has something like this ever happened to you? Share it in the comments.
+- C4 Which name should we cover next? Comment below and we'll get to it.
+- C5 Had you heard this one before today? Comment yes or no.
+- C6 Which part stayed with you the most? Put it in the comments.
+- C7 Did this change how you see the name? Share that below.
+- C8 Tell me whose story to open next. The most requested one gets a video.
+- C9 Give me your opinion in the comments, with one reason.
+- C10 So what's your answer? Write it below.
+
+**Both**
+- B1 Comment and tell me how this story felt, and subscribe for more like it.
+- B2 Would you have done it differently? Say so in the comments, and follow so you don't miss the next one.
+- B3 Got a question about this? Ask below. And if you're new here, subscribe.
+- B4 If a friend would enjoy this, share it. Then drop your thoughts below and follow.
+- B5 Had you noticed this side of the story? Comment below, then subscribe. See you next time.
+- B6 Ask me anything about this in the comments, and subscribe for more deep stories.
+- B7 Share this with a friend and comment your view. If you're new, subscribe.
+- B8 Which moment hit you hardest? Put it in the comments, and follow. See you in the next one.
+- B9 Do you buy that, or want more proof? Comment below, and subscribe for more real stories.
+- B10 Now it's your turn. Write your answer below, and subscribe to come along with us.
+
+**Mid-roll**
+- M1 Quick one. If stories like this are your thing, subscribe right now.
+- M2 By the way, if you're enjoying this, hit subscribe. It helps a lot.
+- M3 Before we go on, follow the channel if you love true stories like this.
+- M4 If you'd like these stories to reach you first, subscribe and tap the bell.
+- M5 If you want more of the story behind famous names, subscribe now.
+- M6 Enjoying this so far? A quick subscribe would mean a lot.
+
 - Vary the ending type: a question about the future, something the viewer can use, a surprising limit or unsolved part, a short personal view.
 
 ### 5.1 Retention & visual anchors

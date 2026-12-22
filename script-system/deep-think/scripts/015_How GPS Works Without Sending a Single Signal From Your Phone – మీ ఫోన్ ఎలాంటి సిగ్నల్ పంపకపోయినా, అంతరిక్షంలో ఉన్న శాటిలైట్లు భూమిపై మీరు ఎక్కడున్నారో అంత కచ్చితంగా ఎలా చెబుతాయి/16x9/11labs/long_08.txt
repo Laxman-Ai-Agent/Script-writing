@@ -1,0 +1,5 @@
+So that's the silent phone, explained. A little over thirty satellites keep broadcasting where they are and when they spoke. Your phone just listens, times four of those messages, and works out the rest. Einstein's effect is quietly cancelled before launch. And all of it rests on a signal fainter than you'd guess.
+
+Being exact isn't enough. A system the whole world leans on also has to be hard to fool. Here's where I land. I think the clocks and the maths are solved problems. The open problem is trust. A signal this faint can be faked from the ground, and planes are already seeing it. So in my view, backup systems and harder-to-fake signals should be treated like basic roads, not a luxury.
+
+Now over to you. Should India push hard to finish NavIC, or just rely on a mix of GPS, Galileo and the rest? Share your view in the comments. And if this changed how you look at that little blue dot, a subscribe helps me make the next one.

@@ -1,5 +1,5 @@
 Now, this is where most explanations go wrong. They say a quantum computer checks every answer at once and just picks the right one. If that were true, it would be easy. The problem is, when you read a qubit, you get only one result. Zero or one. Everything else is gone.
 
-So the real skill is something called interference. Interference is what happens when waves meet. Two waves can add up and grow bigger, or cancel each other out. Noise-cancelling headphones use the same idea.
+So the real skill is something called interference. Interference is what happens when waves meet. Two waves can add up and grow bigger, or cancel each other out. Noise-cancelling headphones use the exact same idea.
 
 A quantum program is built so the paths leading to wrong answers cancel each other... and the paths to the right answer get stronger. When you finally look, the right answer is the one most likely to show up. That's why Scott Aaronson, a computer scientist at the University of Texas, keeps pushing back on the every-answer-at-once story.

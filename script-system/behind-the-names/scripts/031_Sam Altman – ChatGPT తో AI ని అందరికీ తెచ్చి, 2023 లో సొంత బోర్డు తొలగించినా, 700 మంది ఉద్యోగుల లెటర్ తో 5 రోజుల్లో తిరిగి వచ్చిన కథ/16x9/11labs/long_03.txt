@@ -1,0 +1,5 @@
+Now let's go to December 2015. Altman, Elon Musk, Greg Brockman, Ilya Sutskever and a few others start OpenAI. And they set it up in an unusual way. It's a nonprofit. A nonprofit is an organisation that doesn't exist to make money for owners. It exists for a mission. Here, the mission was to build very advanced AI that benefits everyone.
+
+That choice matters for the rest of the story. In a normal company, the owners pick the board. At OpenAI, the nonprofit board was in charge of everything... and it didn't answer to investors. Its duty was to the mission, not to profit.
+
+The problem was cost. Training big AI models needs huge computers, and huge computers need huge money. So in 2019, OpenAI added a company under the nonprofit that could take outside investment. There was a limit on how much profit those investors could ever make. That same year, Microsoft put in one billion dollars. Altman left Y Combinator and became OpenAI's CEO.

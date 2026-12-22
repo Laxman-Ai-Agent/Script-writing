@@ -20,10 +20,10 @@ But there's a catch. Air that cold holds almost no water. So cabin humidity usua
 
 Newer planes are changing parts of this story. The Boeing 787 doesn't use bleed air at all. Electric compressors, powered by generators on the engines, pull in outside air and pressurize it directly. Boeing also set its cabin altitude at six thousand feet instead of eight. And because its fuselage is mostly carbon fibre composite, the cabin can hold more moisture than older metal planes. Boeing's engineers told Flightglobal they chose six thousand feet because it gave the best value for the cost.
 
-Some people say every long flight should feel like that. Others point out that a lower cabin altitude needs a stronger, heavier fuselage, and older metal planes can't simply be switched over.
+So why doesn't every plane do this? A lower cabin altitude needs a stronger, heavier fuselage, and older metal planes can't simply be switched over.
 
 So, one breath at your seat goes on quite a trip. Thin, freezing air gets squeezed hot inside the engine. The packs cool it down, the valve holds the pressure, and the filters clean what goes round again. Every two or three minutes, it's all new air. That calm breath started as minus fifty outside, and was hotter than boiling water just seconds before it reached you.
 
-The machines that matter most are often the ones you never notice. To me, the real trade-off here isn't safety, because pressurization has been working for over eighty years. It's comfort against weight. I think a six thousand foot cabin should become the normal choice on long flights. Composite bodies have made it far cheaper to build than it used to be.
+The machines that matter most are often the ones you never notice. Safety isn't really the argument anymore, because pressurization has been working for over eighty years. What's left is comfort against weight. I think a six thousand foot cabin should become the normal choice on long flights. Composite bodies have made it far cheaper to build than it used to be.
 
-So what do you think... should airlines make lower, moister cabins standard even if tickets cost a bit more, or is today's eight thousand feet good enough? Tell me which side you're on in the comments.
+Think about your next long flight. Would you pay a bit more for a lower, moister cabin, or is today's eight thousand feet good enough? I'm curious what you'd pick, so leave it in the comments.

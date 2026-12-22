@@ -1,0 +1,7 @@
+In March 2014, Satya Nadella had been Microsoft's boss for just seven weeks. And at his first big press event, he showed off Office... running on Apple's iPad.
+
+For years, Microsoft had kept its best software tied to Windows. The idea was simple. If you wanted Office, you bought a Windows machine. Now the new CEO was handing it to a rival.
+
+So why would he help the competition? Because the company was missing the future. Phones belonged to Apple and Google, and Microsoft's share price was still below where it had been in 1999.
+
+His plan had a name from day one... mobile first, cloud first. Go wherever people already are, and sell them Microsoft's cloud, called Azure. A cloud here means renting computing power over the internet instead of buying your own machines.

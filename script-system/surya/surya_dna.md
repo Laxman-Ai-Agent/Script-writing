@@ -1,5 +1,5 @@
 # COMMON DNA - all channels (Surya explainer base + Think Deep words)
-**Single DNA (user, 2026-12-10):** Health Decode, Zumba Fitness, The Dark World మూడూ ముందు ఈ file చదవాలి, తర్వాత తమ folder (`script-system/<channel>/`). ఈ file = అందరికీ ఒకే style (voice, hooks, transitions, hard word rule, sentence formation, repetition, word bank, ending shape). Channel file = ఆ channel కి మాత్రమే ఉండే rules (opinion అవునా కాదా, YMYL / monetization, TTS లిపి, CTA, `06` banned words). **రెండింటి మధ్య తేడా వస్తే channel file గెలుస్తుంది.** Style మార్పు ఇక్కడ ఒక్క చోట చేస్తే మూడు channels కి వర్తిస్తుంది; channel rule ఆ channel file లోనే.
+**Single DNA (user, 2026-12-10):** Health Decode, Zumba Fitness, The Dark World మూడూ ముందు ఈ file చదవాలి, తర్వాత తమ folder (`script-system/<channel>/`). ఈ file = అందరికీ ఒకే style (voice, hooks, transitions, hard word rule, sentence formation, repetition, word bank, ending shape, CTA 1.9). Channel file = ఆ channel కి మాత్రమే ఉండే rules (opinion అవునా కాదా, YMYL / monetization, TTS లిపి, `06` banned words). **రెండింటి మధ్య తేడా వస్తే channel file గెలుస్తుంది.** Style మార్పు ఇక్కడ ఒక్క చోట చేస్తే మూడు channels కి వర్తిస్తుంది; channel rule ఆ channel file లోనే.
 Sources: `surya_prakash.txt` (8 Arun Surya Teja explainers, 2026-12-05), `updated_script.txt` (10 Think Deep scripts, 2026-12-10; user: ఆ పదాలన్నీ script లో వాడుకోవచ్చు). Module S = user "surya" style అడిగినప్పుడు మాత్రమే (channels వాడవు).
 
 ## SYSTEM EXECUTION DIRECTIVE
@@ -89,15 +89,68 @@ Sources: `surya_prakash.txt` (8 Arun Surya Teja explainers, 2026-12-05), `update
 - Viewer తో: `ఎక్కడో విన్నట్టు ఉంది కదా?`, `మీకు గుర్తుందా?`, `పిక్నిక్ కి వెళ్తున్నట్టు ఉంది కదా?` (ఊహించిన దానికి వ్యతిరేకంగా జరిగే ముందు).
 - Reaction (channel file అనుమతిస్తేనే): `బాబోయ్`, `మతి పోతుంది`, `నిశ్చేష్టులయ్యారు`, `అయోమయంలో పడ్డారు`, `కలవర పెట్టే`, `చెవుల్లో మారుమోగుతాయి`. ఏ channel లోనూ వద్దు (భయపెట్టేవి): `గుండె దడదడలాడుతుంది`, `ఒళ్ళు జలదరిస్తుంది`, `ఊపిరాడదు`.
 - Opinion / debate words (`నా దృష్టిలో`, `మీరేమంటారు?`): opinion అనుమతించే channel లో మాత్రమే (channel file).
-- `ఊహించుకోండి` script కి ఒక్కసారి; `ఒక్కసారి ఆలోచించండి` ఎప్పుడూ వద్దు.
+- `ఊహించుకోండి` script కి ఒక్కసారి; `ఒక్కసారి ఆలోచించండి` ముగింపు line (1.9 #31, #37) లో మాత్రమే.
 
 ### 1.8 Recap & Ending (shape)
 1. Recap chain: `ఇప్పుడు జరిగిందంతా ఒకసారి చూద్దాం` భావం (wording ప్రతిసారీ మార్చాలి) → `ముందు ...` → `తర్వాత ...` → `చివరికి ...`.
 2. **Question + punch + summary (2026-12-10, user #007 edit):** viewer ప్రశ్న (`మరి ... నా?`) → punch జవాబు (`కాదు!`) → summary opener + ఒక వాక్యంలో సారాంశం. Openers rotate: `సింపుల్‌గా చెప్పాలంటే...`, `అంటే...`, `మొత్తానికి...`, `చివరికి లెక్క ఇదే...`, `ఇదే అసలు కథ...`, `సో...`.
 3. Content close line (కావాలంటే): hook image కి callback punch ("... ఆ ఇసుక ఒక్క రహస్యాన్ని కూడా బయట పెట్టలేదు.") లేదా channel అనుమతించే practical line.
-4. Channel line (Doctor line / opinion / lesson) + CTA: channel file + `03` / `04` మాత్రమే.
-5. **(Dark World కి ఇది వర్తించదు: `dark-world/03` 5.0c లో A/B/C/D CTA rotation, user 2026-12-21.)** **మధ్యలో subscribe CTA (user, 2026-12-17; LONG scripts, అప్పుడప్పుడు - ప్రతి script లో కాదు):** script మధ్యలో, ఆ క్షణంలో చెప్తున్న content కి సహజంగా కలిపి ఒక చిన్న subscribe line ("ఇలాంటి విషయాలు ఇంకా తెలుసుకోవాలంటే ఛానల్ ని సబ్స్క్రైబ్ చేయండి..." భావం, wording ప్రతిసారీ మార్చాలి). **మధ్యలో పెడితే చివర్లో subscribe మళ్ళీ వద్దు** - చివర్లో కేవలం comment అడిగే simple line తో ముగించాలి.
-6. **CTA పూర్తి verb తో (user correction.txt, 2026-12-11):** `... ఫాలో!` ❌ → `... ఫాలో అవ్వండి!`; `మీ జవాబు కామెంట్ లో...` ❌ → `మీ జవాబు కామెంట్ లో రాయండి...`. Open ప్రశ్నకి `మీ ఎంపిక` కాదు `మీ అభిప్రాయం`. ప్రశ్న, CTA మధ్య `...` pause.
+4. Channel line (Doctor line / opinion / lesson): channel file + `03` / `04` మాత్రమే. తర్వాత CTA / ముగింపు: 1.9.
+5. **CTA పూర్తి verb తో (user correction.txt, 2026-12-11):** `... ఫాలో!` ❌ → `... ఫాలో అవ్వండి!`; `మీ జవాబు కామెంట్ లో...` ❌ → `మీ జవాబు కామెంట్ లో రాయండి...`. Open ప్రశ్నకి `మీ ఎంపిక` కాదు `మీ అభిప్రాయం`. ప్రశ్న, CTA మధ్య `...` pause.
+
+### 1.9 CTA & Ending (user, 2026-12-22; Telugu channels మూడూ, LONG + Short; పాత CTA pools, A/B/C/D patterns అన్నిటి బదులు ఇదే. Behind The Names, Deep Think LONG: ఇవే rules, English lines వాటి `03` 5.0c లో; English Shorts: తమ `04`)
+- **ప్రతి script లో ఒకే CTA వద్దు.** రకం మారుస్తూ: Subscribe / Follow మాత్రమే, Comment మాత్రమే, రెండూ, Soft / Zero-CTA (ఆలోచింపజేసే line లేదా punch). Video tone కి సరిపోయేది ఎంచుకో.
+- **Mid-roll CTA (అప్పుడప్పుడు):** బలమైన hook లేదా twist అయిన వెంటనే, content లో సహజంగా కలిపి ఒక చిన్న Subscribe లేదా Comment line. మధ్యలో Subscribe అడిగితే చివర్లో **Comment మాత్రమే లేదా Soft / Zero-CTA**; Subscribe మళ్ళీ వద్దు.
+- **Style:** కింది approved lines లాంటి మాట్లాడే Telugu + English. ఒక line తీసుకుని topic కి కొంచెం మార్చొచ్చు; robot లా వద్దు. ఒకే వాక్యం వరుస scripts లో వద్దు: channel `05` log చూసి వేరే రకం, వేరే line; వాడినది log లో రాయాలి (`CTA: mid #7 + end #12` లా).
+- **లిపి:** ఇక్కడ English లో ఉన్న పదాలు కూడా script లో తెలుగు లిపిలోనే (`04` Module 7: `subscribe` → `సబ్‌స్క్రైబ్`, `comment` → `కామెంట్`).
+- `next video` లో ఫలానా topic అని చెప్పే line ఆ video నిజంగా ఉంటేనే.
+- **Health Decode / Zumba లో వాడకూడనివి** (medical doubts / సొంత ఆరోగ్య అనుభవం / ఫలితం హామీ): 13, 22, 23, 26, 33, 34, 39.
+
+**1. Subscribe / Follow మాత్రమే**
+- #1 ఇలాంటి ఇంట్రెస్టింగ్ facts miss అవ్వకుండా ఉండాలంటే, ఇప్పుడే subscribe చేసుకోండి!
+- #2 ఈ video మీకు నచ్చితే, subscribe button నొక్కి మాకు support చేయండి.
+- #3 డైలీ ఇలాంటి quick updates కోసం వెంటనే మా channel ని follow అవ్వండి.
+- #4 నేను చేసే ప్రతి video ముందుగా మీ దగ్గరికి రావాలంటే, subscribe చేసుకొని bell icon ఆన్‌లో పెట్టుకోండి. అప్పుడు నేను video upload చేసినప్పుడు మీకు notification వస్తుంది. Thank you!
+- #5 ఇంకా ఇలాంటి videos కావాలంటే, subscribe చేసుకోవడం మర్చిపోకండి! Thank you for watching..
+- #6 ఇలాంటి crazy facts కోసం ఇప్పుడే subscribe చేసుకోండి!
+- #7 ఇలాంటి hidden logic, science mysteries కోసం మన channel subscribe చేసుకొని ready గా ఉండండి.
+- #8 రెగ్యులర్‌గా ఇలాంటి mind-blowing facts కోసం, ఆ follow button ని ఒకసారి ట్యాప్ చేయండి!
+- #9 నెక్స్ట్ video లో ఇంతకంటే పెద్ద mystery ని decode చేద్దాం... అది మీ వరకు రావాలంటే subscribe చేసుకొని bell icon press చేయండి.
+- #10 మనం ఇలాంటి interesting topics మీద videos చేస్తూనే ఉంటాం, సో join అవ్వండి—subscribe చేసుకోవడం మర్చిపోకండి!
+
+**2. Comment మాత్రమే**
+- #11 దీని గురించి మీ opinion ఏంటో కింద comment box లో చెప్పండి.
+- #12 మీరు ఫస్ట్ ఆప్షన్‌కి support చేస్తారా లేక సెకండ్ ఆప్షన్‌కా? మీ answer comment లో రాయండి!
+- #13 మీకు ఎప్పుడైనా ఇలాంటి experience ఎదురైందా? మీ experience ని comments లో share చేయండి.
+- #14 నెక్స్ట్ video ఏ topic మీద కావాలో కింద comment చేయండి, తప్పకుండా చేస్తాము.
+- #15 ఈ విషయం మీకు ముందే తెలుసా? 'Yes' లేదా 'No' అని comment లో చెప్పండి.
+- #17 ఇందులో మీకు నచ్చిన point ఏంటి? Comment లో పెట్టండి.
+- #18 ఇది కేవలం science ఆ, లేక మనం అర్థం చేసుకోలేని వేరే reason ఉందా? మీ opinion ఏంటో comments లో చెప్పండి.
+- #19 ఈ విషయం మీకు ముందే నిజం అనిపించిందా, లేక ఇప్పుడు clarity వచ్చిందా? కింద share చేయండి.
+- #20 నెక్స్ట్ ఏ mystery లేదా topic గురించి decode చేయాలో comment చేయండి... ఎక్కువ మంది అడిగిన దాని మీద video చేస్తాను!
+
+**3. Subscribe + Comment రెండూ**
+- #21 ఈ video మీకు ఎలా అనిపించిందో comment చేయండి, అలాగే ఇలాంటి videos కోసం subscribe చేసుకోండి.
+- #22 మీ దగ్గర దీనికి వేరే solution ఉందా? Comment లో చెప్పండి, అండ్ అలాంటి cool ideas miss అవ్వకుండా follow అవ్వండి.
+- #23 ఏమైనా doubts ఉంటే కింద అడగండి, నేను reply ఇస్తాను. మన channel కి కొత్త వాళ్లైతే వెంటనే subscribe చేసుకోండి.
+- #24 ఈ విషయం మీ friend కి కూడా ఉపయోగపడుతుంది అనుకుంటే share చేయండి, మీ thoughts comment చేసి, follow అవ్వండి.
+- #25 మీరు ఈ topic ని ఎప్పుడైనా notice చేశారా? కింద comment లో రాయండి. మరి నెక్స్ట్ ఇంట్రెస్టింగ్ video తో మళ్ళీ కలుద్దాం, subscribe చేసుకోవడం మర్చిపోకండి!
+- #26 ఈ topic మీద మీ doubt ఏదైనా ఉంటే comment లో అడగండి, అండ్ ఇలాంటి deep-dive videos కోసం subscribe చేసుకోండి.
+- #27 ఈ fact మీ friend కి share చేసి, మీ thought comment చేయండి. కొత్త వాళ్లైతే subscribe చేసుకోండి!
+- #28 ఇందులో మీకు బాగా నచ్చిన point ఏది? కింద comment చేయండి. మళ్ళీ next video లో కలుద్దాం, అప్పటిదాకా follow అవ్వడం మర్చిపోకండి.
+- #29 మీరు దీన్ని నమ్ముతారా లేక ఇంకా proof కావాలా? Comment లో చెప్పండి. మరిన్ని real facts కోసం subscribe చేసుకొని bell icon ఆన్ చేయండి.
+- #30 ఓకే, ఇప్పుడు మీ వంతు—దీని మీద మీ answer కింద రాయండి. అలాగే మనతో travel చేయాలంటే ఇప్పుడే subscribe చేసుకోండి!
+
+**4. Soft / Zero-CTA ముగింపు** (36 లో comment ఉంది కాబట్టి అది Comment కింద చూడాలి)
+- #31 కొన్నిసార్లు మనం చూసేది, నిజంగా జరిగేది ఒకటి కాదు... ఒక్కసారి ఆలోచించండి. Thank you for watching..
+- #33 సరిగ్గా అర్థమైతే, ఇదే మన life లో చాలా పెద్ద change తెస్తుంది. See you in the next one!
+- #34 మరి ఈ situation లో మీరు ఉంటే ఏం చేసేవారు? ఒక్క నిమిషం మీ మనసులో ఆలోచించుకోండి.
+- #35 చివరికి, ఈరోజు మనం నేర్చుకున్నది ఒక్కటే—సరైన time లో సరైన decision తీసుకోవడం. Bye!
+- #36 సైన్స్ దగ్గర దీనికి ఇంకా full answer లేదు... బహుశా కొన్ని secrets అలానే ఉండటమే బెటరేమో. దీనిపై మీ opinion comment లో చెప్పండి.
+- #37 ఇదంతా విన్న తర్వాత, మనం రోజు చూసే world ఎంత వేరుగా ఉందో ఒకసారి ఆలోచించండి.
+- #38 చివరికి, problem బయట కాదు... మనం దాన్ని చూసే angle లో ఉంది.
+- #39 అలా, ఒక చిన్న doubt ఎన్నో పెద్ద answers ని బయటపెట్టింది. అంతే ఈరోజుకి—next episode లో మళ్ళీ కలుద్దాం.
+- #40 అంటే మనం అనుకున్నంత simple కాదు ఇది... అసలు game ఇప్పుడే మొదలైంది!
 
 ---
 

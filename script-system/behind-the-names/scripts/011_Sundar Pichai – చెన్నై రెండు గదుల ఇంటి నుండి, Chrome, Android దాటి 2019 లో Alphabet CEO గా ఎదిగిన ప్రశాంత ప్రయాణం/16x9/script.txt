@@ -1,0 +1,61 @@
+It's the first of April, 2004. Mountain View, California. A young engineer from Chennai is sitting through yet another job interview at Google. And the interviewers keep asking him the same thing... what do you think of Gmail?
+
+He doesn't know what to say. Google announced Gmail that very day, and he honestly thinks it's an April Fool's joke.
+
+That man was Sundar Pichai. Eleven years later, he was running Google. Fifteen years later, he was running Alphabet, the company that owns Google, YouTube and a lot more. He told that Gmail story himself, back at his old college in India, in 2017.
+
+So how does a boy who grew up without a phone end up running one of the biggest companies on earth? He wasn't a founder. He wasn't the loudest person in the room. So what did he actually do? Let's start in a small apartment in Chennai.
+
+Sundar was born in Madurai in 1972 and grew up in Chennai. His father, Regunatha Pichai, was an electrical engineer at a British company called GEC. His mother, Lakshmi, had worked as a stenographer. A stenographer is someone who writes down spoken words very fast, in a kind of shorthand.
+
+The family lived in a two-room apartment. Sundar and his younger brother slept in the living room. There was no car. On the rare family outing, all four of them squeezed onto his father's Lambretta scooter.
+
+For years, there was no telephone either. The family waited a long time for one, and it finally came when Sundar was around twelve. Then something small happened. He found he could remember every number he ever dialled.
+
+He's said in interviews that he grew up with very little... even waiting hours for water. And he saw how one new machine in the house could change the whole family's day. That idea stayed with him.
+
+He studied metallurgical engineering at IIT Kharagpur. Metallurgy is the study of metals, how they're made and how they behave. It's also where he met Anjali, the woman he later married.
+
+Then came a scholarship to Stanford, in California. Here's the part he told the world in 2020, in an online graduation speech on YouTube. His father spent about a year's salary on that first plane ticket to America. It was the first time Sundar had ever flown.
+
+America wasn't cheap. A phone call home cost more than two dollars a minute. A backpack cost about what his dad earned in a month back in India.
+
+He'd planned to do a PhD. He left that plan and took a job at Applied Materials, a company that makes the machines used to build computer chips. Later he did an MBA at Wharton, and worked at McKinsey, advising big companies.
+
+And then, in 2004, came that interview day with the Gmail question. He got the job.
+
+His first big project was the Google Toolbar. That was a small search box that sat inside your web browser, so you could search Google from anywhere. It worked. Lots of people used it.
+
+But Sundar saw a problem. The browser itself belonged to someone else. Microsoft owned Internet Explorer, and it could make its own search the default anytime it wanted. So he argued for something bigger... Google should build its own browser.
+
+Not everyone liked that idea. Eric Schmidt, Google's chief executive back then, later said he wasn't interested at first. He'd seen the old browser wars and didn't want that fight. But the founders, Larry Page and Sergey Brin, backed it, and Schmidt came round after seeing a working version.
+
+Chrome came out in 2008. Over the next few years, it became the most used browser in the world.
+
+Now you might be wondering, a lot of people build good products. Why him for the top job? Fair question. The answer is in what came next.
+
+In 2013, Google handed him Android too, the software that runs most of the world's phones. In 2014, he became head of almost all of Google's products. He kept getting more, and he kept it running without public fights.
+
+So here's a question for you, before we go on. Would you rather work for a boss who's loud and fast, or one who's quiet and steady? Hold that answer for a minute.
+
+In August 2015, Google reorganised itself under a new parent company called Alphabet. Larry Page moved up to run Alphabet. And Sundar Pichai became the chief executive of Google.
+
+In December 2019, Page and Brin stepped back from their roles. Sundar became the boss of Alphabet as well. The boy from the two-room apartment was now running both.
+
+Then came the real test. Late in 2022, OpenAI released ChatGPT, and the whole world started talking to a chatbot. Many people asked a simple question... where was Google?
+
+In February 2023, Google showed off its own chatbot, called Bard. In one of its own ads, Bard gave a wrong answer about a space telescope. Reuters spotted it. Alphabet lost about one hundred billion dollars in market value in a single day.
+
+Critics said Google had become too slow and too careful. And the man at the top was known for being careful.
+
+But the story didn't stop there. Google put its AI work together under one name, Gemini, and pushed it into search, cloud and phones. In September 2025, Alphabet was worth three trillion dollars for the first time. In January 2026, it briefly touched four trillion, and Bloomberg reported that Apple's next AI models would be built on Gemini.
+
+So people still argue about him. Some say his calm, careful style cost Google the early lead in chatbots. Others point out that under him, the company grew bigger than it had ever been.
+
+Let's put it together. A boy who waited years for a phone. A father who spent a year's pay on one ticket. Then a young man who thought Gmail was a joke... and who now runs the company that made it. He got there by spotting the problem early, like the browser, and by staying steady when things went wrong.
+
+Sometimes the person who keeps the room calm is the one who holds it together.
+
+I think the slow start on chatbots in 2023 was a real mistake, and it cost Google a lot. But to me, the bigger story is what happened after. He didn't panic, he didn't throw people under the bus, and within about two years the company was worth more than ever. That kind of recovery says more about a leader than one bad ad.
+
+So what do you think... in a fast race like AI, is a calm, careful leader a strength, or a risk? Got a question about this? Ask below. And if you're new here, subscribe.

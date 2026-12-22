@@ -1,5 +1,5 @@
-The third is breaking certain codes. In 1994, a mathematician named Peter Shor showed that a big enough quantum computer could crack the encryption that protects online banking. In 2025, Google researcher Craig Gidney estimated it would take just under a million qubits. Willow has a hundred and five. Still, the US standards agency NIST released new quantum-safe encryption standards in August 2024, just to be ready.
+The third is breaking certain codes. In nineteen ninety-four, a mathematician named Peter Shor showed that a big enough quantum computer could crack the encryption that protects online banking. In twenty twenty-five, Google researcher Craig Gidney estimated it would take just under a million qubits. Willow has a hundred and five. Still, the U. S. standards agency NIST released new quantum-safe encryption standards in August twenty twenty-four, just to be ready.
 
-For games, email or videos, your laptop will stay faster and cheaper. A quantum computer isn't a better laptop. It's a special tool for special problems.
+For games, email, or videos, your laptop will stay faster and cheaper. A quantum computer isn't a better laptop. It's a special tool for special problems.
 
-So when will it be useful? People don't agree. Google's quantum team said in early 2025 that it expects real applications within five years. Nvidia's boss, Jensen Huang, said that same January that very useful ones could be fifteen to thirty years away. He later softened that.
+So when will it be useful? People don't agree. Google's quantum team said in early twenty twenty-five that it expects real applications within five years. Nvidia's boss, Jensen Huang, said that same January that very useful ones could be fifteen to thirty years away. He later softened that.

@@ -1,0 +1,40 @@
+In January 1975, two young men told a computer company they had software ready for its brand new machine. They didn't. Not a single line of it was written yet. One of them was a nineteen-year-old Harvard student named Bill Gates. The other was his school friend, Paul Allen. The Computer History Museum still keeps the paper tape they ended up making, dated March 1975. So how did a promise they couldn't keep yet turn into Microsoft? Why did Gates walk away from Harvard to chase it? And how did one deal with IBM put his software on almost every desk in the world? Let's start with a school in Seattle and a machine nobody there really understood.
+
+Bill Gates was born in Seattle in 1955. His father was a lawyer, and his mother served on community boards around the city. In 1968, when he was thirteen, he was a student at Lakeside School. That year, the school's Mothers' Club held a rummage sale. A rummage sale is where families sell old things they don't need, and the money goes to a good cause. With that money, Lakeside bought a Teletype terminal. Think of it as a loud typewriter, linked by phone line to a big computer far away. And every minute on that computer cost money.
+
+Gates and a few friends, including Paul Allen, who was two years older, more or less took over that room. Gates later said they went through the Mothers' Club money very fast. They stayed late and kept typing. Soon they were writing real programs, even one that built the school's class schedules.
+
+In 1973, Gates went to Harvard. On paper, it was the safe path. His parents hoped he'd study law like his father. But Allen had moved near Boston too, and the two kept coming back to one idea. Computers were going to get small and cheap. And someone would have to write the software for them.
+
+That winter, Allen walked through Harvard Square and saw the new issue of Popular Electronics. On the cover was the Altair 8800, a small computer kit from a company called MITS, in Albuquerque, New Mexico. A kit meant you built it yourself. It had no screen and no keyboard... just a row of switches and lights.
+
+Allen rushed to show Gates. They both felt the same thing. This was the start, and if they waited, someone else would get there first. So they contacted MITS and said they had a version of BASIC for the Altair. BASIC is a simple programming language, the kind that lets ordinary people give a computer instructions. That was the promise. Now they had to make it true.
+
+They didn't even own an Altair. So Allen set up Harvard's big computer to act like the Altair's chip. Gates wrote most of BASIC itself, squeezing it into a tiny amount of memory. They worked for about eight weeks, often through the night.
+
+In March 1975, Allen flew to Albuquerque with the paper tape. On the plane, he realised one small piece was missing, the code that loads the program into the machine. He wrote it by hand during the flight. At MITS, the tape took several minutes to feed in. Then the Teletype printed a question... MEMORY SIZE? It worked, on the very first try.
+
+Gates now had a choice. Stay at Harvard, or go to New Mexico. He took leave from Harvard and moved to Albuquerque. On April 4, 1975, he and Allen started a company called Micro-Soft, short for microcomputer software. Taking leave meant he could return whenever he wanted. He never did.
+
+The next big turn came in 1980. IBM, the biggest name in computers, was building its first personal computer. It needed an operating system. An operating system is the basic software that runs a computer, so other programs can work on top of it. IBM first talked to a company called Digital Research, but that deal never came together. So IBM came back to Microsoft.
+
+Microsoft didn't have an operating system either. But a small company in Seattle did. It was called Seattle Computer Products, and its programmer Tim Paterson had written something he named QDOS... the quick and dirty operating system. Microsoft licensed it first. Then, in July 1981, it bought all the rights for about fifty thousand dollars and renamed it MS-DOS.
+
+And this is the part that mattered most. Microsoft licensed DOS to IBM, but it kept the right to sell the same software to other computer makers. Soon other companies were building machines like IBM's. Every one of them needed DOS. And only Microsoft could sell it.
+
+In 1985, Microsoft released Windows. On March 13, 1986, the company went public at twenty-one dollars a share. Going public means a company starts selling its shares to anyone on the stock market. The next year, Gates was a billionaire at thirty-one, the youngest one at that time, according to Fox Business. Then came Windows 95, and Microsoft ended up on most of the world's computers.
+
+But that same grip on the market brought trouble. In 1998, the United States government took Microsoft to court. It said Microsoft used the power of Windows to push out rivals, especially in web browsers. In 2000, a judge ordered the company to be split in two. In 2001, an appeals court reversed that order, and the case later ended in a settlement. Some people say Microsoft simply built what customers wanted and won fairly. Others say it used its size to squeeze smaller companies out.
+Gates stepped down as CEO in January 2000. By 2008, he'd left his full-time role to work on his foundation. In May 2025, he said his foundation would spend about two hundred billion dollars, then close for good in 2045.
+
+And Harvard? In June 2007, Gates went back to give the graduation speech and receive an honorary degree. He looked at his father in the crowd and said, Dad, I always told you I'd come back and get my degree. He'd waited more than thirty years to say that.
+
+So let's put it together. A rummage sale bought a terminal. Then a magazine cover started a race. The promise came before the code. And one small clause in a deal with IBM built a giant company.
+
+If there's one lesson here, it's that the deal you sign can matter as much as the thing you build.
+
+Where I come down is this. I think the boldest thing Gates did wasn't leaving Harvard. Plenty of people leave college. It was keeping the right to sell DOS to everyone else, while IBM thought it had the better side of the deal. But that same instinct to own the key piece is what took Microsoft to court, almost twenty years later. The habit that built the company also put it in front of a judge.
+
+So what do you think... was keeping those rights a brilliant business move, or the first step toward a company that grew too powerful?
+
+Somewhere in a museum in California, that paper tape from 1975 is still sitting in a case... the code two students promised before they'd written it.

@@ -1,0 +1,7 @@
+On 29 August, Faraday wound two coils of wire on opposite sides of an iron ring. He sent a current through one coil. A needle on the other coil jumped... but only for a moment. It moved when he switched the current on, and again when he switched it off. Never in between.
+
+That was the clue. A changing magnetic force creates electricity. That's called induction. His ring was the first transformer.
+
+A few weeks later, he spun a copper disc between the ends of a magnet and got a steady current. That was the first generator. Nearly every power station on earth works on that same idea.
+
+Now, here's the odd part. Faraday couldn't write his ideas as equations. He didn't have the maths. So he drew them instead. He imagined invisible lines of force spreading around magnets and wires. Today we'd call that a field... the space around a magnet where its pull can be felt.

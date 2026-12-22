@@ -2,4 +2,4 @@ Cost is just as hard. Harvard's Wyss Institute puts chemical DNA writing at arou
 
 Companies are still trying. A French startup called Biomemory bought the technology of an American firm, Catalog. It plans to launch its first complete DNA storage service before the end of 2026. Racks in data centres are planned for around 2030. Those are company plans, not results yet.
 
-So the experts are split. The Wyss team says new writing methods that use enzymes could cut the price many times over. Others point out that tape and hard drives keep getting cheaper too, so DNA is chasing a moving target.
+Can that gap ever close? The Wyss team says new writing methods that use enzymes could cut the price many times over. But tape and hard drives keep getting cheaper too, so DNA is chasing a moving target.

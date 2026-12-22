@@ -1,0 +1,3 @@
+In March 1975, Allen flew to Albuquerque with the paper tape. On the plane, he realised one small piece was missing, the code that loads the program into the machine. He wrote it by hand during the flight. At MITS, the tape took several minutes to feed in. Then the Teletype printed a question... MEMORY SIZE? It worked, on the very first try.
+
+Gates now had a choice. Stay at Harvard, or go to New Mexico. He took leave from Harvard and moved to Albuquerque. On April 4, 1975, he and Allen started a company called Micro-Soft, short for microcomputer software. Taking leave meant he could return whenever he wanted. He never did.

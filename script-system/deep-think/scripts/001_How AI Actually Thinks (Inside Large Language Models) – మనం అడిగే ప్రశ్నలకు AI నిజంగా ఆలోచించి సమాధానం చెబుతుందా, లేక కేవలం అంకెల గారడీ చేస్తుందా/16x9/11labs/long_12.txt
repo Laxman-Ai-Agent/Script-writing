@@ -1,0 +1,1 @@
+An earlier Anthropic study, from twenty twenty-four, found millions of what they call features inside a model. A feature is simply a pattern of activity tied to one idea. One of them lit up for the Golden Gate Bridge. When researchers turned that feature up, the model kept bringing the bridge into almost every single answer. At one point, it even claimed it was the bridge.

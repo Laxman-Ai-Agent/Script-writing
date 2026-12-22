@@ -1,5 +1,5 @@
-Let's put it together. Turning files into A, C, G and T works. We've stored books, sonnets, a film and a gift card. DNA can last a million years and pack a staggering amount into a gram. But writing it is still slow and very expensive. If you want something to last, store it in a format that never goes out of fashion.
+So what have we got? Turning files into A, C, G and T works. We've stored books, sonnets, a film and a gift card. DNA can last a million years and pack a staggering amount into a gram. But writing it is still slow and very expensive. If you want something to last, store it in a format that never goes out of fashion.
 
 What surprises me most is that the real advantage here isn't size at all. Think about floppy disks. The data on them may still be fine, but most of us have nothing left to read them with. DNA doesn't have that problem, because we'll keep building DNA readers for medicine and biology anyway. So I believe its first real job will be quiet archives, like national records or old science data. Those need to survive centuries far more than they need speed.
 
-So which side are you on... will DNA become the world's long-term memory, or will cheaper hard drives and tape keep winning? Tell me your side down in the comments.
+Say you had one file to save for a thousand years. Would you trust it to DNA, or to hard drives that get copied again and again? Tell me what the file would be, too, down in the comments.

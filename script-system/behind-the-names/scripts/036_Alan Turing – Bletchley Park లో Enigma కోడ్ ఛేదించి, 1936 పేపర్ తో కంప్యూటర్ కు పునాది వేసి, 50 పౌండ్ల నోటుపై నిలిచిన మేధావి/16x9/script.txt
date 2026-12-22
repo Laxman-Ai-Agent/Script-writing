@@ -1,0 +1,43 @@
+If you've seen the film, you probably picture Alan Turing alone in a hut. One man, one machine, cracking the German Enigma code by himself. That's not quite how it happened. Bletchley Park's own history tells a bigger story, with Polish mathematicians, thousands of workers, and one very stubborn letter. And the strangest part comes much later... when the same country that punished him put his face on something people carry in their wallets. So who was Turing really? What did he actually do in the war? And why does his work still matter every time you pick up your phone? Let's take it piece by piece.
+
+First, you need to know where he started. Alan Turing was born in London on 23 June 1912. His father worked in the Indian Civil Service, so his parents spent most of those years in India. Alan and his older brother were left with a foster family in England.
+There's one small scene that says a lot about him. In 1926, on his first day at Sherborne School, there was a national strike and the trains stopped. So the thirteen-year-old got on his bicycle and rode about sixty miles to get there. On his own.
+
+At school, he found one close friend, Christopher Morcom, who shared his love of science. In 1930, Christopher died suddenly of an illness. Turing was shaken, and threw himself into work.
+
+In 1931 he went to King's College, Cambridge, to study maths. By twenty-two, he was a fellow of the college. And at twenty-four, he wrote the paper that changed everything. In 1936 he described an imaginary machine that reads symbols on a long tape and follows simple rules. Today we call it a Turing machine. The big idea was this... one machine, given the right instructions, could do the work of any other machine. That's basically what a computer is.
+
+Then the war came. On 4 September 1939, the day after Britain entered the war, Turing reported to Bletchley Park. It was a country house where Britain's codebreakers worked in secret.
+
+Their main target was Enigma. Enigma was a German machine that scrambled every message, and the settings changed every single day. The Germans believed it couldn't be broken.
+
+Now you might be wondering... if the film is wrong, who broke it first? Fair question. It was Poland. In the 1930s, a mathematician named Marian Rejewski and his team had already been reading Enigma messages. In July 1939, just weeks before the war, they handed everything they knew to the British and the French.
+
+So why did Britain still need Turing? Because the Polish method leaned on one German habit. Each message started with its key typed twice. In May 1940, the Germans stopped doing that, and the Polish method went dark.
+
+Turing had already been working on a different way in. He designed a large electric machine that tested thousands of possible settings very fast. It worked from cribs. A crib is a guessed piece of the message, like a weather report that always starts with the same word. Gordon Welchman added a clever improvement, and the first machine, nicknamed Victory, arrived at Bletchley on 18 March 1940. By the end of the war, more than a hundred and fifty of them were running day and night.
+
+Turing then led Hut 8, the team working on German naval messages. Those were the messages that guided the submarines attacking supply ships in the Atlantic. Reading them meant ships could be steered away from danger.
+
+But the team kept running short of people. So in October 1941, Turing, Welchman and two other codebreakers did something bold. They went over their bosses' heads and wrote straight to Prime Minister Winston Churchill. Churchill's reply was three words long... Action This Day. He ordered that they get everything they needed, on extreme priority.
+
+Four junior men, skipping the whole chain of command to write to the Prime Minister in the middle of a war... Would you have signed that letter, or waited your turn?
+
+By 1945, nearly ten thousand people worked at Bletchley, and about three quarters of them were women. Turing was one important mind among many. That's the part the film leaves out.
+
+So how much did all of it help? The historian Harry Hinsley, who worked there himself, estimated it shortened the war in Europe by about two years. That would mean a huge number of lives saved. Other historians are more careful. They say nobody can truly measure a war that didn't happen.
+
+After the war, Turing went straight back to computers. In 1946 he designed one of the first plans for a stored-program computer. In 1950 he wrote a paper that opens with a simple question... can machines think? He suggested a test. If you chat with a machine and can't tell it from a person, maybe it's thinking. People still call it the Turing test, and every new AI chatbot gets measured against it.
+Then, in 1952, his life turned. After a break-in at his home, Turing told the police about his relationship with a man. In Britain at that time, that was a crime. He was convicted and given a choice... prison, or a year of hormone treatment. He chose the treatment so he could keep working. He also lost his security clearance, and with it, his secret work for the government. And because that work was still secret, almost nobody knew what he had done for his country.
+
+In June 1954, Turing was found dead at his home in Wilmslow. He was forty-one. The inquest said he took his own life. Some researchers, like the historian Jack Copeland, think an accident with chemicals from his home experiments is also possible. We don't know for sure.
+
+Now let's go back to that open question. In 2009, the British Prime Minister made a public apology. In 2013, Turing was given a royal pardon. And on 23 June 2021, his birthday, the Bank of England put his face on the new fifty pound note.
+
+So let's put it together. A boy who cycled sixty miles to school. At twenty-four, a paper that imagined the computer. Then a wartime machine built on Polish groundwork, and a letter straight to Churchill. And finally a country that only learned the full story long after it was too late to thank him.
+
+Sometimes the work that matters most is the work nobody is allowed to talk about.
+
+The thing that stays with me is that the war work, as big as it was, isn't his biggest gift. I think it's that paper from 1936. Those codebreaking machines were built for one war, and most were taken apart afterwards. The idea of one machine that can follow any set of instructions... that's inside the screen you're watching right now.
+
+So what do you think? Should we remember Alan Turing first as the codebreaker who helped win the war, or as the man who imagined the computer? The next name has a secret too. Subscribe so it finds you.

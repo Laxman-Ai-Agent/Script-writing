@@ -1,0 +1,3 @@
+In October 1957, the Soviet Union launched Sputnik. Days later, two physicists at Johns Hopkins, William Guier and George Weiffenbach, tuned a radio to its beep. The tone shifted as it passed overhead. That's the Doppler effect, the reason an ambulance siren sounds higher coming toward you. From that shift, they worked out Sputnik's path. Then their boss, Frank McClure, flipped it around. If you know where the satellite is, the same shift tells you where you are. That idea became Transit, a navy system for submarines.
+
+Then came Labor Day weekend, 1973. An Air Force officer, Bradford Parkinson, gathered about a dozen people in a nearly empty Pentagon. In one weekend, they mixed the best parts of rival designs into the GPS we use today.

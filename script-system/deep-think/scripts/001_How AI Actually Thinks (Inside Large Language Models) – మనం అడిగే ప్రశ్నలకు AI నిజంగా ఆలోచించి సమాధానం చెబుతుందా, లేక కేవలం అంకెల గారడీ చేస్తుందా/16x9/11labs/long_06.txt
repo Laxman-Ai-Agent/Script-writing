@@ -1,5 +1,1 @@
-An earlier Anthropic study, from 2024, found millions of what they call features inside a model. A feature is a pattern of activity tied to one idea. One of them lit up for the Golden Gate Bridge. When researchers turned that feature up, the model kept bringing the bridge into almost every answer. At one point, it even said it was the bridge.
-
-This also explains the model's biggest weakness. It's built to produce likely text, so it can produce text that sounds right and is completely wrong. That's called a hallucination. The model isn't lying on purpose. Sounding sure and being correct are two different things, and training rewards the first one far more easily.
-
-So does it think? Some researchers say no. To them, it's a powerful pattern machine with no goals and no real sense of the world. Others point to studies like Anthropic's. Planning a rhyme ahead and reasoning in two hops look a lot like a kind of thinking, just not the human kind.
+If you enjoy seeing how this stuff really works on the inside, hit subscribe... there is a lot more of it coming on Deep Think.

@@ -1,0 +1,21 @@
+# Stephen Hawking - facts
+
+| Claim | Source URL(s) | Confidence |
+|---|---|---|
+| Born Oxford, 8 January 1942 (300 years after Galileo's death, his own remark) | https://en.wikipedia.org/wiki/Stephen_Hawking | high |
+| Oxford physics at 17; own estimate ~1,000 hours of study in three years (~an hour a day); rowing cox; first/second borderline, oral exam "first = Cambridge" | My Brief History (2013); https://en.wikipedia.org/wiki/Stephen_Hawking | high |
+| Cambridge PhD from 1962; clumsiness, fall on stairs at Oxford, slurred speech | https://en.wikipedia.org/wiki/Stephen_Hawking | high |
+| Diagnosed 1963 at 21 with ALS / motor neurone disease, given about two years | https://www.livescience.com/61354-stephen-hawking-turns-76-als-survival.html ; https://www.ctvnews.ca/world/article/timeline-of-stephen-hawkings-life/ | high |
+| Lived ~55 years after diagnosis; experts call him an outlier, reasons not fully understood | https://www.livescience.com/61354-stephen-hawking-turns-76-als-survival.html ; https://www.iflscience.com/health-and-medicine/how-was-stephen-hawking-able-to-survive-so-long-with-motor-neurone-disease/ | high |
+| Felt it unfair, listened to Wagner; met Jane Wilde at a 1963 party; engaged 1964, married 1965; "engagement gave me something to live for", needed a job so finished PhD | My Brief History; https://www.ctvnews.ca/world/article/timeline-of-stephen-hawkings-life/ | high |
+| Thesis "Properties of Expanding Universes" approved Feb 1966 (Penrose singularity idea reversed to the universe) | https://www.npr.org/sections/thetwo-way/2017/10/23/559582380/stephen-hawkings-ph-d-thesis-crashes-cambridge-site-after-it-s-posted-online ; https://www.space.com/stephen-hawking-thesis-guide | high |
+| Thesis put online Oct 2017, site went down, ~60,000 downloads in under 24 hours | https://www.npr.org/sections/thetwo-way/2017/10/23/559582380/stephen-hawkings-ph-d-thesis-crashes-cambridge-site-after-it-s-posted-online ; https://www.cbc.ca/lite/story/1.4369408 | high |
+| 1974 black holes emit radiation (Hawking radiation); FRS 1974, one of the youngest | https://www.space.com/15923-stephen-hawking.html | high |
+| Lucasian Professor 1979 (Newton's chair) | https://computerhistory.org/blog/how-dectalk-gave-voice-to-a-genius-engineering-stephen-hawkings-wheelchair/ | high |
+| 1985 pneumonia at CERN near Geneva; doctors offered Jane option to switch off machine (his 2013 documentary); she refused, flown to Cambridge; tracheotomy ended speech | https://www.huffingtonpost.co.uk/entry/stephen-hawking_n_3666134 ; https://www.newser.com/story/171681/hawking-docs-offered-to-unplug-me-in-1985.html | high |
+| Spelling card with eyebrows; Walt Woltosz's Equalizer (built for his ALS mother-in-law), hand switch, Speech Plus synthesizer, American accent kept | https://computerhistory.org/blog/how-dectalk-gave-voice-to-a-genius-engineering-stephen-hawkings-wheelchair/ ; https://www.chiark.greenend.org.uk/~peterb/hawking/history.html | high |
+| Later cheek-muscle infrared switch on glasses | https://collection.sciencemuseumgroup.org.uk/objects/co8911443 ; https://www.scientificamerican.com/blog/observations/intel-upgrades-stephen-hawking-s-portal-to-the-world/ | high |
+| A Brief History of Time 1988; 237 weeks on Sunday Times list (Hawking, Prospect 1998; later Sunday Times count 264) | https://prospectmagazine.co.uk/magazine/evenbrieferhistoryoftime ; https://thebookseller.com/news/the-sunday-times-names-stephen-hawkings-a-brief-history-of-time-its-top-ranked-book-of-last-50-years | high |
+| Zero-gravity flight 26 April 2007, aged 65, eight parabolas | https://www.npr.org/2007/04/26/9852776/for-a-while-stephen-hawking-leaves-gravity-behind ; https://spaceflightnow.com/news/n0704/26hawking/ | high |
+| No Nobel: radiation never observed; 2016 lecture "if they had I would have got a Nobel Prize"; no posthumous prize | https://time.com/5198933/why-stephen-hawking-never-won-nobel ; https://www.sbs.com.au/news/article/why-stephen-hawking-didnt-win-a-nobel/axsj37k76 | high |
+| Died Cambridge 14 March 2018, aged 76; ashes Westminster Abbey near Newton and Darwin | https://www.rte.ie/news/world/2018/0314/947257-hawking-obituary ; https://en.wikipedia.org/wiki/Stephen_Hawking | high |

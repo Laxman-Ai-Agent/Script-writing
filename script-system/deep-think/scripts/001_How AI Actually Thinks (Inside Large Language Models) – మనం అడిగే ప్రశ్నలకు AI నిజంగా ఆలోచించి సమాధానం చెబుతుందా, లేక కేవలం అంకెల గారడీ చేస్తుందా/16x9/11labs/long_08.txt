@@ -1,0 +1,1 @@
+For years, though, nobody could actually see inside. The numbers were all there, sure, they were just completely unreadable. Then, in twenty twenty-five, the A. I. company Anthropic published research that traced what its model, Claude, was doing step by step. And they found three surprises.

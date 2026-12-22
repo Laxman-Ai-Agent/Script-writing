@@ -1,7 +1,7 @@
 Your laptop thinks in bits. A bit is a tiny switch that's either off or on, zero or one. Every photo, every song, every message you send is just a long line of these switches. Billions of them, flipping very fast, one clear state at a time.
 
-A quantum computer uses qubits instead. A qubit is a bit that follows the rules of quantum physics, the physics of very small things like atoms and electrons. And at that size, nature behaves in ways that feel wrong to us.
+A quantum computer uses qubits instead. A qubit is a bit that follows the rules of quantum physics, the physics of very small things like atoms and electrons. And at that size, nature behaves in ways that feel completely wrong to us.
 
 A qubit can be in a mix of zero and one at once. This is called superposition. Think of a coin spinning on a table. While it spins, it isn't heads or tails yet. Only when it falls flat do you get one answer.
 
-Then there's entanglement. When two qubits are entangled, they're linked as one system. Measure one, and you learn something about the other right away. Einstein didn't like this at all. In a letter in 1947, he called it spooky action at a distance.
+Then there's entanglement. When two qubits are entangled, they're linked as one system. Measure one, and you learn something about the other right away. Einstein didn't like this at all. In a letter in nineteen forty-seven, he called it spooky action at a distance.

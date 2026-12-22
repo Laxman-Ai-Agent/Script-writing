@@ -1,0 +1,3 @@
+The next big turn came in 1980. IBM, the biggest name in computers, was building its first personal computer. It needed an operating system. An operating system is the basic software that runs a computer, so other programs can work on top of it. IBM first talked to a company called Digital Research, but that deal never came together. So IBM came back to Microsoft.
+
+Microsoft didn't have an operating system either. But a small company in Seattle did. It was called Seattle Computer Products, and its programmer Tim Paterson had written something he named QDOS... the quick and dirty operating system. Microsoft licensed it first. Then, in July 1981, it bought all the rights for about fifty thousand dollars and renamed it MS-DOS.

@@ -1,0 +1,3 @@
+Bill Gates and Paul Allen once promised a company software they hadn't written yet. It was January 1975. A tiny computer kit called the Altair 8800 had just appeared on a magazine cover. Gates was a nineteen-year-old student at Harvard. The two friends told the maker, a company called MITS, that they had BASIC ready for it. BASIC is a simple language for giving a computer instructions. The truth? They didn't even own an Altair.
+
+So how do you deliver software for a machine you've never seen? Allen set up Harvard's big computer to act like the Altair's chip. Gates squeezed BASIC into a tiny amount of memory. For about eight weeks, they worked through the nights.

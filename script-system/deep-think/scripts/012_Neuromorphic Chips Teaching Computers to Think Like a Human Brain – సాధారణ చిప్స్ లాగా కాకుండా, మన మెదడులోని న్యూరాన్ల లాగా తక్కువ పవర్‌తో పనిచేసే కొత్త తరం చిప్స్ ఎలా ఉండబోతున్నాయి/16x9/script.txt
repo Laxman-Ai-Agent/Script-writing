@@ -22,11 +22,11 @@ The idea isn't new. In the late 1980s, a Caltech engineer called Carver Mead bui
 
 By 2014, IBM had a chip called TrueNorth, funded by the US defence research agency, DARPA. It packed one million artificial neurons and ran on about seventy milliwatts. That's roughly what a hearing aid uses.
 
-Now you might be wondering... if these chips sip so little power, why are we still burning so much on ordinary ones? Fair question. The answer is mostly software.
+So if these chips sip so little power, why are we still burning so much on ordinary ones? The answer is mostly software.
 
 Today's AI is trained with methods built for normal chips. Spikes are on or off, and that makes the usual training maths break down. Researchers have workarounds, but survey papers keep calling spiking networks much harder to train. The tools for programming these chips are also years behind.
 
-Quick question for you before we go on. Would you trust a chip that only wakes up when it decides something matters? Think about it while we look at what IBM did next.
+Here's one to chew on. Would you trust a chip that only wakes up when it decides something matters? Think about it while we look at what IBM did next.
 
 And this is where the story turns. In 2023, IBM published a chip called NorthPole in the journal Science. On image tasks, IBM reported it was about twenty-five times more energy efficient than a comparable Nvidia graphics chip.
 
@@ -38,12 +38,12 @@ At the small end, a company called BrainChip sells a design called Akida Pico. I
 
 So where does this leave the field? In January 2025, twenty-three researchers wrote a review in Nature. Their point was that neuromorphic computing must move beyond lab demos to real-world jobs. One of them, Steve Furber, said the field badly needs a killer app.
 
-Some engineers believe these chips will one day run big AI models on a fraction of today's power. Others point out that ordinary chips keep getting more efficient every year, and the target keeps moving.
+The hopeful view is that these chips will one day run big AI models on a fraction of today's power. The doubt is that ordinary chips keep getting more efficient every year too.
 
-So let's put it together. Normal chips waste energy carrying data back and forth. The brain keeps memory where the work happens, and only fires when something changes. Neuromorphic chips copy that, and in the lab, the savings are real. What's missing is the software and the one job that proves them.
+Step back for a second. Normal chips waste energy carrying data back and forth. The brain keeps memory where the work happens, and only fires when something changes. Neuromorphic chips copy that, and in the lab, the savings are real. What's missing is the software and the one job that proves them.
 
 Think back to that shop camera, wide awake all night for an empty street. The lesson here is simple. Sometimes the smartest thing a machine can do is nothing at all.
 
-To me, the real test isn't whether these chips can beat a data centre. I think their first big win will be in small battery-powered things, like hearing aids, drones and farm sensors. That's where every milliwatt matters, and where waiting quietly is exactly the job.
+These chips don't need to beat a data centre to matter. I think their first big win will be in small battery-powered things, like hearing aids, drones and farm sensors. That's where every milliwatt matters, and where waiting quietly is exactly the job.
 
-So what do you think... will brain-like chips end up running the AI in our phones, or will they stay a clever tool for sensors and labs? Tell me your side in the comments. And if this channel helps the tech around you make a bit more sense, a subscribe keeps these deep dives coming.
+So imagine your phone five years from now. Is there a brain-like chip inside it, or are these chips still a clever tool for sensors and labs? Write your guess in the comments. And if this channel helps the tech around you make a bit more sense, a subscribe keeps these deep dives coming.

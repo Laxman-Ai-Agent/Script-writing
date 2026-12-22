@@ -1,0 +1,1 @@
+Surprise number one was planning. They asked Claude to write a rhyming poem. Before it even wrote the second line, the model had already picked the word it wanted to rhyme with. Then it built the rest of the line just to land on that word. So it was not only looking one word ahead.

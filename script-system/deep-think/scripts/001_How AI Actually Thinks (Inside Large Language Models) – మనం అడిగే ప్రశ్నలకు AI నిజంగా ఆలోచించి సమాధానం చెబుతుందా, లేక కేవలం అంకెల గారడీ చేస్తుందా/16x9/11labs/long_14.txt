@@ -1,0 +1,1 @@
+So... does it actually think? Some researchers say no. To them, it is just a powerful pattern machine with no goals and no real sense of the world. Others point to studies like Anthropic's. Planning a rhyme ahead and reasoning in two hops look a whole lot like a kind of thinking, just not the human kind.

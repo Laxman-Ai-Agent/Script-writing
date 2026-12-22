@@ -1,0 +1,5 @@
+In October 1941, four codebreakers at Bletchley Park did something you're not supposed to do in a war. One of them was Alan Turing. They skipped their bosses and wrote straight to Winston Churchill.
+
+Here's why. Turing had designed a machine to break Enigma, the German code that changed its settings every day. The machine worked from cribs. A crib is a guessed word in the message, like the start of a daily weather report. The first one, nicknamed Victory, arrived in March 1940.
+
+But the machines alone weren't enough. Turing's team was reading German naval messages, the ones guiding submarines against supply ships. And they were badly short of people to do it.

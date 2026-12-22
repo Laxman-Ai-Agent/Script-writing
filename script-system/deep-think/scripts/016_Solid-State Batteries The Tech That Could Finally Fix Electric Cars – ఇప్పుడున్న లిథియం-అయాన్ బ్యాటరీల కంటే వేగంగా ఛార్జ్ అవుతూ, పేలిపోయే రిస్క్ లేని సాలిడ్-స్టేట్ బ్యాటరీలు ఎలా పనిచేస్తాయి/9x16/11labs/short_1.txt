@@ -1,0 +1,7 @@
+Solid-state batteries could charge an electric car in about ten minutes. That's Toyota's target. So why can't you buy one yet?
+
+Inside the battery in your phone or your car, lithium travels through a liquid. That liquid burns easily. A solid-state battery swaps it for a thin, hard layer of ceramic or glass. It can also use pure lithium metal, which holds far more energy.
+
+So what's the catch?
+
+Every time lithium metal charges, it can grow thin spikes, called dendrites. The solid layer was supposed to block them like a wall. Instead, many layers crack. A 2026 study from Oxford found the spikes actually push lithium into the layer and make it more brittle.

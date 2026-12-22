@@ -1,4 +1,4 @@
-Nvidia is now one of the most valuable companies on Earth. But in the mid nineties, its boss Jensen Huang said it was about thirty days from shutting down.
+Nvidia is now one of the most valuable companies on Earth. But in the mid nineties, it was about thirty days from shutting down, as its boss Jensen Huang later said.
 
 Their first chip had bet on the wrong way of drawing 3D graphics. The industry went the other way. And Nvidia still had a deal with Sega to build a chip for its next game console... using that same failing idea.
 

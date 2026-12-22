@@ -1,0 +1,39 @@
+The next time you stand on a beach, take a good look at the water. Most of us would say the sea is blue because it reflects the sky. One of the most respected experts on light, Lord Rayleigh, had said the same thing. And a young Indian physicist on a passenger ship decided he was wrong. His name was C. V. Raman. That small doubt ended with the first Nobel Prize in science ever won by an Asian. And today, far away from any sea, a machine on another planet is using the effect he found. We'll get to that. So why was this man sitting in a finance office instead of a university? And how did one question about water lead to a kind of light nobody had noticed before? Let's go back to where he started.
+
+Raman was born on 7 November 1888, near Tiruchirappalli in Tamil Nadu. His father taught mathematics and physics. The boy was quick. He finished his BA in 1904 and his MA in 1907 at Presidency College, Madras, with top marks. While still a student, he had a paper about light printed in a British science journal.
+
+The natural next step was a degree in England. But a British medical officer decided his health wouldn't cope with the English climate. So that door closed. In 1907 Raman sat the exam for the Indian Finance Service instead, and he came first. By June he was an Assistant Accountant General in Calcutta, a senior government job looking after public accounts.
+
+Now you might be asking, how does an accountant end up with a Nobel Prize? Good question. The answer is a building he found in Calcutta, the Indian Association for the Cultivation of Science. It was a small research society with old equipment and hardly anyone using it. Raman worked there around his office hours, from a desk of account books to a dusty lab, for ten years.
+
+In 1917 he finally made the jump. He resigned his secure finance post to become the Palit Professor of Physics at the University of Calcutta. Science wasn't his evening hobby any more. It was his whole job. And four years later came the trip that changed everything he worked on.
+
+In the summer of 1921, he sailed to England for a meeting of universities. On the way back, on a ship called the SS Narkunda, he kept staring at the Mediterranean. The water was a deep, rich blue. Years earlier, the famous British scientist Lord Rayleigh had explained that colour. Deep blue sea, he'd written, has nothing to do with the colour of water. It was mostly the sky, reflected back.
+
+Raman wasn't convinced. He'd packed a pocket spectroscope and a Nicol prism. A spectroscope splits light into its colours so you can study them. The prism let him cut out the glare of the sky bouncing off the surface. He held it up and looked at the water... and the sea was still blue. So the colour had to be coming from the water itself.
+
+He wrote to the journal Nature before he even reached home. His idea was that water molecules scatter sunlight, much like air does to make the sky blue. Scattering is when light hits tiny particles and bounces off in new directions. Today scientists add one more piece. Water also soaks up a little red light, which helps the blue stand out. But his main point held. The sea isn't just a mirror.
+
+Back in Calcutta, he and his students started shining light through dozens of liquids to see exactly how it scattered. One of those students was K. S. Krishnan. Remember him, because he matters later. For years they kept noticing something faint. Most of the scattered light came out the same colour it went in. But a tiny bit seemed slightly changed. Was it real, or just dust in the liquid?
+
+By February 1928, they were sure. Using sunlight through filters, then a mercury lamp, they saw new lines appear in the spectroscope. Here's the simple version. When light hits a molecule, nearly all of it bounces off unchanged. But a tiny fraction gives a little energy to the molecule, or takes some away. So it comes out a slightly different colour. And that shift is different for every substance. It works like a fingerprint.
+
+Raman announced it to the press on 28 February 1928. India has celebrated that date as National Science Day every year since 1987. Their short paper appeared in Nature that April, and the world started calling it the Raman effect.
+
+But there's a part of this story that usually gets skipped. In Moscow, Grigory Landsberg and Leonid Mandelstam saw the same effect in quartz crystals that very February. Russian historians say their first record is dated 21 February, a week earlier. They published in July. In science, being first in print usually decides who gets the name.
+
+Raman was so sure of the Nobel that he booked passage to Stockholm well before any announcement. Physics World reports this. The journey by sea took weeks, and he didn't want to miss the ceremony. He was right. In November 1930, the Nobel Prize in Physics went to him alone. He was the first Asian to win a Nobel in any science.
+
+And this is where people still argue. Krishnan did a lot of the careful lab work. His own diary from those weeks records Raman saying the discovery should be called the Raman-Krishnan effect. Yet the prize, and the name, went to Raman alone. Some historians say Krishnan deserved a share. Others point out that the question and the years of scattering work came from Raman.
+
+Later he led the Indian Institute of Science in Bangalore. India gave him the Bharat Ratna in 1954, and he passed away in 1970.
+
+Now, that machine on another planet. NASA's Perseverance rover has been on Mars since 2021, carrying an instrument called SHERLOC. It shines a laser at rocks and reads the light that comes back. Using the Raman effect, it works out what they're made of. A question asked on a ship in 1921 is now helping look for signs of ancient life on Mars.
+
+So let's put it together. A boy who wasn't allowed to study abroad. An accountant who did physics around his office hours. One long look at the Mediterranean, then seven years of patient tests. And a tiny change in colour that now works as a fingerprint for matter, even on Mars.
+
+Sometimes a big discovery starts with refusing to accept an answer just because a famous person gave it.
+
+The way I see it, the Nobel committee was right to honour Raman. The question, and the seven years of chasing it, were his. But I think the name should have been shared. His own words in Krishnan's diary show that, for a moment in 1928, he thought so too.
+
+So what do you think... should the world call it the Raman effect, or the Raman-Krishnan effect? Ask me anything about this in the comments, and subscribe for more deep stories.

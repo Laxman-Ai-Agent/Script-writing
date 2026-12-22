@@ -1,0 +1,19 @@
+# Facts: Dr. B. R. Ambedkar (Behind The Names #047)
+
+| Claim | Source URL(s) | Confidence |
+|---|---|---|
+| Born 14 April 1891, Mhow (now Madhya Pradesh); 14th child of Ramji Sakpal, subedar in British Indian Army; Mahar community | https://en.wikipedia.com/wiki/Ambedkar ; https://www.lse.ac.uk/alumni-friends-and-partners/lse-alumni-shaping-the-world/world-leaders-and-politicians/dr-bhimrao-ramji-ambedkar | high |
+| School (Satara): sat on gunny cloth he carried home; water only if a peon poured it: "no peon, no water" | https://en.wikipedia.org/wiki/Waiting_for_a_Visa ; https://www.roundtableindia.co.in/?p=2363 | high |
+| Cart journey (Koregaon/Goregaon, c. 1901) to see father: cartman refused / tipped them out on learning they were Mahars; went on for double fare with the boys driving; no drinking water given on the way | https://www.roundtableindia.co.in/?p=2363 ; https://ccnmtl.columbia.edu/projects/mmt/ambedkar/web/timeline_files/timeline_content03.html | high (age not stated; year approx.) |
+| Waiting for a Visa written 1935-36, published posthumously 1990 | https://en.wikipedia.org/wiki/Waiting_for_a_Visa | high |
+| Baroda (Gaekwad) scholarship, arrived New York 22 July 1913, Columbia MA 1915, Columbia PhD 1927 | https://c250.columbia.edu/c250_celebrates/remarkable_columbians/bhimrao_ambedkar.html ; https://ccnmtl.columbia.edu/projects/mmt/ambedkar/web/timeline_files/timeline_content04.html | high |
+| LSE: Master's 1921, doctorate 1923 (LSE's own page) | https://www.lse.ac.uk/alumni-friends-and-partners/lse-alumni-shaping-the-world/world-leaders-and-politicians/dr-bhimrao-ramji-ambedkar | high |
+| June 1917 scholarship ended, back to Baroda for state service; Parsi inn under a Parsi name, found out and thrown out | https://ccnmtl.columbia.edu/projects/mmt/ambedkar/web/timeline_files/timeline_content05.html ; https://www.roundtableindia.co.in/?p=2363 | high |
+| 1927 Mahad satyagraha: right to draw water from Chavdar Tank | https://ccnmtl.columbia.edu/projects/mmt/ambedkar/web/timeline_files/timeline_content05.html | high |
+| Labour Member, Viceroy's Executive Council 1942-46; eight-hour day announced at Indian Labour Conference, Nov 1942 (earlier figure disputed: not used) | https://theleaflet.in/the-unknown-ambedkar-indias-first-labour-minister ; https://www.peoplematters.in/article/economy-policy/1942-to-2026-how-ambedkars-labour-reforms-still-define-indias-world-of-work-49512 | medium-high |
+| Chairman, Drafting Committee (seven members; one resigned, one left/died, burden fell on him per T. T. Krishnamachari, Nov 1948) | https://www.constitutionofindia.net/constituent_assembly_members/b-r-ambedkar/ ; https://saudigazette.com.sa/article/631510/World/Asia/BR-Ambedkar-The-unknown-details-of-how-he-piloted-Indian-constitution | medium (TTK remark second-hand) |
+| 25 Nov 1949 closing speech: credit to B. N. Rau (rough draft) and S. N. Mukherjee (Chief Draftsman); "however good a Constitution may be... bad lot" | https://main.sci.gov.in/AMB/pdf/Closing%20speech%2025%20Nov%201949.pdf ; https://www.rgics.org/?p=3178 | high |
+| Constitution adopted 26 Nov 1949, in force 26 Jan 1950; Article 17 abolishes untouchability | https://eparlib.sansad.in/bitstream/123456789/763300/1/cad_26-11-1949.pdf ; https://en.wikipedia.com/wiki/Ambedkar | high |
+| Resigned from cabinet 27 Sept 1951 over Hindu Code Bill; bill later split in four, passed after 1952 | https://thewire.in/rights/ambedkar-women-empowerment-hindu-code-bill ; https://mea.gov.in/Images/attach/amb/Volume_14_02.pdf | high |
+| 2 Sept 1953 Rajya Sabha: "first person to burn it"; 19 March 1955 temple / devil explanation | https://www.scobserver.in/journal/did-dr-ambedkar-want-to-burn-the-constitution/ ; https://thewire.in/history/ambedkar-constitution-of-india-burning | high |
+| 14 Oct 1956 Nagpur, embraced Buddhism with a very large crowd; passed away 6 Dec 1956, Delhi; Bharat Ratna 1990 | https://en.wikipedia.com/wiki/Ambedkar | high |

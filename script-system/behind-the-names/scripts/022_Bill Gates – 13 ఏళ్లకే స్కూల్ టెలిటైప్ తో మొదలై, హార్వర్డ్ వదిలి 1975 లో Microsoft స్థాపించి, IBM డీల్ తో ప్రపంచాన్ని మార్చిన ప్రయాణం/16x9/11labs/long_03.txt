@@ -1,0 +1,5 @@
+Gates and a few friends, including Paul Allen, who was two years older, more or less took over that room. Gates later said they went through the Mothers' Club money very fast. They stayed late and kept typing. Soon they were writing real programs, even one that built the school's class schedules.
+
+In 1973, Gates went to Harvard. On paper, it was the safe path. His parents hoped he'd study law like his father. But Allen had moved near Boston too, and the two kept coming back to one idea. Computers were going to get small and cheap. And someone would have to write the software for them.
+
+That winter, Allen walked through Harvard Square and saw the new issue of Popular Electronics. On the cover was the Altair 8800, a small computer kit from a company called MITS, in Albuquerque, New Mexico. A kit meant you built it yourself. It had no screen and no keyboard... just a row of switches and lights.

@@ -1,0 +1,1 @@
+Let us put it all together. Your question becomes tokens. Attention connects them. Billions of tuned numbers pick the next token, again and again. And somewhere inside that loop, the model starts planning and reasoning in steps that nobody programmed by hand.

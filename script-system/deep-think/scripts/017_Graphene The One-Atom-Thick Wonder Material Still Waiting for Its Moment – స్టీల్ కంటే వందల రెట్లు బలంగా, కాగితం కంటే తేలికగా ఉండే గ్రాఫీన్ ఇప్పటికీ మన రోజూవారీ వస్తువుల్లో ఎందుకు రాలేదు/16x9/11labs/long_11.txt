@@ -1,0 +1,1 @@
+The third problem matters most for chips. A computer chip runs on tiny switches that turn on and off billions of times a second. To do that, a material needs something called a band gap. A band gap is a kind of energy step that lets a material stop the current completely. Silicon has one. Normal graphene doesn't. It conducts so well that you can't fully switch it off.

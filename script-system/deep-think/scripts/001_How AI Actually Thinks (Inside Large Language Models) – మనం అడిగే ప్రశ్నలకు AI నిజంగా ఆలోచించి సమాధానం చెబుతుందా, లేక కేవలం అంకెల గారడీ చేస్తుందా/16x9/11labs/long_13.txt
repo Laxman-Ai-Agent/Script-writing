@@ -1,0 +1,1 @@
+This also explains the model's biggest weakness. Because it is built to produce likely text, it can produce answers that sound completely right and are totally wrong. That is called a hallucination. The model is not lying on purpose. Sounding sure and being correct are just two very different things, and training rewards the first one far more easily.

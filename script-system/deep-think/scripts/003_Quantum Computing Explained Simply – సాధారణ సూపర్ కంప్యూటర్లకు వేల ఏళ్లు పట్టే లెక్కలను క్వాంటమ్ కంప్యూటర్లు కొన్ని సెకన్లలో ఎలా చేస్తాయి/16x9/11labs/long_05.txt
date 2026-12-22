@@ -1,5 +1,5 @@
-This race isn't new. In 2019, Google said its earlier chip, Sycamore, did a task in about two hundred seconds. They claimed the best supercomputer would need ten thousand years. IBM disagreed fast. It said a smarter method on a normal supercomputer could do it in about two and a half days.
+This race isn't new. In twenty nineteen, Google said its earlier chip, Sycamore, did a task in about two hundred seconds. They claimed the best supercomputer would need ten thousand years. I. B. M. disagreed fast. They said a smarter method on a normal supercomputer could do it in about two and a half days.
 
 That fight tells you something important. Both tests were built to be hard for normal computers. They don't solve any real-world problem. Even Google says the next goal is a calculation that's actually useful. It's a bit like a sprinter beating a car on a track made only for sprinters.
 
-The bigger news in Willow was about errors. Usually, the more qubits you add, the more mistakes creep in. Willow showed the opposite. Google grouped many physical qubits into one more reliable unit, called a logical qubit. A logical qubit is a team of qubits that checks each other's mistakes.
+The bigger news in Willow was about errors. Usually, the more qubits you add, the more mistakes creep in. Willow showed the opposite. Google grouped many physical qubits into one more reliable unit, called a logical qubit. Think of a logical qubit as a team of qubits that checks each other's mistakes.

@@ -4,10 +4,10 @@ Here's how it works. A computer file is just zeros and ones. DNA has four letter
 
 It's already been done. Labs have stored a whole book, Shakespeare's sonnets, a short film and even a gift card. And DNA lasts. A 2021 study in Nature read DNA from mammoth teeth over a million years old.
 
-So why isn't your phone using it?
+So what's the problem?
 
 Because writing DNA is painfully slow and expensive. In 2019, Microsoft and the University of Washington stored one word, hello. Just five bytes... and it took about twenty-one hours. Harvard's Wyss Institute puts the cost at around three thousand five hundred dollars for a single megabyte.
 
 So the molecule that could hold the world's memory for a million years still can't save a selfie cheaply.
 
-Will DNA become our long-term archive, or will hard drives keep winning on price? Drop your pick in the comments... and follow along to see whether that price ever comes down.
+Will DNA become our long-term archive, or will hard drives keep winning on price? Make your case in the comments... and follow along to see whether that price ever comes down.

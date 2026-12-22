@@ -1,0 +1,1 @@
+So, the short version. Solid-state batteries swap the burnable liquid for a thin solid layer, and that allows lithium metal, which packs far more energy. But spikes, cracks and pressure make them very hard to build in huge numbers. So that ten-minute coffee stop depends less on a lab and more on a factory.

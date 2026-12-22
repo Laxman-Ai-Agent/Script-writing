@@ -66,7 +66,7 @@ Only for Zumba Fitness. Other channels never use these files.
 6. **Ending (5.0c).**
 
 **5.0c Ending (Surya recap, opinion లేకుండా):**
-- **LONG:** `ఇప్పుడు మొత్తం కథ ఒకసారి చూద్దాం` భావం (wording మారుస్తూ) + 2-3 చిన్న lines లో chain → ఒక `అంటే ...` science summary line (fact మాత్రమే) → డాక్టర్ / trainer సంప్రదింపు సూచన → Module 6 Closing CTA (Follow + Comment). Subscribe / Bell / Like-Share / mid-video CTA వద్దు.
+- **LONG:** `ఇప్పుడు మొత్తం కథ ఒకసారి చూద్దాం` భావం (wording మారుస్తూ) + 2-3 చిన్న lines లో chain → ఒక `అంటే ...` science summary line (fact మాత్రమే) → డాక్టర్ / trainer సంప్రదింపు సూచన → CTA (Common DNA 1.9: రకాలు, mid-roll, approved lines; అక్కడ Zumba కి వద్దన్న numbers తప్ప).
 - **Short:** `అంటే ...` one-line summary → (అవసరమైతే) డాక్టర్ సలహా line → Closing CTA (04).
 
 ### 5.1 Retention & Visual-Anchor Rules

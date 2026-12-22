@@ -1,0 +1,3 @@
+That's one reason other countries built their own systems. Europe has Galileo, Russia has GLONASS, China has BeiDou, and India has NavIC. Most phones listen to several at once. NavIC shows how hard this is. It was planned with seven satellites, but failing clocks kept pulling the number down. In December 2026, a new satellite brought it back to four, the bare minimum. The case for finishing it is that India wouldn't have to lean on another country's military. The case against is that phones already mix many systems, which is a natural backup.
+
+And about that tracking worry from the start. GPS itself is one-way. The satellites never learn who's listening. If your location gets shared, it's your apps sending it over the internet, not GPS.

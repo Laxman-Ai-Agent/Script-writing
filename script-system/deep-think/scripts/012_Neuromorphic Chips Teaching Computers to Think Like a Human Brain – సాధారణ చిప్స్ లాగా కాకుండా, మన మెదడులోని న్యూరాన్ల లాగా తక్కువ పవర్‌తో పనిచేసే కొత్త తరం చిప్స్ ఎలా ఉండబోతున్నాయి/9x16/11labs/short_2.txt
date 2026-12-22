@@ -6,4 +6,4 @@ Mostly software. Today's AI is trained for normal chips, and spiking networks ar
 
 So the chip that saves power by staying quiet... is still waiting for its first big job.
 
-Will brain-like chips run the AI in our phones one day, or stay inside sensors and labs? Drop your guess in the comments... and follow for more of the hardware hiding inside your gadgets.
+Will brain-like chips run the AI in our phones one day, or stay inside sensors and labs? I'd love to read your guess in the comments... and a follow gets you more of the hardware hiding inside your gadgets.

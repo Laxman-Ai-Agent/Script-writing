@@ -1,7 +1,9 @@
+There's a lot more hidden tech like this under our feet, and under the sea... subscribe to Deep Think and we'll keep digging it up.
+
 So why not satellites? Two reasons. Distance, and how much data they can carry.
 
 Many traditional internet satellites sit about thirty-six thousand kilometres above us. A signal going up and back down takes about a quarter of a second. The reply takes the same again. You'd feel that lag on every video call. Newer satellites like Starlink fly much lower, so that delay is far smaller.
 
-The bigger problem is capacity. One modern cable, Google's Dunant cable across the Atlantic, was built to carry two hundred and fifty terabits every second. Google said that's like sending the entire digitised Library of Congress three times every second. Satellites can't move that much data at that cost.
+The bigger problem is capacity. One modern cable, Google's Dunant cable across the Atlantic, was built to carry two hundred and fifty terabits every second. Google said that's like sending the entire digitised Library of Congress three times every second. Satellites simply can't move that much data at that cost.
 
-That's why satellites mostly serve remote villages, ships and planes. The cables do the heavy lifting.
+That's why satellites mostly serve remote villages, ships, and planes. The cables do the heavy lifting.

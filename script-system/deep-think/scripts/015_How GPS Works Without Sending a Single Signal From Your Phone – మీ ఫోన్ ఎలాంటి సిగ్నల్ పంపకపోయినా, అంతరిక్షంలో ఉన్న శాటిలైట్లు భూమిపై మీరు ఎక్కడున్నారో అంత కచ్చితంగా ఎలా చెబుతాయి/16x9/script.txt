@@ -1,0 +1,33 @@
+A lot of people believe GPS is how a phone gets tracked. That somewhere up in space, a satellite is watching your little blue dot move. But GPS can't see you at all... and your phone never sends it a single signal. It only listens. According to the US government's official GPS site, a little over thirty working satellites circle about twenty thousand kilometres above us. And every one of them carries a strange correction, set before launch, that comes straight from Einstein. So how does a phone that stays silent know where you're standing, often to within five metres? Why does it need four satellites, not one? And what would happen to your map without that correction? Let's start where the whole idea began... with a beeping metal ball in 1957.
+
+In October 1957, the Soviet Union launched Sputnik. Days later, two physicists at Johns Hopkins, William Guier and George Weiffenbach, tuned a radio to its beep. The tone shifted as it passed overhead. That's the Doppler effect, the reason an ambulance siren sounds higher coming toward you. From that shift, they worked out Sputnik's path. Then their boss, Frank McClure, flipped it around. If you know where the satellite is, the same shift tells you where you are. That idea became Transit, a navy system for submarines.
+
+Then came Labor Day weekend, 1973. An Air Force officer, Bradford Parkinson, gathered about a dozen people in a nearly empty Pentagon. In one weekend, they mixed the best parts of rival designs into the GPS we use today.
+
+Now here's the core idea, and it's simpler than it sounds. Every GPS satellite keeps broadcasting two things. This is where I am... and this is the exact moment I sent this message. Your phone hears it and checks when it arrived. That gap tells it how far away the satellite is.
+
+Think of a thunderstorm. You see the lightning, then count the seconds until the thunder. More seconds means the storm is further away. GPS does the same thing with radio waves moving at the speed of light. A signal from twenty thousand kilometres up reaches you in roughly one fifteenth of a second.
+
+One distance alone isn't enough. It only tells your phone it's somewhere on a giant invisible ball around that satellite. Add a second satellite, and the two balls cross in a ring. A third narrows that ring down to a point. This is called trilateration. It simply means finding a spot by measuring its distance from several known points.
+
+So why do phones look for four? Because of the clocks. The satellites carry atomic clocks, which hardly drift at all. Your phone has a cheap quartz clock, the same kind inside a wristwatch. And here the maths gets strict. Light covers about three hundred metres in one millionth of a second. If your phone's clock is off by just that much, you'd be three hundred metres off. The fourth satellite fixes this. With four distances, the phone solves for its position and its own clock error at the same time.
+
+Now think about your own day. If GPS went dark for a whole day, what in your life would stop working first? Hold that thought.
+
+For years, this was a military system. In 1983, a Korean Air Lines jet drifted into Soviet airspace and was brought down. Two hundred sixty-nine people lost their lives. Soon after, President Ronald Reagan announced GPS would be free for civilians worldwide. Even then, the public signal was kept blurry on purpose, until President Bill Clinton switched that off in 2000. Today, the official GPS site says a phone under open sky is usually right to within about five metres.
+
+Now, that Einstein correction I mentioned at the start. Up there, gravity is weaker, and Einstein showed that clocks run faster where gravity is weaker. That makes the satellite clocks gain about forty-five millionths of a second a day. But they're also moving fast, and speed slows a clock down by about seven. Put together, they run ahead by roughly thirty-eight millionths of a second every day.
+
+Sounds tiny. But remember, each millionth is about three hundred metres. Left alone, your position would drift by more than ten kilometres a day, according to Physics Today. So engineers set every satellite clock to tick slightly slow before launch. Once it's in orbit, it ticks at exactly the right speed.
+
+This clever system does have a weak spot. By the time a GPS signal reaches the ground, it's extremely faint. A stronger signal nearby can drown it out, which is called jamming. Or someone can send a fake one, which is called spoofing. OPSGROUP, which tracks problems for pilots, says spoofing was hitting about fifteen hundred flights a day by late 2024.
+
+That's one reason other countries built their own systems. Europe has Galileo, Russia has GLONASS, China has BeiDou, and India has NavIC. Most phones listen to several at once. NavIC shows how hard this is. It was planned with seven satellites, but failing clocks kept pulling the number down. In December 2026, a new satellite brought it back to four, the bare minimum. The case for finishing it is that India wouldn't have to lean on another country's military. The case against is that phones already mix many systems, which is a natural backup.
+
+And about that tracking worry from the start. GPS itself is one-way. The satellites never learn who's listening. If your location gets shared, it's your apps sending it over the internet, not GPS.
+
+So that's the silent phone, explained. A little over thirty satellites keep broadcasting where they are and when they spoke. Your phone just listens, times four of those messages, and works out the rest. Einstein's effect is quietly cancelled before launch. And all of it rests on a signal fainter than you'd guess.
+
+Being exact isn't enough. A system the whole world leans on also has to be hard to fool. Here's where I land. I think the clocks and the maths are solved problems. The open problem is trust. A signal this faint can be faked from the ground, and planes are already seeing it. So in my view, backup systems and harder-to-fake signals should be treated like basic roads, not a luxury.
+
+Now over to you. Should India push hard to finish NavIC, or just rely on a mix of GPS, Galileo and the rest? Share your view in the comments. And if this changed how you look at that little blue dot, a subscribe helps me make the next one.

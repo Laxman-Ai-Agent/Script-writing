@@ -1,0 +1,5 @@
+Your phone finds you on a map using GPS... but it never sends a single signal to the satellites. GPS only talks. Your phone only listens.
+
+According to the official US GPS site, a little over thirty satellites circle about twenty thousand kilometres up. Each one keeps broadcasting two things... where it is, and the exact moment it sent the message.
+
+So how does a silent phone turn that into your location? It times the message. It's like counting the seconds between lightning and thunder. The delay tells the phone how far away each satellite is. Three distances pin down a point. A fourth one corrects your phone's cheap clock. That matters, because light travels about three hundred metres in one millionth of a second.

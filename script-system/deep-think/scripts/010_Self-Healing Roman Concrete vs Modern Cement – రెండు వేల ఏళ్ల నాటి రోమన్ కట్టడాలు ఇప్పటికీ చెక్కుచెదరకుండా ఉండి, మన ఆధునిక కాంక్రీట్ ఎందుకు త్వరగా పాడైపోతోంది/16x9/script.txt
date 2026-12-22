@@ -16,7 +16,7 @@ That heat left behind small pockets of lime that never fully blended in. And tha
 
 The team tested this. They made samples with quicklime, cracked them on purpose, and ran water through the cracks. Within two weeks, the cracks had sealed and the water couldn't get through. A matching sample made without quicklime never healed.
 
-Now you might be wondering, if our concrete is the newer invention, why does it fail so much sooner? Fair question. Most of the answer is steel.
+But hold on. If our concrete is the newer invention, why does it fail so much sooner? Most of the answer is steel.
 
 Modern cement is called Portland cement. A bricklayer from Leeds named Joseph Aspdin patented an early version in 1824. It sets fast, and it's much stronger than the Roman mix when you squeeze it. But concrete is weak when you pull or bend it. So engineers started putting steel bars inside. Those bars are called rebar.
 
@@ -30,12 +30,12 @@ There's a climate side too. Making cement means baking limestone in giant kilns,
 
 That's why scientists aren't trying to copy Rome exactly. They're trying to borrow from it. Masic's group has suggested adding quicklime to modern mixes, so that small cracks can seal themselves. In 2025, the same team studied an unfinished building site in Pompeii, frozen in place by the eruption of 79 AD. They found dry ash and quicklime already mixed together, waiting for water. That backs up the hot mixing idea. Still, this works in the lab and in old ruins. It hasn't been proven in big modern structures yet.
 
-Some engineers say self-healing concrete could cut repair bills and emissions for decades. Others point out that modern buildings need a speed and strength the Roman mix simply can't give.
+If it does work at full scale, self-healing concrete could cut repair bills and emissions for decades. The other side is just as real, though. Modern buildings need a speed and strength the Roman mix simply can't give.
 
 So here's the whole picture. The Romans used volcanic ash and hot lime. Their sea walls grew new crystals in saltwater, and their mortar patched its own cracks. We built stronger, faster concrete, then hid steel inside it... and the steel became the thing that brings it down.
 
 The oldest answer isn't always the weaker one. Sometimes it's just the slower one.
 
-To me, the real problem isn't that our concrete is weak. It's that we designed it to be finished fast, not to last. I think a structure should be judged on how long it stands, not just how strong it is on day one. Rebuilding every bridge every sixty years costs us twice... once in money, and once in carbon.
+Our concrete isn't weak. We just designed it to be finished fast, not to last. I think a structure should be judged on how long it stands, not just how strong it is on day one. Rebuilding every bridge every sixty years costs us twice... once in money, and once in carbon.
 
 So which would you rather build... a building that's ready next month, or one your great-great-grandchildren could still walk into? Those white lumps everyone called a mistake have been quietly answering that question for two thousand years.

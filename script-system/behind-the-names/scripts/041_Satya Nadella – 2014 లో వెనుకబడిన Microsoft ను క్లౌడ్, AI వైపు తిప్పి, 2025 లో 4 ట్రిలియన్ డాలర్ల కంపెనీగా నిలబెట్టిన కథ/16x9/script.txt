@@ -1,0 +1,45 @@
+There's a story people love to tell about Satya Nadella. Microsoft was dying, he walked in, and he saved it. It just isn't quite what happened.
+
+When Nadella became CEO in February 2014, Microsoft was still making billions of dollars every year. Windows and Office sat on almost every office computer in the world. The real problem was quieter... the company was missing the future. Phones belonged to Apple and Google. And Microsoft's share price was still below where it had stood at the end of 1999.
+
+Back then, the whole company was worth a little over three hundred billion dollars. In July 2025, it crossed four trillion. CNBC and Fortune both reported those numbers. So what did a quiet engineer from Hyderabad actually change? What did he have to give up on first? And does he really deserve all the credit? Let's go back to where he grew up.
+
+Satya Nadella was born in Hyderabad in 1967. His father was an IAS officer. The IAS is the Indian Administrative Service, the top level of the country's civil service. His mother taught Sanskrit at a college.
+
+He studied electrical engineering at Manipal, then did a master's in computer science in Wisconsin. In 1992, he applied to Microsoft.
+
+That interview had one odd question. A manager named Richard Tait asked what he'd do if he saw a baby lying in the street, crying. Nadella said he'd call 911. Tait walked him out and told him, more or less, you need some empathy, man... pick up the baby. Nadella thought he'd blown it. He got the job anyway. Keep that question in mind, because it comes back.
+
+He married Anu in 1992, and by then he already had a green card. A green card lets you live and work in America for good. But for the wife of a green card holder, the visa wait ran for years. So in 1994, he went to the US embassy in New Delhi and gave his green card up. He went back to a temporary work visa, just so Anu could join him sooner.
+
+In 1996, their son Zain was born with cerebral palsy, a condition that affects movement from birth. Nadella has written that Zain changed how he saw his life and his work. That empathy Richard Tait asked for in the interview... he says he really learned it at home.
+
+At Microsoft, he ran engineering for Bing, the search engine. In 2011, he took over Server and Tools, the group that ran Azure. Azure is Microsoft's cloud. Here, a cloud means companies rent computing power and storage over the internet instead of buying their own machines. Under him, that group's yearly revenue grew from about sixteen billion dollars to over twenty billion.
+
+Meanwhile, the man at the top, Steve Ballmer, had made a big bet on phones. In 2013, Microsoft agreed to buy Nokia's phone business for about seven billion dollars. Then, in February 2014, Ballmer stepped down. Nadella became only the third CEO in Microsoft's history, after Bill Gates and Ballmer.
+
+On his first day, he used a simple phrase... mobile first, cloud first. Seven weeks later, he held his first big press event. And the product he showed was Office... on Apple's iPad. For years, Microsoft had kept Office close to Windows to protect it. Now its new boss was putting it on a rival's tablet.
+
+Quick one. If stories like this are your thing, subscribe right now.
+
+Not long after, Nadella stood on stage in front of a slide that read, Microsoft loves Linux. Linux is a free operating system that Microsoft had treated as an enemy for years. Now Microsoft would go wherever its customers already were.
+
+Inside the company, he pushed an idea from the psychologist Carol Dweck, called growth mindset. It's the belief that skills grow with effort, so a mistake is something to learn from. In his words, Microsoft had to stop being a company of know-it-alls and become one of learn-it-alls.
+
+He got a hard test of that himself. In October 2014, at a big conference for women in computing, he was asked how women should ask for a raise. His answer was to trust the system and good karma. The backlash came within hours. That same day, Nadella emailed his staff and wrote that he had answered the question completely wrong.
+
+The hardest calls were about people. In July 2014, Microsoft announced it would cut up to eighteen thousand jobs, many of them from the Nokia side. A year later, it went further. It wrote down seven point six billion dollars on the Nokia deal and cut about seven thousand eight hundred more jobs. A write-down is when a company admits that something it bought is now worth far less than it paid.
+
+Then came the buying. LinkedIn in 2016, for about twenty-six billion dollars. GitHub in 2018, for seven and a half billion. GitHub is where millions of programmers store and share their code.
+
+By April 2019, Microsoft was worth one trillion dollars. That same year, it put one billion dollars into a research lab called OpenAI. When ChatGPT arrived in late 2022, it ran on Azure. In January 2023, Microsoft announced a new multibillion-dollar deal with OpenAI. In July 2025, Microsoft said Azure and its other cloud services had passed seventy-five billion dollars in sales for the year. Within a day, its value crossed four trillion.
+
+So who deserves the credit? Here's the fair case against giving him all of it. Azure was launched in 2010, under Ballmer. Nadella was running that cloud group before he ever became CEO. And the AI wave was built on OpenAI's research, not Microsoft's own. The case for him is just as solid. Ballmer's Microsoft had plenty of cash too, yet its share price hardly moved for over a decade. What changed after 2014 was what the company was willing to do... work with rivals, drop failed bets, and back an outside lab early.
+
+Let's put it together. A civil servant's son from Hyderabad. An interview he thought he'd failed over a crying baby. A green card he handed back for his wife. And a company that was rich but stuck, until he opened it up to the very rivals it had fought.
+
+Sometimes the bravest thing a leader does isn't starting something new. It's admitting the old plan is finished.
+
+I think the boldest move here wasn't the cloud or the OpenAI deal. It was that Nokia write-down in 2015. He was writing off his old boss's seven billion dollar bet, eighteen months into the job. And it cost thousands of people their work, which shouldn't be glossed over. But until he did it, Microsoft could keep pretending the phone fight wasn't lost... and you can't build the next thing while you're still defending the last one.
+
+So what do you think... did Satya Nadella truly turn Microsoft around, or did he take over at the perfect moment, with the cloud already half built? Which part stayed with you the most? Put it in the comments.

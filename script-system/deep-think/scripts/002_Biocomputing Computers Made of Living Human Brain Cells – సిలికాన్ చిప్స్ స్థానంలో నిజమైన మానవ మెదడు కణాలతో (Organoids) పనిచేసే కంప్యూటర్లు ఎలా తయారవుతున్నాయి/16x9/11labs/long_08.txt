@@ -1,1 +1,5 @@
-Let me ask you something here. If cells on a chip can learn a game, would you call that a computer, or something closer to a living thing? Keep that thought, because the scientists are asking it too.
+Let's trace the whole path once more. Ordinary cells become stem cells. Stem cells become neurons. Neurons sit on electrodes, get signals, and learn. They have played Pong, told voices apart, and now sit in machines anyone with a lab and approval can buy.
+
+The real takeaway here is that nature already solved a problem our best chips still struggle with. My honest guess is that these living computers won't replace your laptop anytime soon. Their real value right now is teaching us how learning works inside real neurons. And that could end up shaping the next generation of normal chips too.
+
+So what do you think... is a computer made of human brain cells a smart step forward, or a line science shouldn't cross? Subscribing is the easiest way to catch where these living computers go next.

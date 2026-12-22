@@ -1,0 +1,35 @@
+You've probably used something Mark Zuckerberg built, maybe even today. What most people don't know is how it really started. It began with a website Harvard shut down within days... and a trip to the college's discipline board. The Harvard Crimson, the student paper, covered it back in 2003. Later, his company would live by a famous motto. Keep that motto in mind, because one day he quietly changed it. So how does a nineteen-year-old in a dorm room end up connecting billions of people? Why did he say no to a billion dollars? And what did all that speed cost? Let's start in a small town just outside New York.
+
+Mark was born on 14 May 1984, in White Plains, and grew up in nearby Dobbs Ferry. His father was a dentist who worked from an office in the family home. His mother was a psychiatrist. When Mark was about twelve, he wrote a small messaging program for that office. Now the receptionist could tell his father a patient had arrived without shouting across the house. The family called it ZuckNet. His parents saw how much he loved this, so they found him a software tutor.
+
+At Phillips Exeter, a private school, he and a friend built a music player called Synapse. It learned what you liked and picked the next song for you. Companies including AOL and Microsoft showed interest in it. He turned them down. In 2002, he went to Harvard instead.
+
+In his second year, in late October 2003, he built a site called Facemash. It showed two student photos side by side and asked which person looked better. To get those photos, he took them from the college's online house directories, without asking anyone. According to the Crimson, about four hundred and fifty people visited in the first few hours. They voted at least twenty-two thousand times. Then the complaints came. Student groups were upset, and his internet connection was cut. He was called before the Administrative Board. That's Harvard's committee that deals with student discipline. He apologised in public, and he was allowed to stay.
+
+A few months later, on 4 February 2004, he launched something new from his room in Kirkland House. He called it Thefacebook. Each student got a profile with a photo, a few interests and a list of friends. Within about a month, more than half of Harvard's undergraduates had signed up. Eduardo Saverin put in money, while Dustin Moskovitz, Chris Hughes and Andrew McCollum helped build and spread it. Soon it opened at Stanford, Columbia and Yale.
+
+But the trouble had already begun. Twins Cameron and Tyler Winklevoss, along with Divya Narendra, said he'd agreed to build their site, HarvardConnection. They said he used their idea instead. He denied it. The fight went on for years. In 2008, they settled for a package worth about sixty-five million dollars, twenty million of it in cash.
+
+That summer of 2004, Mark moved to Palo Alto in California. The investor Peter Thiel put in five hundred thousand dollars. Mark never went back to finish college. And inside the company, one motto ruled everything... move fast and break things. It meant ship new features quickly, and fix the mistakes later.
+
+In 2006, Yahoo offered to buy Facebook for about one billion dollars. Mark was twenty-two. Peter Thiel later said he barely took the idea seriously. But saying no wasn't easy. Mark has said the offer tore the company apart. Within about a year, almost his whole management team had left.
+
+That same September, he launched News Feed. Before that, you had to visit each friend's page to see what was new. News Feed put all those updates on one page. Users were furious. One protest group passed a million members. Mark wrote a public post that began, "Calm down. Breathe. We hear you." Within days, the team added new privacy controls. Later that month, Facebook opened to anyone aged thirteen or older. And the feed people hated became the heart of the whole site.
+
+Then came the growth years. In 2008, Sheryl Sandberg joined as chief operating officer. That's the person who runs the daily business, so the founder can focus on the product. In 2012, Facebook bought Instagram for about one billion dollars. Instagram had just thirteen employees. That May, Facebook had its IPO. An IPO is when a company first sells its shares to the public. The price was thirty-eight dollars a share, and for months it stayed below that. In 2014, Facebook bought WhatsApp for about nineteen billion dollars.
+
+And in 2014, remember that motto? Mark changed it. Move fast and break things became move fast with stable infrastructure. Even he could see that breaking things gets expensive when billions of people depend on you.
+
+The biggest test came in 2018. A researcher had made a personality quiz app on Facebook. It collected data from the people who took it, and from their friends too. In the end, data on up to eighty-seven million people reached a political consulting firm called Cambridge Analytica. In April 2018, Mark faced two days of questions from the United States Congress. He admitted they hadn't taken a broad enough view of their responsibility. He called that a big mistake. In 2019, the Federal Trade Commission fined the company five billion dollars. That's the American agency that protects consumers. It was a record penalty.
+
+In 2021, the company renamed itself Meta. Mark bet heavily on the metaverse. The metaverse is the idea of online worlds you step into with a headset. Meta's own reports show that division has lost tens of billions of dollars so far. Still, Facebook alone is used by more than three billion people every month.
+
+So people see this story in two very different ways. Supporters say he built a tool that keeps families in touch across countries. They point out that small shops can reach customers for very little money. Critics, including United States regulators, say the company grew much faster than its care for people's data.
+
+Let's put it all together. A boy wrote a messaging program for his father's dental office. In college, his first big site got him called before the discipline board. Months later, Thefacebook started in a dorm room. He said no to a billion dollars at twenty-two. He survived a user revolt over News Feed. Then he spent the next decade answering for the speed that made it all possible.
+
+Sometimes the habit that builds something is the same habit that later needs fixing.
+
+Now, for what it's worth, I think the motto tells the whole story better than any lawsuit does. Moving fast is how a student site beat much bigger companies. But data about real people isn't a feature you can patch next week. To me, the timing says it all. The motto changed in 2014, but the biggest scandal still came in 2018... the lesson arrived late.
+
+So which side are you on? Did Facebook grow too fast to be careful, or was speed the only way it could ever beat the giants? Which moment hit you hardest? Put it in the comments, and follow. See you in the next one.

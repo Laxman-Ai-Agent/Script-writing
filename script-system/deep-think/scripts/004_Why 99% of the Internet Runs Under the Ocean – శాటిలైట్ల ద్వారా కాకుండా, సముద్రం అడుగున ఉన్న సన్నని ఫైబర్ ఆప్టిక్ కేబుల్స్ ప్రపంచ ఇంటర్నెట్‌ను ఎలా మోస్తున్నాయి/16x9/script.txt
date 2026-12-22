@@ -1,0 +1,43 @@
+You send a voice note to a cousin in America. It reaches them in about a second. Most of us imagine it flying up to a satellite and back down. It doesn't. It goes down... to the bottom of the ocean.
+
+TeleGeography is a research firm that maps these networks. It says about ninety-nine percent of the data moving between continents travels through cables on the sea floor. There are around six hundred of them, working or being built. Laid end to end, they'd wrap around the Earth more than thirty times.
+
+So how does a cable thinner than your wrist carry most of the world's internet? Why don't we just use satellites? And what happens when a ship's anchor drags across one? Let's follow one message all the way across.
+
+The idea is actually older than you'd think. In August eighteen fifty-eight, the first telegraph cable across the Atlantic carried a message from Queen Victoria to the American president, James Buchanan. It was only ninety-eight words long. It took about sixteen hours to get through.
+
+Within a few weeks, that cable stopped working for good. Engineers had pushed far too much voltage through it. It wasn't until eighteen sixty-six that a giant ship called the Great Eastern laid a cable that finally lasted. Then, in nineteen eighty-eight, the first fibre optic cable crossed the Atlantic. It was called T. A. T. eight, and it changed what these cables could carry.
+
+So what's actually inside one today? In the deep ocean, a cable is about as thick as a garden hose. At its centre are a few glass fibres, each about as thin as a human hair. Around them sit layers of copper, steel wire, and plastic... to protect the glass and carry power.
+
+Near the coast, where ships and fishing nets work, the cable gets extra steel armour. It's often buried under the seabed, too. Out in the deep sea, it simply lies on the ocean floor, in some places around eight kilometres down.
+
+Now, your voice note. It travels as light. A laser at one end flashes on and off billions of times every second. In simple terms, each flash and each gap is a piece of your message. The glass is so clear that the light can travel a very long way inside it.
+
+But light still fades over distance. So every fifty to a hundred kilometres, there's a box on the cable called a repeater. A repeater is an amplifier that boosts the light so it keeps going. Those repeaters need electricity, and it's sent all the way from the shore, at up to about fifteen thousand volts.
+
+If you like seeing how the everyday things in your life really work, subscribe... there's a lot more hiding under the surface.
+
+So why not satellites? Two reasons. Distance, and how much data they can carry.
+
+Many traditional internet satellites sit about thirty-six thousand kilometres above us. A signal going up and back down takes about a quarter of a second. The reply takes the same again. You'd feel that lag on every video call. Newer satellites like Starlink fly much lower, so that delay is far smaller.
+
+The bigger problem is capacity. One modern cable, Google's Dunant cable across the Atlantic, was built to carry two hundred and fifty terabits every second. Google said that's like sending the entire digitised Library of Congress three times every second. Satellites simply can't move that much data at that cost.
+
+That's why satellites mostly serve remote villages, ships, and planes. The cables do the heavy lifting.
+
+Here's a fact that surprises a lot of people. These cables break all the time. The International Cable Protection Committee says there are around one hundred and fifty to two hundred faults a year. Most aren't caused by sharks, or by anything dramatic. They come from fishing gear and ship anchors dragging along the seabed.
+
+Nature plays a part, too. In January twenty twenty-two, an undersea volcano near Tonga erupted. It cut the only cable linking Tonga to the rest of the world. For about five weeks, the country was almost offline, getting by on limited satellite links.
+
+So how do you fix a cable lying kilometres underwater? A special repair ship sails to the spot. It lowers a hook called a grapnel, drags it along the bottom, and lifts the broken cable up onto the deck. Engineers join the glass fibres back together, test them, and lower everything down again. One repair can take days, sometimes weeks, depending on the weather and the depth.
+
+And why doesn't one break shut down the whole internet? Because most countries are linked by many cables. When one fails, the data is sent through the others. India, for example, has cable landing points in cities like Mumbai and Chennai, connecting it to Europe, Africa, and Southeast Asia.
+
+One more thing has changed quietly. These cables used to be built mostly by phone companies. Now, according to TeleGeography, big tech firms like Google, Meta, Microsoft, and Amazon pay for a large share of new ones. Some people say that's good, because these firms have the money to build faster routes. Others worry it puts too much of the world's internet in the hands of a few companies.
+
+So let's go back to that voice note. It turned into flashes of light and raced through a glass thread thinner than a hair. Repeaters on the sea floor kept it strong. And about a second later, it came out on another continent. Satellites help, but the ocean floor carries the load.
+
+The things we depend on most are often the ones we never see. To me, the surprising part isn't the speed. It's how exposed these cables are. They lie mostly unguarded on the seabed, and something damages one every few days. I think countries should treat them like roads and power lines, and build backup routes before the next big break, not after.
+
+So what's your take... should these cables stay mostly in the hands of big companies, or should governments own more of them? Tell me in the comments.

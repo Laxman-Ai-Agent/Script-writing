@@ -1,0 +1,49 @@
+Most people think a quantum computer is just a faster computer... one that tries every possible answer at the exact same time. That's not how it works, and the real trick is a lot stranger.
+
+In December twenty twenty-four, Google showed off a chip called Willow. According to Google, it finished one test calculation in under five minutes. The same job, they estimated, would take today's fastest supercomputer ten septillion years. That's a one with twenty-five zeros after it. Longer than the universe has existed.
+
+So what's going on inside that chip? Why does it have to be kept colder than outer space? And if it's that powerful, why isn't there one on your desk? Let's slow down and build it up, starting from a single bit.
+
+Your laptop thinks in bits. A bit is a tiny switch that's either off or on, zero or one. Every photo, every song, every message you send is just a long line of these switches. Billions of them, flipping very fast, one clear state at a time.
+
+A quantum computer uses qubits instead. A qubit is a bit that follows the rules of quantum physics, the physics of very small things like atoms and electrons. And at that size, nature behaves in ways that feel completely wrong to us.
+
+A qubit can be in a mix of zero and one at once. This is called superposition. Think of a coin spinning on a table. While it spins, it isn't heads or tails yet. Only when it falls flat do you get one answer.
+
+Then there's entanglement. When two qubits are entangled, they're linked as one system. Measure one, and you learn something about the other right away. Einstein didn't like this at all. In a letter in nineteen forty-seven, he called it spooky action at a distance.
+
+Now, this is where most explanations go wrong. They say a quantum computer checks every answer at once and just picks the right one. If that were true, it would be easy. The problem is, when you read a qubit, you get only one result. Zero or one. Everything else is gone.
+
+So the real skill is something called interference. Interference is what happens when waves meet. Two waves can add up and grow bigger, or cancel each other out. Noise-cancelling headphones use the exact same idea.
+
+A quantum program is built so the paths leading to wrong answers cancel each other... and the paths to the right answer get stronger. When you finally look, the right answer is the one most likely to show up. That's why Scott Aaronson, a computer scientist at the University of Texas, keeps pushing back on the every-answer-at-once story.
+
+There's a catch, though. Qubits are very fragile. A little heat, a tiny vibration, even a weak radio signal can knock them out of their quantum state. This is called decoherence. It's when a qubit loses its quantum behaviour and becomes an ordinary, useless bit.
+
+That's why chips like Willow sit inside a tall golden machine called a dilution refrigerator. It hangs from the ceiling like a chandelier, plate after shiny plate. At the bottom, the chip is cooled to about fifteen thousandths of a degree above absolute zero. Deep space is around two point seven degrees above it. So yes... the inside of that fridge is colder than space.
+
+This race isn't new. In twenty nineteen, Google said its earlier chip, Sycamore, did a task in about two hundred seconds. They claimed the best supercomputer would need ten thousand years. I. B. M. disagreed fast. They said a smarter method on a normal supercomputer could do it in about two and a half days.
+
+That fight tells you something important. Both tests were built to be hard for normal computers. They don't solve any real-world problem. Even Google says the next goal is a calculation that's actually useful. It's a bit like a sprinter beating a car on a track made only for sprinters.
+
+The bigger news in Willow was about errors. Usually, the more qubits you add, the more mistakes creep in. Willow showed the opposite. Google grouped many physical qubits into one more reliable unit, called a logical qubit. Think of a logical qubit as a team of qubits that checks each other's mistakes.
+
+When they made that team bigger, the error rate went down, roughly by half each time. Their paper in Nature called this working below threshold. Researchers had been chasing that result for almost thirty years.
+
+So what will these machines actually be good at? Mostly three kinds of problems.
+
+The first is simulating nature. Molecules follow quantum rules, so a quantum computer can model them in their own language. Richard Feynman suggested exactly this in nineteen eighty-one. It could help design new materials and better batteries.
+
+The second is optimisation. That means finding the best choice out of a huge number of options, like the best route for thousands of delivery trucks.
+
+The third is breaking certain codes. In nineteen ninety-four, a mathematician named Peter Shor showed that a big enough quantum computer could crack the encryption that protects online banking. In twenty twenty-five, Google researcher Craig Gidney estimated it would take just under a million qubits. Willow has a hundred and five. Still, the U. S. standards agency NIST released new quantum-safe encryption standards in August twenty twenty-four, just to be ready.
+
+For games, email, or videos, your laptop will stay faster and cheaper. A quantum computer isn't a better laptop. It's a special tool for special problems.
+
+So when will it be useful? People don't agree. Google's quantum team said in early twenty twenty-five that it expects real applications within five years. Nvidia's boss, Jensen Huang, said that same January that very useful ones could be fifteen to thirty years away. He later softened that.
+
+Let's put it all together. A qubit can hold a mix of zero and one. Entanglement links qubits into one system. Interference makes wrong answers cancel out. And all of it has to happen in a fridge colder than space, before the qubits fall apart. Those thousands of years squeezed into minutes are real... but only on very special tests, for now.
+
+The loudest number in a headline is rarely the most important one. Honestly, I think the real story of Willow isn't the septillion years. It's the error rate going down as the chip grew. Speed records get beaten all the time, but fixing errors is what turns a lab experiment into a working machine.
+
+So which side are you on... is this the start of a new kind of computing, or a lab trick that's still decades from being useful? Write your side in the comments.

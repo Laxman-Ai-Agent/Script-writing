@@ -1,0 +1,5 @@
+Most people think a quantum computer is just a faster computer. One that tries every possible answer at the same time. That's not how it works... and the real trick is a lot stranger.
+
+In December 2024, Google showed off a chip called Willow. According to Google, it finished one test calculation in under five minutes. The same job, they estimated, would take today's fastest supercomputer ten septillion years. That's a one with twenty-five zeros after it. Longer than the universe has existed.
+
+So what's going on inside that chip? Why does it have to be kept colder than outer space? And if it's that powerful, why isn't there one on your desk? Let's slow down and build it up, starting from a single bit.

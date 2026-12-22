@@ -1,0 +1,9 @@
+In March 1914, he finally sailed for England.
+
+Cambridge was a different world. Cold weather, strange food, and a war starting around him. He was a strict vegetarian, and during the First World War, the right food was hard to find. He often cooked for himself in his room.
+
+The work was hard in another way too. Hardy kept telling him to write proper proofs. Ramanujan kept jumping straight to the answer. Two very different minds... and somehow, they made it work.
+
+Together, they cracked a famous problem about partitions. A partition is the number of ways you can split a number into smaller whole numbers. Four, for example, can be split five ways.
+
+For big numbers, the count explodes. For two hundred, it's almost four trillion. Another mathematician had worked that out by hand, slowly. Hardy and Ramanujan's formula landed on the exact same answer.

@@ -14,8 +14,8 @@ Per row (found by the number at the start of column A "NNN_<title>", folder NNN_
   - parts:  only a MISSING 16x9/11labs or 9x16/11labs is created (parts.py); existing parts are never touched (user edits them by hand)
 Folder edited by hand while the sheet is untouched since the last sync (user 2026-12-12): the folder text is written
 into the sheet cell (old sheet text saved in dashboard/backups/foldersync/<time>/) and the parts are rebuilt.
-Never overwritten or deleted, only reported as CONFLICT: sheet AND folder both changed (or no earlier sync to compare),
-and a local text whose sheet cell is empty. Folders without a sheet row = orphan.
+Sheet AND folder both changed (or no earlier sync): the one edited LAST wins (user 2026-12-21, latest(); loser backed up).
+Only a local text whose sheet cell is empty stays a CONFLICT (nothing deleted). Folders without a sheet row = orphan.
 """
 import hashlib, json, re, shutil, sys, time
 from pathlib import Path
@@ -55,11 +55,17 @@ def decide(s, local, base):
         return "write"  # sheet changed, folder untouched
     if base is not None and digest(s) == base:
         return "push"   # folder edited by hand, sheet untouched since the last sync -> the folder text goes to the sheet
-    return "conflict"   # both changed (or never synced): nobody is overwritten
+    return "conflict"   # both changed (or never synced): latest() picks the winner
+
+
+def latest(local_mtime, sheet_seen):
+    """Conflict (user 2026-12-21): the text edited LAST is final. Sheet edit time = when sync first saw that sheet
+    text (0 = before tracking began, so the folder wins); precision = one sync interval (15 min)."""
+    return "push" if local_mtime > sheet_seen else "write"
 
 
 def sync_channel(ch, state, dry=False, force=False):
-    out = {"written": [], "merged": [], "pushed": [], "renamed": [], "created": [], "conflict": [], "forced": [], "orphan": []}
+    out = {"written": [], "merged": [], "pushed": [], "latest": [], "renamed": [], "created": [], "conflict": [], "forced": [], "orphan": []}
     base = HERE / sheet.FOLDERS[ch] / "scripts"
     stamp = time.strftime("%Y%m%d-%H%M%S")
     known = set()
@@ -96,6 +102,12 @@ def sync_channel(ch, state, dry=False, force=False):
             f, key = d / fn, f"{ch}/{sid}/{Path(fn).name}"  # state keys keep the bare file name (script.txt / short.txt)
             local = f.read_text(encoding="utf-8") if f.exists() else None
             act = decide(t[kind], local, state.get(key))
+            sk, sd = key + "@sheet", digest(t[kind])  # when did this sheet text first appear? (for latest())
+            if not isinstance(state.get(sk), dict) or state[sk].get("d") != sd:
+                state[sk] = {"d": sd, "t": time.time() if isinstance(state.get(sk), dict) else 0}
+            if act == "conflict" and not force and norm(t[kind]) and local is not None:
+                act = latest(f.stat().st_mtime, state[sk]["t"])
+                out["latest"].append(f"{sid} {fn} ({'folder' if act == 'push' else 'sheet'} edited last)")
             if act == "same":
                 state[key] = digest(local)
             elif act == "push":  # user edited the folder file: it becomes the sheet text (old sheet text backed up first)
@@ -161,6 +173,7 @@ def selftest():
     assert decide("old", "my edit", digest("old")) == "push"   # folder edited by hand, sheet untouched: folder -> sheet
     assert decide("sheet edit", "my edit", digest("old")) == "conflict"  # both changed
     assert title('Why? A:B "x"  ') == "Why AB x"
+    assert latest(200, 100) == "push" and latest(100, 200) == "write" and latest(5, 0) == "push"
     print("selftest OK")
 
 

@@ -1,0 +1,7 @@
+When they made that team bigger, the error rate went down, roughly by half each time. Their paper in Nature called this working below threshold. Researchers had been chasing that result for almost thirty years.
+
+So what will these machines actually be good at? Mostly three kinds of problems.
+
+The first is simulating nature. Molecules follow quantum rules, so a quantum computer can model them in their own language. Richard Feynman suggested exactly this in 1981. It could help design new materials and better batteries.
+
+The second is optimisation. That means finding the best choice out of a huge number of options, like the best route for thousands of delivery trucks.

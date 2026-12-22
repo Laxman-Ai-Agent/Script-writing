@@ -1,0 +1,13 @@
+There's now a computer you can actually buy that runs on living human brain cells. It's called the C. L. one, made by an Australian company named Cortical Labs, and it launched in March twenty twenty-five.
+
+The cells start out as ordinary skin cells. Scientists turn them into stem cells, and then grow them into neurons. Those neurons sit on a chip covered in tiny electrodes. The electrodes send small pulses in, and read the signals the cells send back.
+
+So how do cells on a chip actually learn anything? Back in twenty twenty-two, the same company showed about eight hundred thousand neurons learning to play the video game Pong. When the paddle missed, the cells got random, messy signals. When it hit, the signals stayed calm and predictable. The neurons seemed to prefer the calm pattern... so they slowly got better at the game.
+
+Why go to all this trouble? Power. Your whole brain runs on about twenty watts, roughly a dim light bulb. Big supercomputers need millions of watts.
+
+The C. L. one costs about thirty-five thousand dollars, and its cells stay alive for up to six months, according to the company.
+
+So a few skin cells, a chip, and some electrical pulses... and you get a machine that learns.
+
+Would you trust a computer that's partly alive, or does it go too far? Tell me in the comments, and follow if you want to see where this goes next.

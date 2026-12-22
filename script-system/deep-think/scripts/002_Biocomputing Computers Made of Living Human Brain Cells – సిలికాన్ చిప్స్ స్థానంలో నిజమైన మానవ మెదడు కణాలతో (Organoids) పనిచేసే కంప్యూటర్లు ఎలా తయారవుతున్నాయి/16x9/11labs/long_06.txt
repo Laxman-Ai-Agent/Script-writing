@@ -1,0 +1,1 @@
+Now you might be wondering, how do you reward a dish of cells? You can't give it a treat. Fair point. The team's idea was simple. When the paddle missed, the cells got messy, random pulses. When it hit, the signal stayed calm and predictable. Neurons seem to prefer patterns they can predict. So, over time, they shifted their activity toward hitting the ball.

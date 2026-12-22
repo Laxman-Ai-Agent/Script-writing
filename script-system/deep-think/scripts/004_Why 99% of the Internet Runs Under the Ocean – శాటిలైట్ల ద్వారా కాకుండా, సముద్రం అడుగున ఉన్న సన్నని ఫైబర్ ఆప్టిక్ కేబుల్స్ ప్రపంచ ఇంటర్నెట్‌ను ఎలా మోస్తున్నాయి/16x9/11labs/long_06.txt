@@ -1,0 +1,3 @@
+And why doesn't one break shut down the whole internet? Because most countries are linked by many cables. When one fails, the data is sent through the others. India, for example, has cable landing points in cities like Mumbai and Chennai, connecting it to Europe, Africa and Southeast Asia.
+
+One more thing has changed quietly. These cables used to be built mostly by phone companies. Now, according to TeleGeography, big tech firms like Google, Meta, Microsoft and Amazon pay for a large share of new ones. Some people say that's good, because these firms have the money to build faster routes. Others worry it puts too much of the world's internet in the hands of a few companies.

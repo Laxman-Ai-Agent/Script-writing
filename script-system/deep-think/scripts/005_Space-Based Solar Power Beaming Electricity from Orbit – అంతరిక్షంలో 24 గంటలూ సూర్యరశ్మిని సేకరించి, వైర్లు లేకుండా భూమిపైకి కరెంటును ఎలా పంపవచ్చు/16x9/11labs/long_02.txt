@@ -1,0 +1,1 @@
+First, the problem it's trying to fix. A solar panel on your roof only works for part of the day. At night it makes nothing. On a cloudy afternoon it makes a lot less. That's why power companies still need other plants, or big batteries, ready to fill the gap.

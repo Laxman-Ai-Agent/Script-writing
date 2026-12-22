@@ -1,0 +1,5 @@
+Those tiny vessels. Every cell in a thick organ needs oxygen, and oxygen can only travel a very short distance through tissue. A real heart is full of tiny tubes reaching every corner. Without them, the cells deep inside starve. In June 2025, a Stanford team published software in the journal Science that designed the vessel tree for a whole heart. That's about one million vessels, mapped in around five hours. Printers still can't build that many, though, so they printed a smaller network with five hundred branches. The cells around it stayed alive.
+
+So the cells and the ink are ready. The roads that feed them are the part still missing.
+
+Would you accept a heart printed from your own cells if it was ready tomorrow? Tell me in the comments... and follow to see whether this lab gets there.

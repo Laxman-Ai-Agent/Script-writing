@@ -1,0 +1,5 @@
+You send a voice note to a cousin in America. It reaches them in about a second. Most of us imagine it flying up to a satellite and back down. It doesn't. It goes down... to the bottom of the ocean.
+
+TeleGeography is a research firm that maps these networks. It says about ninety-nine percent of the data moving between continents travels through cables on the sea floor. There are around six hundred of them, working or being built. Laid end to end, they'd wrap around the Earth more than thirty times.
+
+So how does a cable thinner than your wrist carry most of the world's internet? Why don't we just use satellites? And what happens when a ship's anchor drags across one? Let's follow one message all the way across.

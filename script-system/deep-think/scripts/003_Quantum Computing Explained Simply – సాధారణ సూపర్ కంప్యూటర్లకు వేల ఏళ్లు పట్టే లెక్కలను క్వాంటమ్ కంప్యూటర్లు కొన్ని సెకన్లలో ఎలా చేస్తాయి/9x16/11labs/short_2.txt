@@ -1,0 +1,7 @@
+So how does it beat a supercomputer by that much? Because the test was made for it. It's a special maths problem with no real use yet, built to be easy for qubits and terribly hard for normal chips. The quantum program makes wrong answers cancel each other out, like waves meeting... so the right answer is the one that shows up.
+
+For email, games or videos, your laptop still wins easily.
+
+So that huge number is real... but only on a track built for quantum machines.
+
+Do you think quantum computers will matter in your lifetime, or is it still mostly hype? Drop your vote in the comments, and follow so you don't miss the next one.

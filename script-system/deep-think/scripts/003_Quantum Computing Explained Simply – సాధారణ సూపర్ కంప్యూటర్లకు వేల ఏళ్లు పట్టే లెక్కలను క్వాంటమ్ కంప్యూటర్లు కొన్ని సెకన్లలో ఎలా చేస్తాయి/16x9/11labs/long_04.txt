@@ -1,0 +1,3 @@
+There's a catch, though. Qubits are very fragile. A little heat, a tiny vibration, even a weak radio signal can knock them out of their quantum state. This is called decoherence. It's when a qubit loses its quantum behaviour and becomes an ordinary, useless bit.
+
+That's why chips like Willow sit inside a tall golden machine called a dilution refrigerator. It hangs from the ceiling like a chandelier, plate after shiny plate. At the bottom, the chip is cooled to about fifteen thousandths of a degree above absolute zero. Deep space is around two point seven degrees above it. So yes... the inside of that fridge is colder than space.

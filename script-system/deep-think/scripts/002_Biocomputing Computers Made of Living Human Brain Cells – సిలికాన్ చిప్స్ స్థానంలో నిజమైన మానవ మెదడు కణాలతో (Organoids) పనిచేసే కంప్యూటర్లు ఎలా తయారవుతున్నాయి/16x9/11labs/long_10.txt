@@ -1,0 +1,1 @@
+So what's holding it back? Three things. The first is lifespan. Cells age and die out, so every system needs fresh ones. The second is that no two organoids behave quite the same, which makes results hard to repeat. The third is scale. A few hundred thousand neurons is tiny next to the billions in your head.

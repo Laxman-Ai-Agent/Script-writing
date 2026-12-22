@@ -1,0 +1,5 @@
+Google's quantum chip, Willow, did a calculation in under five minutes that would take a top supercomputer ten septillion years. That's Google's own estimate, and it's longer than the universe has been around.
+
+So is it the fastest computer ever built? Not quite.
+
+A normal computer works with bits, tiny switches that are either zero or one. Willow uses qubits. A qubit can sit in a mix of zero and one at the same time. And qubits can be linked so they act as one system. To stay that way, the chip is kept colder than outer space, inside a tall golden fridge.

@@ -1,0 +1,5 @@
+The idea is older than you'd think. In August 1858, the first telegraph cable across the Atlantic carried a message from Queen Victoria to the American president, James Buchanan. It was only ninety-eight words long. It took about sixteen hours to get through.
+
+Within a few weeks, that cable stopped working for good. Engineers had pushed far too much voltage through it. It wasn't until 1866 that a giant ship called the Great Eastern laid a cable that finally lasted. Then in 1988, the first fibre optic cable crossed the Atlantic. It was called TAT eight, and it changed what these cables could carry.
+
+So what's actually inside one today? In the deep ocean, a cable is about as thick as a garden hose. At its centre are a few glass fibres, each about as thin as a human hair. Around them sit layers of copper, steel wire and plastic, to protect the glass and carry power.

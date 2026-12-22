@@ -1,0 +1,5 @@
+Almost all the internet moving between countries doesn't go through space. It goes under the ocean. According to TeleGeography, about ninety-nine percent of the data crossing between continents travels through cables on the sea floor.
+
+In the deep sea, these cables are only about as thick as a garden hose. Inside are glass fibres as thin as a human hair, carrying your data as flashes of light.
+
+So why not just use satellites? Because one cable carries far more. Google's Dunant cable across the Atlantic was built for two hundred and fifty terabits every second. Google says that's like sending the whole digitised Library of Congress three times a second. Satellites mostly help remote places, ships and planes. The cables do the heavy lifting.
